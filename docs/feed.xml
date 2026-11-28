@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-11-27T13:02:25Z" count="902">
+<products generated="2026-11-28T12:16:00Z" count="909">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -1579,7 +1579,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>1890.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/viglia-chandelier?variant=54102200385865</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100538-TheGrandInterior.jpg?v=1774871773&amp;width=2000</image>
     <description>Slim linear pendant for longer tables and kitchen islands. Even, atmospheric light from end to end without visually dividing the space below. Dimmable LED.</description>
@@ -3086,7 +3086,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>760.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>16</stock_quantity>
+    <stock_quantity>15</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068108105</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gio-pendant-m.jpg?v=1763378013&amp;width=2000</image>
     <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
@@ -3647,7 +3647,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>650.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/elena-wall-light?variant=55299368124745</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100360-TheGrandInterior.jpg?v=1775071703&amp;width=2000</image>
     <description>Slim, organically formed wall light in an alabaster-toned finish. A soft, atmospheric wall glow for bedrooms, living rooms, and entrance halls.</description>
@@ -5666,6 +5666,83 @@
     <description>Large circular smoke glass mirror in Gun Black, 120 or 160cm. Reflections are softened and tinted, adding atmospheric depth no clear mirror can replicate.</description>
   </item>
   <item>
+    <ean>9503456861610</ean>
+    <title>SORELLO Swivel Arm chair</title>
+    <product_type>Furniture &gt; Lounge Chairs</product_type>
+    <rrp_incl_vat>2390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/sorello-swivel-arm-chair?variant=56141171458377</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/1C49F7C8-1FDC-4D28-831C-86ED5F221C2A.png?v=1795865588&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
+    <ean>9502549585495</ean>
+    <title>MARINO Wall Lights - Smal 14</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>330.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/marino-wall-lights?variant=56141008372041</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Marinowallsmal.png?v=1795864122&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
+    <ean>9503917458946</ean>
+    <title>MARINO Wall Lights - Medium 19</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>430.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/marino-wall-lights?variant=56141008404809</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/MarinoM.png?v=1795864122&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
+    <ean>9503182947534</ean>
+    <title>MARINO Wall Lights - Large 21</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>620.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/marino-wall-lights?variant=56141008437577</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Marino.png?v=1795864121&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
+    <ean>9509214695442</ean>
+    <title>LUNARO Ring Chandelier Walnut - Smal 60cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>1290.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lunaro-ring-chandelier-walnut?variant=56140763169097</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Lunaro_Ring_Walnut_S.png?v=1795858928&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
+    <ean>9503668155866</ean>
+    <title>LUNARO Ring Chandelier Walnut - Medium 80cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>1790.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lunaro-ring-chandelier-walnut?variant=56140763201865</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Lunaro_ring.png?v=1795858927&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
+    <ean />
+    <title>LUNARO Ring Chandelier Walnut - Large 100 cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>2190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lunaro-ring-chandelier-walnut?variant=56140763234633</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Lunaro_ring_walnut_large_35f8ee31-c3e5-4b71-a87d-f2af7f25d67d.png?v=1795858928&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
     <ean>9509878988942</ean>
     <title>OTTAVIO Coffee Tables - Small 62</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
@@ -7486,7 +7563,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>540.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
+    <stock_quantity>14</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-pendant-two-rings?variant=53528426152265</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-pendant-medium.jpg?v=1762293869&amp;width=2000</image>
     <description>Two antique bronze rings with alabaster diffusers at 42cm. Layered stone halos with more rhythm and output than a single ring for dining rooms and living areas.</description>
@@ -7497,7 +7574,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>420.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>23</stock_quantity>
+    <stock_quantity>22</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-pendant-one-ring?variant=53528425759049</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-pendant-s.jpg?v=1762293870&amp;width=2000</image>
     <description>Single antique bronze ring with alabaster diffuser at 28cm. A focused, restrained natural stone halo for spaces where a compact pendant is all that is needed.</description>
