@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-05T12:33:14Z" count="930">
+<products generated="2026-12-06T12:32:36Z" count="930">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -507,61 +507,6 @@
     <description>Globe pendant chandelier with a round glass shade in Bronze with Milk Glass or Brass with Clear Glass. Timeless, dimmable, and warm for any dining room or living area.</description>
   </item>
   <item>
-    <ean>6152851596516</ean>
-    <title>ALESSIA Reading Wall Light - Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>72</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/alessia-reading-wall-light?variant=52696851284297</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/allesia-bronze-3.jpg?v=1768137437&amp;width=2000</image>
-    <description>Slim articulated bedside reading light in Bronze or Black. Frees up the nightstand entirely and directs focused warm light exactly where it is needed.</description>
-  </item>
-  <item>
-    <ean>6152850512586</ean>
-    <title>ALESSIA Reading Wall Light - Black</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>198.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/alessia-reading-wall-light?variant=52696851251529</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/allesia.jpg?v=1768137437&amp;width=2000</image>
-    <description>Slim articulated bedside reading light in Bronze or Black. Frees up the nightstand entirely and directs focused warm light exactly where it is needed.</description>
-  </item>
-  <item>
-    <ean>6152800266217</ean>
-    <title>GIO Chandelier - Brushed Brass</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>1490.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/gio-chandelier?variant=52378897449289</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fd2152-5l.jpg?v=1748285814&amp;width=2000</image>
-    <description>Linear alabaster pendant at 169cm in Brushed Brass or Smoke Bronze. Warm, natural stone light for dining tables and kitchen islands. Also available as Set of 4 and 10.</description>
-  </item>
-  <item>
-    <ean>6152800098023</ean>
-    <title>GIO Chandelier - Smoke Bronze</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>1490.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/gio-chandelier?variant=52881761468745</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gio-bronze_8ab3fad2-f395-4ff3-b07c-81c19e785e00.jpg?v=1769635837&amp;width=2000</image>
-    <description>Linear alabaster pendant at 169cm in Brushed Brass or Smoke Bronze. Warm, natural stone light for dining tables and kitchen islands. Also available as Set of 4 and 10.</description>
-  </item>
-  <item>
-    <ean>6151150234280</ean>
-    <title>RIVA Wall Light</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>395.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>58</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/riva-wall-light?variant=52378829979977</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/schermafbeelding-2024-11-18-om-103446.png?v=1748284769&amp;width=2000</image>
-    <description>Slim horizontal wall light in stainless steel with a warm bronze finish. Projects light up, down, or both. A clean, architectural accent for any interior.</description>
-  </item>
-  <item>
     <ean>6156050418402</ean>
     <title>MATTEO VANITY TRAY - 28cm / Beige</title>
     <product_type>Decor &gt; Accessories</product_type>
@@ -578,7 +523,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>14</stock_quantity>
+    <stock_quantity>13</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-vanity-tray-square?variant=55108178575689</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ChatGPTImageAug20_2026_06_25_22PM.png?v=1787243356&amp;width=2000</image>
     <description>Rectangular micro leather tray in 28 or 35cm, in Beige, Etoupe, Craie or Marrone. For perfume, jewellery and small items on vanities and nightstands.</description>
@@ -648,6 +593,61 @@
     <url>https://www.thegrandcollection.eu/products/matteo-vanity-tray-square?variant=55108178772297</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/WhatsApp_Image_2026-08-19_at_13.13.28_4.jpg?v=1787243373&amp;width=2000</image>
     <description>Rectangular micro leather tray in 28 or 35cm, in Beige, Etoupe, Craie or Marrone. For perfume, jewellery and small items on vanities and nightstands.</description>
+  </item>
+  <item>
+    <ean>6152851596516</ean>
+    <title>ALESSIA Reading Wall Light - Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>72</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/alessia-reading-wall-light?variant=52696851284297</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/allesia-bronze-3.jpg?v=1768137437&amp;width=2000</image>
+    <description>Slim articulated bedside reading light in Bronze or Black. Frees up the nightstand entirely and directs focused warm light exactly where it is needed.</description>
+  </item>
+  <item>
+    <ean>6152850512586</ean>
+    <title>ALESSIA Reading Wall Light - Black</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>198.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>12</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/alessia-reading-wall-light?variant=52696851251529</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/allesia.jpg?v=1768137437&amp;width=2000</image>
+    <description>Slim articulated bedside reading light in Bronze or Black. Frees up the nightstand entirely and directs focused warm light exactly where it is needed.</description>
+  </item>
+  <item>
+    <ean>6152800266217</ean>
+    <title>GIO Chandelier - Brushed Brass</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>1490.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>7</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/gio-chandelier?variant=52378897449289</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fd2152-5l.jpg?v=1748285814&amp;width=2000</image>
+    <description>Linear alabaster pendant at 169cm in Brushed Brass or Smoke Bronze. Warm, natural stone light for dining tables and kitchen islands. Also available as Set of 4 and 10.</description>
+  </item>
+  <item>
+    <ean>6152800098023</ean>
+    <title>GIO Chandelier - Smoke Bronze</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>1490.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/gio-chandelier?variant=52881761468745</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gio-bronze_8ab3fad2-f395-4ff3-b07c-81c19e785e00.jpg?v=1769635837&amp;width=2000</image>
+    <description>Linear alabaster pendant at 169cm in Brushed Brass or Smoke Bronze. Warm, natural stone light for dining tables and kitchen islands. Also available as Set of 4 and 10.</description>
+  </item>
+  <item>
+    <ean>6151150234280</ean>
+    <title>RIVA Wall Light</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>395.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>58</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/riva-wall-light?variant=52378829979977</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/schermafbeelding-2024-11-18-om-103446.png?v=1748284769&amp;width=2000</image>
+    <description>Slim horizontal wall light in stainless steel with a warm bronze finish. Projects light up, down, or both. A clean, architectural accent for any interior.</description>
   </item>
   <item>
     <ean>6151129081082</ean>
@@ -3213,6 +3213,17 @@
     <description>Bronze wall light with a backlit onyx panel, 55 or 65cm high. Warm ambient light through natural veining for living rooms, hallways and bedrooms.</description>
   </item>
   <item>
+    <ean>6152800369307</ean>
+    <title>MILANO Adjustable pendant bronze</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>590.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/milano-adjustable-pendant-bronze?variant=54155161796937</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0487.png?v=1775589920&amp;width=2000</image>
+    <description>Bronze pendant with a pulley system for adjustable hanging height after installation. Lower for intimate dinners, higher to open the room. Warm, dimmable light.</description>
+  </item>
+  <item>
     <ean>6152835518572</ean>
     <title>CIRO Wall light up-down outdoor</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -3772,17 +3783,6 @@
     <url>https://www.thegrandcollection.eu/products/monroe-vanity?variant=54228129087817</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Monroecabinet.png?v=1776596033&amp;width=2000</image>
     <description>Dressing table and mirror in brushed bronze metal. Warm, refined, and hotel-quality for master bedrooms. Pairs with the ROMEE Vanity Stool.</description>
-  </item>
-  <item>
-    <ean>6152800369307</ean>
-    <title>MILANO Adjustable pendant bronze</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>590.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/milano-adjustable-pendant-bronze?variant=54155161796937</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0487.png?v=1775589920&amp;width=2000</image>
-    <description>Bronze pendant with a pulley system for adjustable hanging height after installation. Lower for intimate dinners, higher to open the room. Warm, dimmable light.</description>
   </item>
   <item>
     <ean>6152833675635</ean>
