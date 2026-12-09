@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-08T14:51:20Z" count="938">
+<products generated="2026-12-09T17:17:09Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>166</stock_quantity>
+    <stock_quantity>145</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52378867007817</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2a4832eb-4a71-4bd2-9592-ee95e212a8dc_dc16a90d-3b29-487f-a111-a66a14c229f0.jpg?v=1769369629&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -94,7 +94,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>106</stock_quantity>
+    <stock_quantity>108</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/ludo-small-tube-spotlight?variant=52881795613001</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ludo_gunmetal.png?v=1792587795&amp;width=2000</image>
     <description>Surface-mounted tube spotlight in Bronze, Brushed Brass, or Gun Black. More architectural than a round spot at the same price. For corridors, bedrooms, and living rooms.</description>
@@ -149,7 +149,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>178.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>1</stock_quantity>
+    <stock_quantity>0</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-round?variant=52881821073737</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-taupe-45_661fb5a2-1315-484c-960a-ed6ca5dbd47b.png?v=1756927821&amp;width=2000</image>
     <description>Micro leather round tray in Beige, Etoupe, or Chocolate. Three sizes from 25 to 67cm. A quality surface accent for coffee tables, sideboards, and consoles.</description>
@@ -182,7 +182,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>178.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-round?variant=53579500552521</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-beige-65-detail_ccd22cd2-c5a2-4f87-980e-732ae74efcf6.png?v=1756927820&amp;width=2000</image>
     <description>Micro leather round tray in Beige, Etoupe, or Chocolate. Three sizes from 25 to 67cm. A quality surface accent for coffee tables, sideboards, and consoles.</description>
@@ -226,7 +226,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>238.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>18</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-round?variant=55107567288649</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/WhatsApp_Image_2026-08-19_at_13.13.28_15.jpg?v=1787231541&amp;width=2000</image>
     <description>Micro leather round tray in Beige, Etoupe, or Chocolate. Three sizes from 25 to 67cm. A quality surface accent for coffee tables, sideboards, and consoles.</description>
@@ -237,7 +237,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>108.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>273</stock_quantity>
+    <stock_quantity>257</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vico-recessed-spotlight?variant=52379072463177</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/vico-spot-bronze.jpg?v=1748288489&amp;width=2000</image>
     <description>Recessed adjustable spotlight in Bronze, Brushed Brass, or Gun Black. No visible fitting body, just a refined trim ring and directional light. Dimmable LED.</description>
@@ -364,6 +364,28 @@
     <description>Cylindrical adjustable LED ceiling spot in Bronze, Black, or White. More architectural than a round spot. Directional accent lighting with a tube form.</description>
   </item>
   <item>
+    <ean>6151108132170</ean>
+    <title>CHAVELLI Chandelier - Brushed Brass</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chavelli-chandelier?variant=52378666238281</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/184-8sbr-2.jpg?v=1760564917&amp;width=2000</image>
+    <description>Multi-arm chandelier with a spiralling form in Brushed Brass or Bronze. A sculptural ceiling piece with real character for dining rooms and entrance halls.</description>
+  </item>
+  <item>
+    <ean>6151108184131</ean>
+    <title>CHAVELLI Chandelier - Bronze</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chavelli-chandelier?variant=52733810803017</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/184-8sbr-2.jpg?v=1760564917&amp;width=2000</image>
+    <description>Multi-arm chandelier with a spiralling form in Brushed Brass or Bronze. A sculptural ceiling piece with real character for dining rooms and entrance halls.</description>
+  </item>
+  <item>
     <ean>6151126273237</ean>
     <title>TUBES Ceiling Spot - Brushed Brass</title>
     <product_type>Lighting &gt; Ceiling Spots</product_type>
@@ -397,28 +419,6 @@
     <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
   </item>
   <item>
-    <ean>6151108132170</ean>
-    <title>CHAVELLI Chandelier - Brushed Brass</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chavelli-chandelier?variant=52378666238281</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/184-8sbr-2.jpg?v=1760564917&amp;width=2000</image>
-    <description>Multi-arm chandelier with a spiralling form in Brushed Brass or Bronze. A sculptural ceiling piece with real character for dining rooms and entrance halls.</description>
-  </item>
-  <item>
-    <ean>6151108184131</ean>
-    <title>CHAVELLI Chandelier - Bronze</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chavelli-chandelier?variant=52733810803017</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/184-8sbr-2.jpg?v=1760564917&amp;width=2000</image>
-    <description>Multi-arm chandelier with a spiralling form in Brushed Brass or Bronze. A sculptural ceiling piece with real character for dining rooms and entrance halls.</description>
-  </item>
-  <item>
     <ean>6152800095084</ean>
     <title>CELINE Nightstand - Taupe</title>
     <product_type>Furniture &gt; Nightstands</product_type>
@@ -446,7 +446,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>159.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>165</stock_quantity>
+    <stock_quantity>154</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/torino-recessed-wall-light?variant=52881893163337</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/torino-wall-light-size-s-in-bronze_1264cdcc-155a-46de-812c-205c6ad5adeb.png?v=1756928396&amp;width=2000</image>
     <description>Slim recessed wall light with an elongated aperture in Small or Medium, Bronze or White. An architectural linear detail for contemporary interiors.</description>
@@ -490,7 +490,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>14</stock_quantity>
+    <stock_quantity>12</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/churchill-chandelier?variant=52378774896969</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/mg-1434.jpg?v=1761778385&amp;width=2000</image>
     <description>Globe pendant chandelier with a round glass shade in Bronze with Milk Glass or Brass with Clear Glass. Timeless, dimmable, and warm for any dining room or living area.</description>
@@ -523,7 +523,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>1490.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gio-chandelier?variant=52378897449289</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fd2152-5l.jpg?v=1748285814&amp;width=2000</image>
     <description>Linear alabaster pendant at 169cm in Brushed Brass or Smoke Bronze. Warm, natural stone light for dining tables and kitchen islands. Also available as Set of 4 and 10.</description>
@@ -633,7 +633,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>72</stock_quantity>
+    <stock_quantity>70</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/alessia-reading-wall-light?variant=52696851284297</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/allesia-bronze-3.jpg?v=1768137437&amp;width=2000</image>
     <description>Slim articulated bedside reading light in Bronze or Black. Frees up the nightstand entirely and directs focused warm light exactly where it is needed.</description>
@@ -721,7 +721,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>149.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>868</stock_quantity>
+    <stock_quantity>849</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/eleganza-adjustable-led-spot?variant=55301258445129</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0373-1-bronze_114d1c50-764e-4311-9db0-c44e11a5f07c.jpg?v=1768136145&amp;width=2000</image>
     <description>Recessed LED ceiling spot in Bronze, Black or White. Adjustable IP20 for accent lighting or fixed IP64 for bathrooms. Dimmable 2700K, driver included.</description>
@@ -776,7 +776,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>248.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>30</stock_quantity>
+    <stock_quantity>29</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=52378953875785</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
     <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
@@ -787,7 +787,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>268.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009204041</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
     <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
@@ -798,7 +798,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>298.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
+    <stock_quantity>14</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009236809</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
     <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
@@ -875,7 +875,7 @@
     <product_type>Furniture &gt; Nightstands</product_type>
     <rrp_incl_vat>1100.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>34</stock_quantity>
+    <stock_quantity>32</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/romeo-nightstand?variant=52881873011017</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bn231682_733dbe61-2201-4e9d-80e0-bd796dff7f4a.jpg?v=1759695378&amp;width=2000</image>
     <description>Bronze-framed wood veneer nightstand in Bronze or Beige. Architectural at the bedside. Pairs naturally with the DANTE Desk Cabinet and Chest of Drawers.</description>
@@ -890,6 +890,39 @@
     <url>https://www.thegrandcollection.eu/products/romeo-nightstand?variant=52379083637065</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/the-grand-interior-etc-9244-lr.jpg?v=1764362938&amp;width=2000</image>
     <description>Bronze-framed wood veneer nightstand in Bronze or Beige. Architectural at the bedside. Pairs naturally with the DANTE Desk Cabinet and Chest of Drawers.</description>
+  </item>
+  <item>
+    <ean>6152803224238</ean>
+    <title>MOON Wall light - Small</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>650.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>27</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=53220119019849</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152818097063</ean>
+    <title>MOON Wall light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>850.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>6</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52881845911881</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152803215205</ean>
+    <title>MOON Wall light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1150.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>24</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52379019936073</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
   </item>
   <item>
     <ean>6152800447432</ean>
@@ -941,7 +974,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>188.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-square?variant=52881824416073</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-square-53-beige_ba66bbfe-4add-4a46-afb4-571ce2e79012.png?v=1769343880&amp;width=2000</image>
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
@@ -1123,39 +1156,6 @@
     <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
   </item>
   <item>
-    <ean>6152803224238</ean>
-    <title>MOON Wall light - Small</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>650.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>28</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=53220119019849</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
-    <ean>6152818097063</ean>
-    <title>MOON Wall light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>850.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>14</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52881845911881</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
-    <ean>6152803215205</ean>
-    <title>MOON Wall light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1150.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>25</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52379019936073</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
     <ean>6152810729740</ean>
     <title>PEPE Motion Sensor Trimless</title>
     <product_type>Lighting &gt; Ceiling Spots</product_type>
@@ -1198,6 +1198,28 @@
     <url>https://www.thegrandcollection.eu/products/amalfi-coffee-table?variant=54915567911241</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oeoo-20240731093500.jpg?v=1748287249&amp;width=2000</image>
     <description>Round coffee table at 120cm diameter in Black Oiled Oak or Walnut. 34cm height. Pairs naturally with the AMALFI Dining Table in connected spaces.</description>
+  </item>
+  <item>
+    <ean>6151108089061</ean>
+    <title>CASTELLO Wall Light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>750.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>17</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/castello-wall-light?variant=52881689379145</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0778_33844a0c-fa0c-4d82-9420-ba124302db2c.jpg?v=1769634792&amp;width=2000</image>
+    <description>Large alabaster wall light in Medium and Large. Substantial enough to dominate a wall with warm, generous stone light. A statement piece for serious rooms.</description>
+  </item>
+  <item>
+    <ean>6151108078010</ean>
+    <title>CASTELLO Wall Light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>47</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/castello-wall-light?variant=52378876215625</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/castello-l.jpg?v=1748285406&amp;width=2000</image>
+    <description>Large alabaster wall light in Medium and Large. Substantial enough to dominate a wall with warm, generous stone light. A statement piece for serious rooms.</description>
   </item>
   <item>
     <ean>6151115251208</ean>
@@ -1266,28 +1288,6 @@
     <description>Alabaster wall light in Medium and Large. Same material language as the MARIO Chandelier. Pairs naturally for a coherent natural stone lighting scheme.</description>
   </item>
   <item>
-    <ean>6151108089061</ean>
-    <title>CASTELLO Wall Light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>750.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>19</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/castello-wall-light?variant=52881689379145</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0778_33844a0c-fa0c-4d82-9420-ba124302db2c.jpg?v=1769634792&amp;width=2000</image>
-    <description>Large alabaster wall light in Medium and Large. Substantial enough to dominate a wall with warm, generous stone light. A statement piece for serious rooms.</description>
-  </item>
-  <item>
-    <ean>6151108078010</ean>
-    <title>CASTELLO Wall Light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>49</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/castello-wall-light?variant=52378876215625</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/castello-l.jpg?v=1748285406&amp;width=2000</image>
-    <description>Large alabaster wall light in Medium and Large. Substantial enough to dominate a wall with warm, generous stone light. A statement piece for serious rooms.</description>
-  </item>
-  <item>
     <ean>6152807675609</ean>
     <title>RISERVA Bookstand - ONYX</title>
     <product_type>Decor &gt; Accessories</product_type>
@@ -1330,6 +1330,28 @@
     <url>https://www.thegrandcollection.eu/products/four-seasons-bedside-lamp-bronze?variant=54155246862665</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0503.jpg?v=1778879320&amp;width=2000</image>
     <description>Bronze bedside reading wall light for bedrooms that want hotel-standard lighting. Replaces the table lamp and frees up the nightstand surface.</description>
+  </item>
+  <item>
+    <ean>6152834067057</ean>
+    <title>Loro Chandelier Alabaster - 120 cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>2390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015353673</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100490-TheGrandInterior.jpg?v=1777497870&amp;width=2000</image>
+    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
+  </item>
+  <item>
+    <ean>6152834021066</ean>
+    <title>Loro Chandelier Alabaster - 180 cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>3290.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015386441</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100513-TheGrandInterior.jpg?v=1775068545&amp;width=2000</image>
+    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
   </item>
   <item>
     <ean>6152805311370</ean>
@@ -1376,12 +1398,34 @@
     <description>Oak veneer dining table in Light Oak or Black Oiled Oak, 240 or 300cm. Clean geometry, no unnecessary detail. Lacquer-protected finish.</description>
   </item>
   <item>
+    <ean>6152800151131</ean>
+    <title>OSAKA Wall Light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>530.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>21</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/osaka-wall-light?variant=52881851220297</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2796ade1-5006-4f65-97d7-ddac17e3c02c_1bdb381e-c10b-40f4-9cad-619c3e598b8a.png?v=1756928128&amp;width=2000</image>
+    <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow. For rooms that want the natural quality of genuine stone on the wall.</description>
+  </item>
+  <item>
+    <ean>6152800116116</ean>
+    <title>OSAKA Wall Light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>670.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>48</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/osaka-wall-light?variant=52378901840201</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2302-1l.jpg?v=1748285861&amp;width=2000</image>
+    <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow. For rooms that want the natural quality of genuine stone on the wall.</description>
+  </item>
+  <item>
     <ean>6156041044009</ean>
     <title>RONDO Conical Wall Light - Smal 16</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>220.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>1</stock_quantity>
+    <stock_quantity>0</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740540745</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDOSBronze.jpg?v=1780835072&amp;width=2000</image>
     <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
@@ -1392,7 +1436,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>270.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740573513</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDO_M.jpg?v=1780835270&amp;width=2000</image>
     <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
@@ -1403,32 +1447,21 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>320.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>9</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740606281</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDO_L.jpg?v=1780835288&amp;width=2000</image>
     <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
   </item>
   <item>
-    <ean>6152834067057</ean>
-    <title>Loro Chandelier Alabaster - 120 cm</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>2390.00</rrp_incl_vat>
+    <ean>6152844965930</ean>
+    <title>ROSEWOOD Bedside lamp bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>238.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015353673</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100490-TheGrandInterior.jpg?v=1777497870&amp;width=2000</image>
-    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
-  </item>
-  <item>
-    <ean>6152834021066</ean>
-    <title>Loro Chandelier Alabaster - 180 cm</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>3290.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015386441</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100513-TheGrandInterior.jpg?v=1775068545&amp;width=2000</image>
-    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
+    <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, at a similar price and with the same practical function.</description>
   </item>
   <item>
     <ean>6152802877824</ean>
@@ -1458,32 +1491,32 @@
     <product_type>Furniture &gt; Side Tables</product_type>
     <rrp_incl_vat>350.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>44</stock_quantity>
+    <stock_quantity>42</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/ruby-side-table?variant=52379053261129</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ruby-end-table.jpg?v=1748288194&amp;width=2000</image>
     <description>Compact square metal side table at 35x35cm, 45cm height. Small footprint, neutral finish, practical height. A reliable extra surface without fuss.</description>
   </item>
   <item>
-    <ean>6152800151131</ean>
-    <title>OSAKA Wall Light - Medium</title>
+    <ean>6151135721705</ean>
+    <title>OSCAR Wall Light - Medium</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>530.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>27</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/osaka-wall-light?variant=52881851220297</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2796ade1-5006-4f65-97d7-ddac17e3c02c_1bdb381e-c10b-40f4-9cad-619c3e598b8a.png?v=1756928128&amp;width=2000</image>
-    <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow. For rooms that want the natural quality of genuine stone on the wall.</description>
+    <stock_quantity>40</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/oscar-wall-light?variant=52378789839177</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/a90f7499-25e8-48c0-87fe-1f9304465887.jpg?v=1748284373&amp;width=2000</image>
+    <description>Arm-mounted alabaster wall light in Antique Brass, Small and Large. Warm stone light extended into the room rather than flat against the wall.</description>
   </item>
   <item>
-    <ean>6152800116116</ean>
-    <title>OSAKA Wall Light - Large</title>
+    <ean>6151135330372</ean>
+    <title>OSCAR Wall Light - Large</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>670.00</rrp_incl_vat>
+    <rrp_incl_vat>740.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>51</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/osaka-wall-light?variant=52378901840201</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2302-1l.jpg?v=1748285861&amp;width=2000</image>
-    <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow. For rooms that want the natural quality of genuine stone on the wall.</description>
+    <stock_quantity>42</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/oscar-wall-light?variant=53421890863433</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/32d11d66-2565-4b73-b9d2-9edf4bc7ae05.jpg?v=1769634232&amp;width=2000</image>
+    <description>Arm-mounted alabaster wall light in Antique Brass, Small and Large. Warm stone light extended into the room rather than flat against the wall.</description>
   </item>
   <item>
     <ean>6152818578562</ean>
@@ -1508,17 +1541,6 @@
     <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
   </item>
   <item>
-    <ean>6152844965930</ean>
-    <title>ROSEWOOD Bedside lamp bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>238.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
-    <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, at a similar price and with the same practical function.</description>
-  </item>
-  <item>
     <ean>6152833570527</ean>
     <title>Viglia Chandelier</title>
     <product_type>Lighting &gt; Chandeliers</product_type>
@@ -1535,7 +1557,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>179.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>120</stock_quantity>
+    <stock_quantity>100</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=53402053706057</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot-light-primary.png?v=1768994000&amp;width=2000</image>
     <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
@@ -1550,28 +1572,6 @@
     <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=52379064041801</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot.png?v=1768994000&amp;width=2000</image>
     <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
-  </item>
-  <item>
-    <ean>6151135721705</ean>
-    <title>OSCAR Wall Light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>530.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>42</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/oscar-wall-light?variant=52378789839177</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/a90f7499-25e8-48c0-87fe-1f9304465887.jpg?v=1748284373&amp;width=2000</image>
-    <description>Arm-mounted alabaster wall light in Antique Brass, Small and Large. Warm stone light extended into the room rather than flat against the wall.</description>
-  </item>
-  <item>
-    <ean>6151135330372</ean>
-    <title>OSCAR Wall Light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>740.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>42</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/oscar-wall-light?variant=53421890863433</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/32d11d66-2565-4b73-b9d2-9edf4bc7ae05.jpg?v=1769634232&amp;width=2000</image>
-    <description>Arm-mounted alabaster wall light in Antique Brass, Small and Large. Warm stone light extended into the room rather than flat against the wall.</description>
   </item>
   <item>
     <ean>6152818560567</ean>
@@ -1601,7 +1601,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>199.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>13</stock_quantity>
+    <stock_quantity>12</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-long-tray-square?variant=55108053958985</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ChatGPTImageAug20_2026_06_02_24PM.png?v=1787241762&amp;width=2000</image>
     <description>Square micro leather tray with rounded corners, 45 or 70cm, in Beige, Etoupe, Craie or Marrone. A soft, structured surface for coffee tables and ottomans.</description>
@@ -1898,7 +1898,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>14</stock_quantity>
+    <stock_quantity>12</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876615497</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6342.jpg?v=1767594506&amp;width=2000</image>
     <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
@@ -2047,12 +2047,34 @@
     <description>Long, low side table at 100x45cm, 33cm height in four finishes. Runs alongside a sofa as a continuous surface. Designed for the MASSIMO system and beyond.</description>
   </item>
   <item>
+    <ean>6152817926951</ean>
+    <title>AMALIA Mirror - 100cm</title>
+    <product_type>Decor &gt; Mirrors</product_type>
+    <rrp_incl_vat>1190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>11</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalia-mirror?variant=52881653530953</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/cm24041-001-2.jpg?v=1748288650&amp;width=2000</image>
+    <description>Round bronze electroplated wall mirror in 100 or 130cm. Warm, present metallic frame with genuine surface depth. Available in Brushed Bronze and Gold.</description>
+  </item>
+  <item>
+    <ean>6152817893833</ean>
+    <title>AMALIA Mirror - 130cm</title>
+    <product_type>Decor &gt; Mirrors</product_type>
+    <rrp_incl_vat>1590.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>5</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalia-mirror?variant=52379081769289</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalia-mirror-small-2_7c24b5eb-ca8c-491a-9140-0b9ff9044ae6.jpg?v=1769635206&amp;width=2000</image>
+    <description>Round bronze electroplated wall mirror in 100 or 130cm. Warm, present metallic frame with genuine surface depth. Available in Brushed Bronze and Gold.</description>
+  </item>
+  <item>
     <ean>6152800133151</ean>
     <title>MARIO Chandelier</title>
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>3980.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>31</stock_quantity>
+    <stock_quantity>30</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/mario-chandelier?variant=52378896367945</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fd2322-1l.jpg?v=1748285805&amp;width=2000</image>
     <description>Linear pendant chandelier with natural alabaster shades along a steel body. Warm, atmospheric stone light along a horizontal axis for long dining tables and islands.</description>
@@ -2063,7 +2085,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>530.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>18</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/osaka-wall-light-lavastone?variant=55135818776905</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Osaka_Lavastone_alabaster_204b8312-a13b-4e7e-8bf9-b9c3e227b7c0.jpg?v=1787664964&amp;width=2000</image>
     <description>Organic stone wall light with golden amber tones, in Medium and Large. A warm, dimmable glow that brings out the natural colour of the stone.</description>
@@ -2074,7 +2096,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>670.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>18</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/osaka-wall-light-lavastone?variant=55135818809673</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/OSAKA_Large_lavastone_ba9540b9-a247-4df9-b2c0-32f5d2e7a3e4.jpg?v=1787664944&amp;width=2000</image>
     <description>Organic stone wall light with golden amber tones, in Medium and Large. A warm, dimmable glow that brings out the natural colour of the stone.</description>
@@ -2107,7 +2129,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>990.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>23</stock_quantity>
+    <stock_quantity>21</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/onice-wall-light-bronze-onyx?variant=56238466367817</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/DF0805C3-7A06-4D9E-8D42-EBB5DFB7F0282.png?v=1775631831&amp;width=2000</image>
     <description>Round bronze wall light with a natural onyx inlay. Warm, unique stone light through natural veining. A jewellery-like statement for living rooms and bedrooms.</description>
@@ -2129,7 +2151,7 @@
     <product_type>Lighting &gt; Floor Lamps</product_type>
     <rrp_incl_vat>1140.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>4</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/viglia-floor-lamp?variant=54102200058185</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100387-TheGrandInterior.jpg?v=1775042593&amp;width=2000</image>
     <description>A tall floor lamp with repeated luminous elements and a calm architectural profile for lounges and open living spaces.</description>
@@ -2168,6 +2190,17 @@
     <description>Compact side table with clear geometry and a light silhouette. Sits quietly beside a sofa or lounge chair without demanding attention from the room.</description>
   </item>
   <item>
+    <ean>6152816969935</ean>
+    <title>BELLAGIO Side Table Round</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>650.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>9</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/bellagio-side-table-round?variant=53262147420489</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/twist-end-table.png?v=1762294142&amp;width=2000</image>
+    <description>Compact leather-wrapped round side table at 39cm diameter, 49cm height. Soft, tactile, and warm beside fabric sofas and upholstered chairs.</description>
+  </item>
+  <item>
     <ean>6152837427483</ean>
     <title>RAFFLES Indoor Pot Round - 45cm</title>
     <product_type>Decor &gt; Accessories</product_type>
@@ -2190,26 +2223,26 @@
     <description>Round antique bronze planter in 45 or 60cm diameter. Warm, aged finish for indoor use. Softer and more sculptural than the square version.</description>
   </item>
   <item>
-    <ean>6152817926951</ean>
-    <title>AMALIA Mirror - 100cm</title>
-    <product_type>Decor &gt; Mirrors</product_type>
-    <rrp_incl_vat>1190.00</rrp_incl_vat>
+    <ean>6152803761702</ean>
+    <title>OYSTER Side Table - Gun Metal</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>490.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>11</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalia-mirror?variant=52881653530953</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/cm24041-001-2.jpg?v=1748288650&amp;width=2000</image>
-    <description>Round bronze electroplated wall mirror in 100 or 130cm. Warm, present metallic frame with genuine surface depth. Available in Brushed Bronze and Gold.</description>
+    <stock_quantity>14</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/oyster-side-table?variant=53419726766409</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oyster-side-table-gun-metal.jpg?v=1764325634&amp;width=2000</image>
+    <description>Round side table at 45x44cm, 50cm height with electro-plated finish in Gun Metal or Bronze. A compact, high-quality metallic accent beside any seat.</description>
   </item>
   <item>
-    <ean>6152817893833</ean>
-    <title>AMALIA Mirror - 130cm</title>
-    <product_type>Decor &gt; Mirrors</product_type>
-    <rrp_incl_vat>1590.00</rrp_incl_vat>
+    <ean>6152815611644</ean>
+    <title>OYSTER Side Table - Bronze</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>490.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>8</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalia-mirror?variant=52379081769289</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalia-mirror-small-2_7c24b5eb-ca8c-491a-9140-0b9ff9044ae6.jpg?v=1769635206&amp;width=2000</image>
-    <description>Round bronze electroplated wall mirror in 100 or 130cm. Warm, present metallic frame with genuine surface depth. Available in Brushed Bronze and Gold.</description>
+    <stock_quantity>19</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/oyster-side-table?variant=52379044020553</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oyster-side-table-bronze-2.jpg?v=1764325634&amp;width=2000</image>
+    <description>Round side table at 45x44cm, 50cm height with electro-plated finish in Gun Metal or Bronze. A compact, high-quality metallic accent beside any seat.</description>
   </item>
   <item>
     <ean>6151106693611</ean>
@@ -2243,6 +2276,28 @@
     <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=55176569520457</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-dining-chair-terra.jpg?v=1788121574&amp;width=2000</image>
     <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
+  </item>
+  <item>
+    <ean>6151109682681</ean>
+    <title>CHIARA Chandelier - Bronze Milk Glass</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chiara-chandelier?variant=52378775716169</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/mg-1432.jpg?v=1761778346&amp;width=2000</image>
+    <description>Cluster chandelier with ten clear or milk glass globes on a brass or bronze frame. Sculptural from every angle, 82.5 cm across, with adjustable drop.</description>
+  </item>
+  <item>
+    <ean>6152808340346</ean>
+    <title>CHIARA Chandelier - Brass Clear Glass</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>4</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chiara-chandelier?variant=52881706221897</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6808_2aade052-38ba-4d72-8e2d-c6365b0275b0.jpg?v=1761778346&amp;width=2000</image>
+    <description>Cluster chandelier with ten clear or milk glass globes on a brass or bronze frame. Sculptural from every angle, 82.5 cm across, with adjustable drop.</description>
   </item>
   <item>
     <ean>6152815966997</ean>
@@ -2287,6 +2342,17 @@
     <url>https://www.thegrandcollection.eu/products/nadal-slim-recessed-adjustable-spot-bronze?variant=54156192809289</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0474_2.png?v=1776402427&amp;width=2000</image>
     <description>Slim-profile bronze recessed adjustable ceiling spot. A minimal trim, directional head, and clean ceiling finish for rooms where detail matters.</description>
+  </item>
+  <item>
+    <ean>6152800369307</ean>
+    <title>MILANO Adjustable pendant bronze</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>590.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/milano-adjustable-pendant-bronze?variant=54155161796937</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0487.png?v=1775589920&amp;width=2000</image>
+    <description>Bronze pendant with a pulley system for adjustable hanging height after installation. Lower for intimate dinners, higher to open the room. Warm, dimmable light.</description>
   </item>
   <item>
     <ean>6156042744731</ean>
@@ -2375,17 +2441,6 @@
     <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=55105550811465</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/giuli_coffee_table_106cm_f988b177-e835-4d27-b9ba-95a8d065446b.png?v=1787211937&amp;width=2000</image>
     <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
-  </item>
-  <item>
-    <ean>6152816969935</ean>
-    <title>BELLAGIO Side Table Round</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>650.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>10</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/bellagio-side-table-round?variant=53262147420489</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/twist-end-table.png?v=1762294142&amp;width=2000</image>
-    <description>Compact leather-wrapped round side table at 39cm diameter, 49cm height. Soft, tactile, and warm beside fabric sofas and upholstered chairs.</description>
   </item>
   <item>
     <ean>6152807758739</ean>
@@ -2498,34 +2553,12 @@
     <description>Dual-head adjustable LED ceiling spot with two independently directed beams from one ceiling mount. For rooms where two surfaces need accenting from a single point.</description>
   </item>
   <item>
-    <ean>6152803761702</ean>
-    <title>OYSTER Side Table - Gun Metal</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>490.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>14</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/oyster-side-table?variant=53419726766409</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oyster-side-table-gun-metal.jpg?v=1764325634&amp;width=2000</image>
-    <description>Round side table at 45x44cm, 50cm height with electro-plated finish in Gun Metal or Bronze. A compact, high-quality metallic accent beside any seat.</description>
-  </item>
-  <item>
-    <ean>6152815611644</ean>
-    <title>OYSTER Side Table - Bronze</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>490.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>20</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/oyster-side-table?variant=52379044020553</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oyster-side-table-bronze-2.jpg?v=1764325634&amp;width=2000</image>
-    <description>Round side table at 45x44cm, 50cm height with electro-plated finish in Gun Metal or Bronze. A compact, high-quality metallic accent beside any seat.</description>
-  </item>
-  <item>
     <ean>6152800840806</ean>
     <title>LYON Wall Light Outdoor</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>395.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>69</stock_quantity>
+    <stock_quantity>61</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/lyon-wall-light-outdoor?variant=52379001061705</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bekijk-recente-fotos.jpg?v=1748287435&amp;width=2000</image>
     <description>Outdoor-rated bronze stainless steel wall light for exterior walls, entrances, and covered terraces. Warm, directed light in a clean, weather-resistant form.</description>
@@ -2573,28 +2606,6 @@
     <url>https://www.thegrandcollection.eu/products/bologna-nightstand?variant=54968764203337</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/F4ECAA9E-51C6-49F7-B379-1FCF5204C0F7.png?v=1785378664&amp;width=2000</image>
     <description>Solid wood nightstand with a Calacatta Marble top. Natural stone at the bedside, unique veining on every piece. A premium choice for master bedrooms.</description>
-  </item>
-  <item>
-    <ean>6151109682681</ean>
-    <title>CHIARA Chandelier - Bronze Milk Glass</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chiara-chandelier?variant=52378775716169</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/mg-1432.jpg?v=1761778346&amp;width=2000</image>
-    <description>Cluster chandelier with ten clear or milk glass globes on a brass or bronze frame. Sculptural from every angle, 82.5 cm across, with adjustable drop.</description>
-  </item>
-  <item>
-    <ean>6152808340346</ean>
-    <title>CHIARA Chandelier - Brass Clear Glass</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chiara-chandelier?variant=52881706221897</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6808_2aade052-38ba-4d72-8e2d-c6365b0275b0.jpg?v=1761778346&amp;width=2000</image>
-    <description>Cluster chandelier with ten clear or milk glass globes on a brass or bronze frame. Sculptural from every angle, 82.5 cm across, with adjustable drop.</description>
   </item>
   <item>
     <ean>6151118179172</ean>
@@ -2712,7 +2723,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>760.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
+    <stock_quantity>14</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068108105</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gio-pendant-m.jpg?v=1763378013&amp;width=2000</image>
     <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
@@ -2723,7 +2734,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>760.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>40</stock_quantity>
+    <stock_quantity>39</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068140873</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-0429.jpg?v=1787652491&amp;width=2000</image>
     <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
@@ -2888,7 +2899,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>1190.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>29</stock_quantity>
+    <stock_quantity>27</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674658121</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
     <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
@@ -2910,7 +2921,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>5490.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
+    <stock_quantity>11</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/crace-chandelier-set-of-19?variant=54602778313033</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chandelier-alabaster.jpg?v=1748285889&amp;width=2000</image>
     <description>19 individual alabaster shades in a composed cluster. Each glows with warm natural stone light. For large dining rooms and living rooms with high ceilings.</description>
@@ -3246,23 +3257,12 @@
     <description>Round oak veneer side table at 70cm in Black Oiled Oak or Walnut. Shares its finish with the AMALFI Dining Table for connected living spaces.</description>
   </item>
   <item>
-    <ean>6152800369307</ean>
-    <title>MILANO Adjustable pendant bronze</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>590.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/milano-adjustable-pendant-bronze?variant=54155161796937</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0487.png?v=1775589920&amp;width=2000</image>
-    <description>Bronze pendant with a pulley system for adjustable hanging height after installation. Lower for intimate dinners, higher to open the room. Warm, dimmable light.</description>
-  </item>
-  <item>
     <ean>6152835518572</ean>
     <title>CIRO Wall light up-down outdoor</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>298.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>46</stock_quantity>
+    <stock_quantity>42</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/ciro-wall-light-up-down-outdoor?variant=54151634878793</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/CIROUp-downlightbronze.jpg?v=1775552825&amp;width=2000</image>
     <description>Bronze outdoor wall light with upward and downward beams. Illuminates the wall above and the path below for a richer exterior lighting effect than a downlight alone.</description>
@@ -3273,7 +3273,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>740.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/viglia-pendant?variant=54102200025417</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100439-TheGrandInterior.jpg?v=1775042733&amp;width=2000</image>
     <description>Circular pendant with distributed diffusers for even, architectural ceiling light across the full diameter. For dining rooms that want presence without concentration.</description>
@@ -3372,7 +3372,7 @@
     <product_type>Furniture &gt; Side Tables</product_type>
     <rrp_incl_vat>690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>26</stock_quantity>
+    <stock_quantity>24</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/chloe-side-table?variant=53262147060041</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0741.jpg?v=1762294132&amp;width=2000</image>
     <description>Compact round solid oak side table at 38cm diameter, 50cm height on a slim metal base. Clean, warm, and versatile for narrow spaces and single chairs.</description>
@@ -3460,7 +3460,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>2150.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/riva-pendant?variant=52379038974281</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/riva-pendant.png?v=1748287985&amp;width=2000</image>
     <description>Sculptural brushed bronze pendant in stainless steel. No shade, no diffuser. Just architectural metal form and integrated LED light for rooms that want a bold statement.</description>
@@ -3508,6 +3508,39 @@
     <url>https://www.thegrandcollection.eu/products/alba-bench?variant=52378968752457</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/s1a0609.jpg?v=1748286965&amp;width=2000</image>
     <description>Upholstered 170cm bench in White Beige luxury weave fabric. Low and calm, for the end of a bed, a hallway or along the dining table.</description>
+  </item>
+  <item>
+    <ean>6152800528513</ean>
+    <title>ANNA Bar Chair - Bronze</title>
+    <product_type>Furniture &gt; Bar Stools</product_type>
+    <rrp_incl_vat>1050.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>6</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/anna-bar-chair?variant=52378966032713</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-bar-chair.png?v=1768135772&amp;width=2000</image>
+    <description>Cashmere and woven fabric bar stool in three colourways including a Bronze metal frame option. Pairs naturally with the ANNA Dining Chair at the table.</description>
+  </item>
+  <item>
+    <ean>6151106492443</ean>
+    <title>ANNA Bar Chair - Greige Cashmere</title>
+    <product_type>Furniture &gt; Bar Stools</product_type>
+    <rrp_incl_vat>980.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/anna-bar-chair?variant=52881654841673</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-cashmere-barstool_4881088c-5cd2-44f5-bc03-00394cda265c.jpg?v=1768135772&amp;width=2000</image>
+    <description>Cashmere and woven fabric bar stool in three colourways including a Bronze metal frame option. Pairs naturally with the ANNA Dining Chair at the table.</description>
+  </item>
+  <item>
+    <ean>6152800532565</ean>
+    <title>ANNA Bar Chair - White Beige</title>
+    <product_type>Furniture &gt; Bar Stools</product_type>
+    <rrp_incl_vat>1050.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>5</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/anna-bar-chair?variant=52881654874441</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-weefstof-barstool-2_88310287-e9a4-46b6-8652-331a70b709d6.jpg?v=1768135772&amp;width=2000</image>
+    <description>Cashmere and woven fabric bar stool in three colourways including a Bronze metal frame option. Pairs naturally with the ANNA Dining Chair at the table.</description>
   </item>
   <item>
     <ean>6151148729750</ean>
@@ -3559,7 +3592,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/roberto-pendant?variant=52881867014473</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-2513.jpg?v=1748284408&amp;width=2000</image>
     <description>Rounded alabaster pendant in 15, 20, or 25cm. Softer and more organic than the LUIGI. Warm, natural stone light for dining tables and bedrooms.</description>
@@ -3581,7 +3614,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>1250.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>4</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/roberto-pendant?variant=52378798162249</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/cdbdc6e3-c27d-449d-98ea-c90110932038_7d99757f-71d4-45e9-9121-1a69bf9ac18c.jpg?v=1756928227&amp;width=2000</image>
     <description>Rounded alabaster pendant in 15, 20, or 25cm. Softer and more organic than the LUIGI. Warm, natural stone light for dining tables and bedrooms.</description>
@@ -3592,7 +3625,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>2390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/carlo-ring-chandelier-set-of-4?variant=52378771980617</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Carloringbronze.png?v=1795599867&amp;width=2000</image>
     <description>Four circular ring pendants in brushed steel, each emitting a continuous line of light. An architectural cluster installation for contemporary dining rooms and open-plan spaces.</description>
@@ -3779,7 +3812,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/liv-onyx-bookstand-set-of-2?variant=54561195295049</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/OnyxbookstandLIV.jpg?v=1780847861&amp;width=2000</image>
     <description>Two natural onyx bookstands for composed book and object displays. Deep swirling colour unique to every piece. A meaningful material upgrade at the surface.</description>
@@ -3794,6 +3827,17 @@
     <url>https://www.thegrandcollection.eu/products/dante-nightstand?variant=54557676208457</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/DANTENightstand.jpg?v=1780748247&amp;width=2000</image>
     <description>Bronze-framed wood veneer nightstand, the most refined bedside piece in the collection. Part of the DANTE system with the Desk Cabinet and Chest of Drawers.</description>
+  </item>
+  <item>
+    <ean>6156039996976</ean>
+    <title>ARCO Full Length Oval Mirror bronze</title>
+    <product_type>Decor &gt; Mirrors</product_type>
+    <rrp_incl_vat>1990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>1</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/arco-full-length-mirror-bronze?variant=54231957242185</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ARCOMIRROR.png?v=1776619861&amp;width=2000</image>
+    <description>200cm oval full-length wall mirror with a slim bronze frame. Soft, organic silhouette for bedrooms and dressing areas that want warmth and refined scale.</description>
   </item>
   <item>
     <ean>6156039199162</ean>
@@ -4087,43 +4131,10 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>1450.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>28</stock_quantity>
+    <stock_quantity>25</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52379018395977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-l-on.jpg?v=1768137269&amp;width=2000</image>
     <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece. Warm, natural stone light extended into the room.</description>
-  </item>
-  <item>
-    <ean>6152800528513</ean>
-    <title>ANNA Bar Chair - Bronze</title>
-    <product_type>Furniture &gt; Bar Stools</product_type>
-    <rrp_incl_vat>1050.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/anna-bar-chair?variant=52378966032713</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-bar-chair.png?v=1768135772&amp;width=2000</image>
-    <description>Cashmere and woven fabric bar stool in three colourways including a Bronze metal frame option. Pairs naturally with the ANNA Dining Chair at the table.</description>
-  </item>
-  <item>
-    <ean>6151106492443</ean>
-    <title>ANNA Bar Chair - Greige Cashmere</title>
-    <product_type>Furniture &gt; Bar Stools</product_type>
-    <rrp_incl_vat>980.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/anna-bar-chair?variant=52881654841673</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-cashmere-barstool_4881088c-5cd2-44f5-bc03-00394cda265c.jpg?v=1768135772&amp;width=2000</image>
-    <description>Cashmere and woven fabric bar stool in three colourways including a Bronze metal frame option. Pairs naturally with the ANNA Dining Chair at the table.</description>
-  </item>
-  <item>
-    <ean>6152800532565</ean>
-    <title>ANNA Bar Chair - White Beige</title>
-    <product_type>Furniture &gt; Bar Stools</product_type>
-    <rrp_incl_vat>1050.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/anna-bar-chair?variant=52881654874441</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-weefstof-barstool-2_88310287-e9a4-46b6-8652-331a70b709d6.jpg?v=1768135772&amp;width=2000</image>
-    <description>Cashmere and woven fabric bar stool in three colourways including a Bronze metal frame option. Pairs naturally with the ANNA Dining Chair at the table.</description>
   </item>
   <item>
     <ean>6152800738721</ean>
@@ -4164,7 +4175,7 @@
     <product_type>Decor &gt; Mirrors</product_type>
     <rrp_incl_vat>1290.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/wave-full-length-mirror?variant=52378894008649</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-5862.png?v=1748285779&amp;width=2000</image>
     <description>Full-length mirror with an undulating sculptural frame. Reads as a design object as much as a mirror, for bedrooms, dressing rooms and hallways.</description>
@@ -4670,7 +4681,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>7690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/giuseppe-alabaster-ring-composition-of-3?variant=55007887360329</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-0405.jpg?v=1787603682&amp;width=2000</image>
     <description>Three-ring alabaster chandelier in Brass or Bronze. Rings at 87, 68 and 53cm for stairwells, entrance halls, and large dining rooms.</description>
@@ -4692,7 +4703,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>1390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>4</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rosewood-dining-table-pebble-shape?variant=54937417613641</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Rosewooddiningtable.jpg?v=1785053680&amp;width=2000</image>
     <description>Compact pebble-shaped dining table in black oak veneer with an antique bronze detail. 95 by 65cm for small apartments, restaurants, and hotel rooms.</description>
@@ -4769,7 +4780,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
+    <stock_quantity>10</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/jen-wall-light-bulgary-s-18?variant=54248747270473</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/WLYS134A-BUJENBulgary.jpg?v=1776860321&amp;width=2000</image>
     <description>Compact sculptural Calacatta Viola Vagli marble wall light in 18cm or 22cm. Rare stone, violet-purple veining, lit from within. Unique on every wall it touches.</description>
@@ -4780,21 +4791,10 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>450.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>13</stock_quantity>
+    <stock_quantity>11</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/jen-wall-light-bulgary-s-18?variant=54248747303241</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/WLYS134A-BU_JEN_Bulgary_22.jpg?v=1776860772&amp;width=2000</image>
     <description>Compact sculptural Calacatta Viola Vagli marble wall light in 18cm or 22cm. Rare stone, violet-purple veining, lit from within. Unique on every wall it touches.</description>
-  </item>
-  <item>
-    <ean>6156039996976</ean>
-    <title>ARCO Full Length Oval Mirror bronze</title>
-    <product_type>Decor &gt; Mirrors</product_type>
-    <rrp_incl_vat>1990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/arco-full-length-mirror-bronze?variant=54231957242185</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ARCOMIRROR.png?v=1776619861&amp;width=2000</image>
-    <description>200cm oval full-length wall mirror with a slim bronze frame. Soft, organic silhouette for bedrooms and dressing areas that want warmth and refined scale.</description>
   </item>
   <item>
     <ean>6152815814823</ean>
@@ -4857,7 +4857,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>950.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>24</stock_quantity>
+    <stock_quantity>23</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/adore-wall-light-bronze-m?variant=54162076762441</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ADOREM.jpg?v=1775632983&amp;width=2000</image>
     <description>Softly rounded bronze wall light in Medium and Large. Calm, sculptural form with warm ambient light for bedrooms, corridors, and entrance halls.</description>
@@ -4868,7 +4868,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>1290.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>11</stock_quantity>
+    <stock_quantity>10</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/adore-wall-light-bronze-m?variant=54162061099337</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ADORE_Wall_light_L.jpg?v=1775654921&amp;width=2000</image>
     <description>Softly rounded bronze wall light in Medium and Large. Calm, sculptural form with warm ambient light for bedrooms, corridors, and entrance halls.</description>
@@ -4901,7 +4901,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>218.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>77</stock_quantity>
+    <stock_quantity>73</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vitolo-garden-wall-light?variant=54151609909577</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-0174.jpg?v=1791314831&amp;width=2000</image>
     <description>Bronze outdoor wall downlight for entrances and terrace walls. Directed light below without glare. Weather-resistant and pairs with the CIRO Up-Down.</description>
@@ -4912,7 +4912,7 @@
     <product_type>Lighting &gt; Outdoor Lights</product_type>
     <rrp_incl_vat>148.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>89</stock_quantity>
+    <stock_quantity>81</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/cigar-garden-light?variant=54150987317577</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/CIGAR_Garden_light_bronze.png?v=1775550375&amp;width=2000</image>
     <description>Slim cylindrical freestanding garden light in bronze. A design object in the garden bed by day, a warm light source at night. Weather-resistant finish.</description>
@@ -4934,7 +4934,7 @@
     <product_type>Lighting &gt; Floor Lamps</product_type>
     <rrp_incl_vat>790.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
+    <stock_quantity>11</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/brivido-floor-lamp?variant=54102199828809</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100373-TheGrandInterior.jpg?v=1775072920&amp;width=2000</image>
     <description>Minimal floor lamp with a weighted base and slim upright profile. Warm ambient light for living rooms, lounge areas and home offices.</description>
@@ -5066,7 +5066,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>790.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>29</stock_quantity>
+    <stock_quantity>25</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-wall-light-three-rings?variant=53528426250569</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-wall-light-l-2.jpg?v=1762293876&amp;width=2000</image>
     <description>Three circular rings in antique bronze for larger wall sections and taller rooms. More vertical presence and light output than the two-ring version.</description>
@@ -5077,7 +5077,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>645.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>36</stock_quantity>
+    <stock_quantity>34</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-wall-light-two-rings?variant=53528426217801</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-wall-light-m.jpg?v=1762293876&amp;width=2000</image>
     <description>Two circular rings in antique bronze, vertically arranged on the wall. Layered, rhythmic, and architectural. A wall light that earns its place as a design element.</description>
@@ -5088,7 +5088,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>540.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>13</stock_quantity>
+    <stock_quantity>12</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-pendant-two-rings?variant=53528426152265</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-pendant-medium.jpg?v=1762293869&amp;width=2000</image>
     <description>Two antique bronze rings with alabaster diffusers at 42cm. Layered stone halos with more rhythm and output than a single ring for dining rooms and living areas.</description>
@@ -5099,7 +5099,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>420.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>22</stock_quantity>
+    <stock_quantity>21</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-pendant-one-ring?variant=53528425759049</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-pendant-s.jpg?v=1762293870&amp;width=2000</image>
     <description>Single antique bronze ring with alabaster diffuser at 28cm. A focused, restrained natural stone halo for spaces where a compact pendant is all that is needed.</description>
@@ -5114,6 +5114,39 @@
     <url>https://www.thegrandcollection.eu/products/montella-table-lamp?variant=53262153318729</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/the-grand-montella.jpg?v=1762294269&amp;width=2000</image>
     <description>Stainless steel and travertine table lamp in a distinct form from the QUITO and ROCCO. Same warm stone material, different silhouette for the bedside or console.</description>
+  </item>
+  <item>
+    <ean>6152817440457</ean>
+    <title>KIMBERLY Arm Chair - Green</title>
+    <product_type>Furniture &gt; Lounge Chairs</product_type>
+    <rrp_incl_vat>1380.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>19</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/kimberly-arm-chair?variant=53262264533321</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/kimberly-arm-chair-green-2-2517-4.jpg?v=1769634746&amp;width=2000</image>
+    <description>Luxury woven fabric lounge chair in Green, Beige, or Burgundy. One of the most colour-expressive lounge chairs in the collection at a quality price point.</description>
+  </item>
+  <item>
+    <ean>6152807382361</ean>
+    <title>KIMBERLY Arm Chair - Beige</title>
+    <product_type>Furniture &gt; Lounge Chairs</product_type>
+    <rrp_incl_vat>1380.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>4</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/kimberly-arm-chair?variant=53262264467785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/kimberly-arm-chair-green-2-2517-4.jpg?v=1769634746&amp;width=2000</image>
+    <description>Luxury woven fabric lounge chair in Green, Beige, or Burgundy. One of the most colour-expressive lounge chairs in the collection at a quality price point.</description>
+  </item>
+  <item>
+    <ean>6152807349340</ean>
+    <title>KIMBERLY Arm Chair - Burgundy</title>
+    <product_type>Furniture &gt; Lounge Chairs</product_type>
+    <rrp_incl_vat>1380.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>12</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/kimberly-arm-chair?variant=53262264500553</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/kimbelrly-chair-burgundy-3-2517-27.jpg?v=1769634746&amp;width=2000</image>
+    <description>Luxury woven fabric lounge chair in Green, Beige, or Burgundy. One of the most colour-expressive lounge chairs in the collection at a quality price point.</description>
   </item>
   <item>
     <ean>6152811118192</ean>
@@ -5517,7 +5550,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>4990.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>11</stock_quantity>
+    <stock_quantity>10</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/giuseppe-ring-lamp-set-of-2?variant=52378890633545</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/D1045CCF-9EA6-4666-A11F-A6F417D738CD.jpg?v=1787604460&amp;width=2000</image>
     <description>Two circular alabaster ring pendants designed as a composed installation. Warm stone light for dining rooms and living areas. Pairs with the Set of 6 for larger spaces.</description>
@@ -5539,7 +5572,7 @@
     <product_type>Furniture &gt; Coffee Tables</product_type>
     <rrp_incl_vat>1190.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>0</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/adrian-coffee-table?variant=52378877460809</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/adrian-coffee-table.jpg?v=1748285432&amp;width=2000</image>
     <description>Sculptural coffee table in wood veneer with a metal-coated base. 130x70x42cm. A quiet, structured presence that lets the room around it stand out.</description>
@@ -6826,7 +6859,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>1190.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gia-cocktail-table?variant=55283597508937</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ChatGPTImageSep8_2026_11_10_48AM.png?v=1788858671&amp;width=2000</image>
     <description>Tall cocktail table, 58cm diameter and 106cm high, with a ceramic top on a sculptural bronze base. For bars, kitchen corners and standing drinks.</description>
@@ -6859,7 +6892,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>3290.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/four-seasons-chandelier?variant=55252147601737</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Fourseasonschandelier.jpg?v=1788505381&amp;width=2000</image>
     <description>Chandelier in cloudy white glass, 160 cm long, with a soft diffused glow. Sized for dining tables, kitchen islands and open hallways.</description>
@@ -7420,7 +7453,7 @@
     <product_type>Lighting &gt; Outdoor Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>100</stock_quantity>
+    <stock_quantity>92</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rio-garden-path-lighter?variant=54150888718665</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RIOPathlighteroutdoor.png?v=1775549838&amp;width=2000</image>
     <description>Low bronze path light post for garden walks and terrace edges. Works in multiples for even, welcoming path lighting with a warm bronze finish.</description>
@@ -7431,7 +7464,7 @@
     <product_type>Lighting &gt; Outdoor Lights</product_type>
     <rrp_incl_vat>195.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>97</stock_quantity>
+    <stock_quantity>89</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/ravelle-integrated-ground-spot-outdoor?variant=54150740771145</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RAVELLEIntegratedgroundspotlight.png?v=1775547338&amp;width=2000</image>
     <description>Flush-mounted ground bronze exterior spot for terraces and paths. No visible fitting during the day. Warm light directed upward through a protected lens.</description>
@@ -7472,7 +7505,7 @@
   <item>
     <ean>6152830752766</ean>
     <title>FOUR SEASONS lounge set outdoor - Right Corner</title>
-    <product_type />
+    <product_type>Furniture &gt; Sofas</product_type>
     <rrp_incl_vat>9790.00</rrp_incl_vat>
     <currency>EUR</currency>
     <stock_quantity>8</stock_quantity>
@@ -7483,7 +7516,7 @@
   <item>
     <ean>9506814181764</ean>
     <title>FOUR SEASONS lounge set outdoor - Left Corner</title>
-    <product_type />
+    <product_type>Furniture &gt; Sofas</product_type>
     <rrp_incl_vat>9790.00</rrp_incl_vat>
     <currency>EUR</currency>
     <stock_quantity>0</stock_quantity>
@@ -7706,7 +7739,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>545.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/cascade-wall-light?variant=53594578026825</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Cascadewalllightfrostedglass2-TheGrandInterior.jpg?v=1767194531&amp;width=2000</image>
     <description>Frosted twisted glass wall light in bronze. Pairs naturally with the Cascade Chandelier. Soft, warm ambient light for dining rooms, living rooms, and corridors.</description>
@@ -7717,7 +7750,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>3290.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>1</stock_quantity>
+    <stock_quantity>0</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/cascade-chandelier?variant=53594577994057</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/CascadeChandelierfrostedglass-out-TheGrandInterior.jpg?v=1767194457&amp;width=2000</image>
     <description>Classic multi-arm chandelier with frosted glass shades in a bronze metal frame. Good, warm light output for dining rooms where atmosphere and brightness both matter.</description>
@@ -7893,7 +7926,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>660.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>28</stock_quantity>
+    <stock_quantity>27</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/bamboo-pendant-three-ring?variant=53528426185033</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bamboo-pendant-large.jpg?v=1762293870&amp;width=2000</image>
     <description>Three antique bronze rings with alabaster diffusers at 56cm. The fullest expression of the BAMBOO system for dining rooms and spaces with enough ceiling height.</description>
@@ -7926,7 +7959,7 @@
     <product_type>Furniture &gt; Ottomans</product_type>
     <rrp_incl_vat>1190.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/alana-vanity-stool?variant=53262152794441</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-1399-2.jpg?v=1762294260&amp;width=2000</image>
     <description>Compact vanity stool in beige luxury woven fabric, 68x49cm. A soft, composed seat for dressing tables and bedroom vanity corners.</description>
@@ -7985,39 +8018,6 @@
     <url>https://www.thegrandcollection.eu/products/alexis-cabinet?variant=53262143488329</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/alexis-cabinet-2.jpg?v=1762294040&amp;width=2000</image>
     <description>Black oak storage cabinet with a sculpted three-dimensional facade. Catches the light differently across the day. Strong material character at an accessible price.</description>
-  </item>
-  <item>
-    <ean>6152817440457</ean>
-    <title>KIMBERLY Arm Chair - Green</title>
-    <product_type>Furniture &gt; Lounge Chairs</product_type>
-    <rrp_incl_vat>1380.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>20</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/kimberly-arm-chair?variant=53262264533321</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/kimberly-arm-chair-green-2-2517-4.jpg?v=1769634746&amp;width=2000</image>
-    <description>Luxury woven fabric lounge chair in Green, Beige, or Burgundy. One of the most colour-expressive lounge chairs in the collection at a quality price point.</description>
-  </item>
-  <item>
-    <ean>6152807382361</ean>
-    <title>KIMBERLY Arm Chair - Beige</title>
-    <product_type>Furniture &gt; Lounge Chairs</product_type>
-    <rrp_incl_vat>1380.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/kimberly-arm-chair?variant=53262264467785</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/kimberly-arm-chair-green-2-2517-4.jpg?v=1769634746&amp;width=2000</image>
-    <description>Luxury woven fabric lounge chair in Green, Beige, or Burgundy. One of the most colour-expressive lounge chairs in the collection at a quality price point.</description>
-  </item>
-  <item>
-    <ean>6152807349340</ean>
-    <title>KIMBERLY Arm Chair - Burgundy</title>
-    <product_type>Furniture &gt; Lounge Chairs</product_type>
-    <rrp_incl_vat>1380.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/kimberly-arm-chair?variant=53262264500553</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/kimbelrly-chair-burgundy-3-2517-27.jpg?v=1769634746&amp;width=2000</image>
-    <description>Luxury woven fabric lounge chair in Green, Beige, or Burgundy. One of the most colour-expressive lounge chairs in the collection at a quality price point.</description>
   </item>
   <item>
     <ean>6152811076003</ean>
@@ -9411,7 +9411,7 @@
     <product_type>Lighting &gt; Floor Lamps</product_type>
     <rrp_incl_vat>1090.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>18</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gio-floor-lamp?variant=52378898399561</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fl2152-5.jpg?v=1748285831&amp;width=2000</image>
     <description>Alabaster floor lamp on a stainless steel stem in Brushed Brass or Smoke Bronze. 170cm high, dimmable LED. Warm natural stone light, unique in every piece.</description>
@@ -9422,7 +9422,7 @@
     <product_type>Lighting &gt; Floor Lamps</product_type>
     <rrp_incl_vat>1090.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
+    <stock_quantity>11</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gio-floor-lamp?variant=52881764286793</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/smoke-bronze-gio-floorlamp_29e78667-84dd-4fa9-bd2f-9aef3d53c633.jpg?v=1756927377&amp;width=2000</image>
     <description>Alabaster floor lamp on a stainless steel stem in Brushed Brass or Smoke Bronze. 170cm high, dimmable LED. Warm natural stone light, unique in every piece.</description>
