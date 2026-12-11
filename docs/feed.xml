@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-10T18:51:31Z" count="938">
+<products generated="2026-12-11T20:02:28Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -39,7 +39,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>138.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>102</stock_quantity>
+    <stock_quantity>100</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52881898438985</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2a4832eb-4a71-4bd2-9592-ee95e212a8dc_dc16a90d-3b29-487f-a111-a66a14c229f0.jpg?v=1769369629&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -182,7 +182,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>178.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-round?variant=53579500552521</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-beige-65-detail_ccd22cd2-c5a2-4f87-980e-732ae74efcf6.png?v=1756927820&amp;width=2000</image>
     <description>Micro leather round tray in Beige, Etoupe, or Chocolate. Three sizes from 25 to 67cm. A quality surface accent for coffee tables, sideboards, and consoles.</description>
@@ -248,7 +248,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>108.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>242</stock_quantity>
+    <stock_quantity>241</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vico-recessed-spotlight?variant=52881909023049</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a8629_8a0894d4-1b6a-4b4d-8ec8-426b2f9c1799.jpg?v=1756928627&amp;width=2000</image>
     <description>Recessed adjustable spotlight in Bronze, Brushed Brass, or Gun Black. No visible fitting body, just a refined trim ring and directional light. Dimmable LED.</description>
@@ -281,7 +281,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>2690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-rectangular?variant=52696997527881</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-240-oak-wood_20ebf5e1-0cc5-4e6f-add0-b07c751f68c4.jpg?v=1758143609&amp;width=2000</image>
     <description>Oak veneer dining table in Black Oiled Oak or Walnut. Three sizes from 180 to 300cm. Built to anchor a room for years.</description>
@@ -446,7 +446,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>159.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>154</stock_quantity>
+    <stock_quantity>150</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/torino-recessed-wall-light?variant=52881893163337</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/torino-wall-light-size-s-in-bronze_1264cdcc-155a-46de-812c-205c6ad5adeb.png?v=1756928396&amp;width=2000</image>
     <description>Slim recessed wall light with an elongated aperture in Small or Medium, Bronze or White. An architectural linear detail for contemporary interiors.</description>
@@ -721,7 +721,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>149.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>849</stock_quantity>
+    <stock_quantity>831</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/eleganza-adjustable-led-spot?variant=55301258445129</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0373-1-bronze_114d1c50-764e-4311-9db0-c44e11a5f07c.jpg?v=1768136145&amp;width=2000</image>
     <description>Recessed LED ceiling spot in Bronze, Black or White. Adjustable IP20 for accent lighting or fixed IP64 for bathrooms. Dimmable 2700K, driver included.</description>
@@ -824,6 +824,28 @@
     <url>https://www.thegrandcollection.eu/products/romeo-nightstand?variant=52379083637065</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/the-grand-interior-etc-9244-lr.jpg?v=1764362938&amp;width=2000</image>
     <description>Bronze-framed wood veneer nightstand in Bronze or Beige. Architectural at the bedside. Pairs naturally with the DANTE Desk Cabinet and Chest of Drawers.</description>
+  </item>
+  <item>
+    <ean>6152805556566</ean>
+    <title>SOLE Mini Tube Spot - Bronze</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>99.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/sole-mini-tube-spot?variant=53508809982281</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-tube-spot-primary.png?v=1768994058&amp;width=2000</image>
+    <description>Compact tube ceiling spot in Bronze or Black for display shelves and accent lighting. Small, directional, and affordable. Pairs well with the Ultra Mini version.</description>
+  </item>
+  <item>
+    <ean>6152802890809</ean>
+    <title>SOLE Mini Tube Spot - Black</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>99.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>5</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/sole-mini-tube-spot?variant=52379066630473</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-spot.png?v=1768994058&amp;width=2000</image>
+    <description>Compact tube ceiling spot in Bronze or Black for display shelves and accent lighting. Small, directional, and affordable. Pairs well with the Ultra Mini version.</description>
   </item>
   <item>
     <ean>6152800447432</ean>
@@ -1090,28 +1112,6 @@
     <description>Very low square coffee table at 100x100cm, 21cm height. In Charcoal Oak, Grey, or Taupe Lacquer. Designed in proportion with the MASSIMO Sofa system.</description>
   </item>
   <item>
-    <ean>6152805556566</ean>
-    <title>SOLE Mini Tube Spot - Bronze</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>99.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/sole-mini-tube-spot?variant=53508809982281</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-tube-spot-primary.png?v=1768994058&amp;width=2000</image>
-    <description>Compact tube ceiling spot in Bronze or Black for display shelves and accent lighting. Small, directional, and affordable. Pairs well with the Ultra Mini version.</description>
-  </item>
-  <item>
-    <ean>6152802890809</ean>
-    <title>SOLE Mini Tube Spot - Black</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>99.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/sole-mini-tube-spot?variant=52379066630473</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-spot.png?v=1768994058&amp;width=2000</image>
-    <description>Compact tube ceiling spot in Bronze or Black for display shelves and accent lighting. Small, directional, and affordable. Pairs well with the Ultra Mini version.</description>
-  </item>
-  <item>
     <ean>6152802694698</ean>
     <title>CALORE Recessed Wall Light - Small / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1200,6 +1200,28 @@
     <description>Round coffee table at 120cm diameter in Black Oiled Oak or Walnut. 34cm height. Pairs naturally with the AMALFI Dining Table in connected spaces.</description>
   </item>
   <item>
+    <ean>6152800099037</ean>
+    <title>MARIO Wall Light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>750.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/mario-wall-light?variant=52881812128073</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2322-1s_812f3701-29d6-44ba-a140-eef852f0c037.jpg?v=1768137878&amp;width=2000</image>
+    <description>Alabaster wall light in Medium and Large. Same material language as the MARIO Chandelier. Pairs naturally for a coherent natural stone lighting scheme.</description>
+  </item>
+  <item>
+    <ean>6152800137111</ean>
+    <title>MARIO Wall Light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>950.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/mario-wall-light?variant=52378971898185</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2322-1l.jpg?v=1748287011&amp;width=2000</image>
+    <description>Alabaster wall light in Medium and Large. Same material language as the MARIO Chandelier. Pairs naturally for a coherent natural stone lighting scheme.</description>
+  </item>
+  <item>
     <ean>6151108089061</ean>
     <title>CASTELLO Wall Light - Medium</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1266,28 +1288,6 @@
     <description>Bronze-framed alabaster wall light at an accessible price. Natural stone light quality for bedrooms and living rooms without the premium of larger stone fittings.</description>
   </item>
   <item>
-    <ean>6152800099037</ean>
-    <title>MARIO Wall Light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>750.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/mario-wall-light?variant=52881812128073</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2322-1s_812f3701-29d6-44ba-a140-eef852f0c037.jpg?v=1768137878&amp;width=2000</image>
-    <description>Alabaster wall light in Medium and Large. Same material language as the MARIO Chandelier. Pairs naturally for a coherent natural stone lighting scheme.</description>
-  </item>
-  <item>
-    <ean>6152800137111</ean>
-    <title>MARIO Wall Light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>950.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/mario-wall-light?variant=52378971898185</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2322-1l.jpg?v=1748287011&amp;width=2000</image>
-    <description>Alabaster wall light in Medium and Large. Same material language as the MARIO Chandelier. Pairs naturally for a coherent natural stone lighting scheme.</description>
-  </item>
-  <item>
     <ean>6152800122162</ean>
     <title>MARIO Pendant</title>
     <product_type>Lighting &gt; Ceiling Lights</product_type>
@@ -1297,6 +1297,39 @@
     <url>https://www.thegrandcollection.eu/products/mario-pendant?variant=52378893189449</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-8960.png?v=1785472103&amp;width=2000</image>
     <description>Alabaster and brushed brass pendant that pairs naturally with the MARIO Chandelier and Wall Light. Warm diffused stone light for a coherent natural stone scheme.</description>
+  </item>
+  <item>
+    <ean>6156041044009</ean>
+    <title>RONDO Conical Wall Light - Smal 16</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>220.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740540745</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDOSBronze.jpg?v=1780835072&amp;width=2000</image>
+    <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
+  </item>
+  <item>
+    <ean>6156041155194</ean>
+    <title>RONDO Conical Wall Light - Medium 22</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>270.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740573513</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDO_M.jpg?v=1780835270&amp;width=2000</image>
+    <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
+  </item>
+  <item>
+    <ean>6156041160150</ean>
+    <title>RONDO Conical Wall Light - Large 28</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>320.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740606281</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDO_L.jpg?v=1780835288&amp;width=2000</image>
+    <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
   </item>
   <item>
     <ean>6152807675609</ean>
@@ -1420,39 +1453,6 @@
     <description>Oak veneer dining table in Light Oak or Black Oiled Oak, 240 or 300cm. Clean geometry, no unnecessary detail. Lacquer-protected finish.</description>
   </item>
   <item>
-    <ean>6156041044009</ean>
-    <title>RONDO Conical Wall Light - Smal 16</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>220.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740540745</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDOSBronze.jpg?v=1780835072&amp;width=2000</image>
-    <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
-  </item>
-  <item>
-    <ean>6156041155194</ean>
-    <title>RONDO Conical Wall Light - Medium 22</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>270.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740573513</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDO_M.jpg?v=1780835270&amp;width=2000</image>
-    <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
-  </item>
-  <item>
-    <ean>6156041160150</ean>
-    <title>RONDO Conical Wall Light - Large 28</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>320.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/rondo-wall-light-bronze?variant=54560740606281</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/RONDO_L.jpg?v=1780835288&amp;width=2000</image>
-    <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
-  </item>
-  <item>
     <ean>6152844965930</ean>
     <title>ROSEWOOD Bedside lamp bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1486,6 +1486,28 @@
     <description>The smallest tube spot in the collection. In Black or Bronze, for precise accent lighting of shelves and small objects where fitting size really matters.</description>
   </item>
   <item>
+    <ean>6152849480421</ean>
+    <title>ESSENZA Spot Light - Bronze</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>179.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>63</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=53402053706057</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot-light-primary.png?v=1768994000&amp;width=2000</image>
+    <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
+  </item>
+  <item>
+    <ean>6152849477483</ean>
+    <title>ESSENZA Spot Light - Black</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>169.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>39</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=52379064041801</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot.png?v=1768994000&amp;width=2000</image>
+    <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
+  </item>
+  <item>
     <ean>6152808342371</ean>
     <title>RUBY Side Table</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -1517,28 +1539,6 @@
     <url>https://www.thegrandcollection.eu/products/gary-wall-lamp-bulgary?variant=54248882340169</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/GarywalllightM.jpg?v=1776861362&amp;width=2000</image>
     <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
-  </item>
-  <item>
-    <ean>6152849480421</ean>
-    <title>ESSENZA Spot Light - Bronze</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>179.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>63</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=53402053706057</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot-light-primary.png?v=1768994000&amp;width=2000</image>
-    <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
-  </item>
-  <item>
-    <ean>6152849477483</ean>
-    <title>ESSENZA Spot Light - Black</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>169.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>39</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=52379064041801</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot.png?v=1768994000&amp;width=2000</image>
-    <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
   </item>
   <item>
     <ean>6151135721705</ean>
@@ -2069,6 +2069,17 @@
     <description>Long, low side table at 100x45cm, 33cm height in four finishes. Runs alongside a sofa as a continuous surface. Designed for the MASSIMO system and beyond.</description>
   </item>
   <item>
+    <ean>6152816969935</ean>
+    <title>BELLAGIO Side Table Round</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>650.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>8</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/bellagio-side-table-round?variant=53262147420489</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/twist-end-table.png?v=1762294142&amp;width=2000</image>
+    <description>Compact leather-wrapped round side table at 39cm diameter, 49cm height. Soft, tactile, and warm beside fabric sofas and upholstered chairs.</description>
+  </item>
+  <item>
     <ean>6152817926951</ean>
     <title>AMALIA Mirror - 100cm</title>
     <product_type>Decor &gt; Mirrors</product_type>
@@ -2212,15 +2223,48 @@
     <description>Compact side table with clear geometry and a light silhouette. Sits quietly beside a sofa or lounge chair without demanding attention from the room.</description>
   </item>
   <item>
-    <ean>6152816969935</ean>
-    <title>BELLAGIO Side Table Round</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>650.00</rrp_incl_vat>
+    <ean>6152805045039</ean>
+    <title>GIULI Coffee Table - 76 cm / Light Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1050.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>8</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/bellagio-side-table-round?variant=53262147420489</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/twist-end-table.png?v=1762294142&amp;width=2000</image>
-    <description>Compact leather-wrapped round side table at 39cm diameter, 49cm height. Soft, tactile, and warm beside fabric sofas and upholstered chairs.</description>
+    <stock_quantity>3</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=53610118414665</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/74c520d2-c6a8-46fa-bd18-aa4137b28b43-TheGrandInterior.jpg?v=1773475925&amp;width=2000</image>
+    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
+  </item>
+  <item>
+    <ean>6156048540528</ean>
+    <title>GIULI Coffee Table - 76 cm / Black Oiled Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1050.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=55105550778697</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Giuli_black_oak_side_59917ea6-9146-4589-a7ab-b42da1021e75.png?v=1787212058&amp;width=2000</image>
+    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
+  </item>
+  <item>
+    <ean>6152805052075</ean>
+    <title>GIULI Coffee Table - 106 cm / Light Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>5</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=53610118447433</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/59395230-130d-42c3-90a0-a68738fce92d_-_The_Grand_Interior.jpg?v=1773475925&amp;width=2000</image>
+    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
+  </item>
+  <item>
+    <ean>6156048531571</ean>
+    <title>GIULI Coffee Table - 106 cm / Black Oiled Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=55105550811465</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/giuli_coffee_table_106cm_f988b177-e835-4d27-b9ba-95a8d065446b.png?v=1787211937&amp;width=2000</image>
+    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
   </item>
   <item>
     <ean>6152837427483</ean>
@@ -2399,48 +2443,26 @@
     <description>Compact U-shaped side table in Light or Black Oiled Oak. Slides over a sofa arm or chair leg to put a surface exactly where you need it.</description>
   </item>
   <item>
-    <ean>6152805045039</ean>
-    <title>GIULI Coffee Table - 76 cm / Light Oak</title>
+    <ean>6152816833809</ean>
+    <title>BELLAGIO Coffee Table Round - 80cm</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1050.00</rrp_incl_vat>
+    <rrp_incl_vat>1090.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=53610118414665</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/74c520d2-c6a8-46fa-bd18-aa4137b28b43-TheGrandInterior.jpg?v=1773475925&amp;width=2000</image>
-    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
+    <stock_quantity>13</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/bellagio-coffee-table-round?variant=54941571842377</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bellagio_coffee_table.jpg?v=1771785091&amp;width=2000</image>
+    <description>Round coffee table at 90cm diameter wrapped in high-quality micro leather. Tactile, warm, and perfectly suited to living rooms built around soft materials.</description>
   </item>
   <item>
-    <ean>6156048540528</ean>
-    <title>GIULI Coffee Table - 76 cm / Black Oiled Oak</title>
+    <ean />
+    <title>BELLAGIO Coffee Table Round - 100cm</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1050.00</rrp_incl_vat>
+    <rrp_incl_vat>1290.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=55105550778697</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Giuli_black_oak_side_59917ea6-9146-4589-a7ab-b42da1021e75.png?v=1787212058&amp;width=2000</image>
-    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
-  </item>
-  <item>
-    <ean>6152805052075</ean>
-    <title>GIULI Coffee Table - 106 cm / Light Oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1390.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=53610118447433</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/59395230-130d-42c3-90a0-a68738fce92d_-_The_Grand_Interior.jpg?v=1773475925&amp;width=2000</image>
-    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
-  </item>
-  <item>
-    <ean>6156048531571</ean>
-    <title>GIULI Coffee Table - 106 cm / Black Oiled Oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1390.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/giuli-coffee-table?variant=55105550811465</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/giuli_coffee_table_106cm_f988b177-e835-4d27-b9ba-95a8d065446b.png?v=1787211937&amp;width=2000</image>
-    <description>Pebble-shaped coffee table in oak veneer, 76 and 106 cm. Pairs naturally with the GIULI Dining Table. Use one size or layer both.</description>
+    <stock_quantity>18</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/bellagio-coffee-table-round?variant=54941571875145</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bellagio_coffee_table.jpg?v=1771785091&amp;width=2000</image>
+    <description>Round coffee table at 90cm diameter wrapped in high-quality micro leather. Tactile, warm, and perfectly suited to living rooms built around soft materials.</description>
   </item>
   <item>
     <ean>6152807758739</ean>
@@ -2481,7 +2503,7 @@
     <product_type>Furniture &gt; Dining Chairs</product_type>
     <rrp_incl_vat>630.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>42</stock_quantity>
+    <stock_quantity>41</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/valeria-dining-chair?variant=52379078787401</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/valeria-dining-chair-primary.png?v=1768133848&amp;width=2000</image>
     <description>Hand-stitched leather dining chair with a generous curved seat in Beige. Crafted leather quality at a mid-range per-chair price.</description>
@@ -2738,28 +2760,6 @@
     <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068140873</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-0429.jpg?v=1787652491&amp;width=2000</image>
     <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
-  </item>
-  <item>
-    <ean>6152816833809</ean>
-    <title>BELLAGIO Coffee Table Round - 80cm</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1090.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>13</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/bellagio-coffee-table-round?variant=54941571842377</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bellagio_coffee_table.jpg?v=1771785091&amp;width=2000</image>
-    <description>Round coffee table at 90cm diameter wrapped in high-quality micro leather. Tactile, warm, and perfectly suited to living rooms built around soft materials.</description>
-  </item>
-  <item>
-    <ean />
-    <title>BELLAGIO Coffee Table Round - 100cm</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1290.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>18</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/bellagio-coffee-table-round?variant=54941571875145</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bellagio_coffee_table.jpg?v=1771785091&amp;width=2000</image>
-    <description>Round coffee table at 90cm diameter wrapped in high-quality micro leather. Tactile, warm, and perfectly suited to living rooms built around soft materials.</description>
   </item>
   <item>
     <ean>6152810680690</ean>
@@ -5781,7 +5781,7 @@
     <product_type>Furniture &gt; Coffee Tables</product_type>
     <rrp_incl_vat>2390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/brio-rectangular-coffee-table?variant=52378755858761</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/4b44a3fe-9696-45d2-8a26-5aca5d6ac32c.jpg?v=1748283987&amp;width=2000</image>
     <description>Rectangular coffee table with Calacatta Marble top and wood base. 150x85cm, 39cm height. Pairs beautifully with the BRIO Dining Table.</description>
