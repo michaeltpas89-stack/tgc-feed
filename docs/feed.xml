@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-11T20:02:28Z" count="938">
+<products generated="2026-12-12T18:51:57Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -39,7 +39,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>138.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>100</stock_quantity>
+    <stock_quantity>98</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52881898438985</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2a4832eb-4a71-4bd2-9592-ee95e212a8dc_dc16a90d-3b29-487f-a111-a66a14c229f0.jpg?v=1769369629&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -281,7 +281,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>2690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-rectangular?variant=52696997527881</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-240-oak-wood_20ebf5e1-0cc5-4e6f-add0-b07c751f68c4.jpg?v=1758143609&amp;width=2000</image>
     <description>Oak veneer dining table in Black Oiled Oak or Walnut. Three sizes from 180 to 300cm. Built to anchor a room for years.</description>
@@ -1458,7 +1458,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>238.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
     <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, at a similar price and with the same practical function.</description>
@@ -2289,6 +2289,17 @@
     <description>Round antique bronze planter in 45 or 60cm diameter. Warm, aged finish for indoor use. Softer and more sculptural than the square version.</description>
   </item>
   <item>
+    <ean>6152817532596</ean>
+    <title>VALERIA Dining Chair</title>
+    <product_type>Furniture &gt; Dining Chairs</product_type>
+    <rrp_incl_vat>630.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>42</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/valeria-dining-chair?variant=52379078787401</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/valeria-dining-chair-primary.png?v=1768133848&amp;width=2000</image>
+    <description>Hand-stitched leather dining chair with a generous curved seat in Beige. Crafted leather quality at a mid-range per-chair price.</description>
+  </item>
+  <item>
     <ean>6152803761702</ean>
     <title>OYSTER Side Table - Gun Metal</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -2496,17 +2507,6 @@
     <url>https://www.thegrandcollection.eu/products/solea-candle-holder?variant=53445595857225</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/solea-l.jpg?v=1762294091&amp;width=2000</image>
     <description>White alabaster candle holder in Small, Medium, or Large. Glows warmly and uniquely when lit. Natural stone that no synthetic material can replicate.</description>
-  </item>
-  <item>
-    <ean>6152817532596</ean>
-    <title>VALERIA Dining Chair</title>
-    <product_type>Furniture &gt; Dining Chairs</product_type>
-    <rrp_incl_vat>630.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>41</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/valeria-dining-chair?variant=52379078787401</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/valeria-dining-chair-primary.png?v=1768133848&amp;width=2000</image>
-    <description>Hand-stitched leather dining chair with a generous curved seat in Beige. Crafted leather quality at a mid-range per-chair price.</description>
   </item>
   <item>
     <ean>6152846858810</ean>
@@ -3664,6 +3664,50 @@
     <description>Minimal Smoke Wood matte veneer nightstand. Clean, warm, and unfussy at the bedside. Pairs naturally with the LUCA Cabinet in the same finish.</description>
   </item>
   <item>
+    <ean>9509179855615</ean>
+    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / light oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1890.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477931849</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanocoffeetablelightoakrectangular.jpg?v=1793469491&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
+    <ean>9507663722351</ean>
+    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / Black Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1890.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477964617</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/SilvanoCoffeeTable140cmblackoak.jpg?v=1793469491&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
+    <ean>9504376358228</ean>
+    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / light oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477997385</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Coffee_table_the_grand.jpg?v=1793469512&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
+    <ean>9508867159967</ean>
+    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / Black Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804478030153</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanosquareblackoak.jpg?v=1793469491&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
     <ean>6152803131178</ean>
     <title>SHADE Cylinder 40xH30 - Champagne</title>
     <product_type>Lighting &gt; Table Lamps</product_type>
@@ -4153,7 +4197,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>1450.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>25</stock_quantity>
+    <stock_quantity>24</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52379018395977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-l-on.jpg?v=1768137269&amp;width=2000</image>
     <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece. Warm, natural stone light extended into the room.</description>
@@ -4377,50 +4421,6 @@
     <url>https://www.thegrandcollection.eu/products/dune-wall-light?variant=55877346918729</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/DUNEWalllight.jpg?v=1794227432&amp;width=2000</image>
     <description>Slim wall light in natural alabaster and bronze, 13x30cm. The smaller sibling of the LUNA Wall Light, for hallways, bedrooms and intimate spaces.</description>
-  </item>
-  <item>
-    <ean>9509179855615</ean>
-    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / light oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1890.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477931849</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanocoffeetablelightoakrectangular.jpg?v=1793469491&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
-    <ean>9507663722351</ean>
-    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / Black Oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1890.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477964617</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/SilvanoCoffeeTable140cmblackoak.jpg?v=1793469491&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
-    <ean>9504376358228</ean>
-    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / light oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477997385</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Coffee_table_the_grand.jpg?v=1793469512&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
-    <ean>9508867159967</ean>
-    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / Black Oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804478030153</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanosquareblackoak.jpg?v=1793469491&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
   </item>
   <item>
     <ean>6152814932924</ean>
