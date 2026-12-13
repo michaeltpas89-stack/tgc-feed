@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-12T18:51:57Z" count="938">
+<products generated="2026-12-13T18:21:28Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>145</stock_quantity>
+    <stock_quantity>140</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52378867007817</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2a4832eb-4a71-4bd2-9592-ee95e212a8dc_dc16a90d-3b29-487f-a111-a66a14c229f0.jpg?v=1769369629&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -39,7 +39,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>138.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>98</stock_quantity>
+    <stock_quantity>95</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52881898438985</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2a4832eb-4a71-4bd2-9592-ee95e212a8dc_dc16a90d-3b29-487f-a111-a66a14c229f0.jpg?v=1769369629&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -848,6 +848,50 @@
     <description>Compact tube ceiling spot in Bronze or Black for display shelves and accent lighting. Small, directional, and affordable. Pairs well with the Ultra Mini version.</description>
   </item>
   <item>
+    <ean>6152802694698</ean>
+    <title>CALORE Recessed Wall Light - Small / Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>145.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678303561</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/colore-bronze-smal_be69a0c9-8cbd-430c-bf33-ffedcd58319b.jpg?v=1756926724&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
+    <ean>6152802694629</ean>
+    <title>CALORE Recessed Wall Light - Small / White</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>125.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>8</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678336329</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-wit-trap-spot_ee9ad18d-0d45-4d39-afd7-ffbdd1c6ddf5.jpg?v=1756926735&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
+    <ean>6152802696609</ean>
+    <title>CALORE Recessed Wall Light - Medium / Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>165.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52379057815881</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-bronze-medium.jpg?v=1748288275&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
+    <ean>6152802725781</ean>
+    <title>CALORE Recessed Wall Light - Medium / White</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>145.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>6</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678270793</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-white-medium_a79d21b3-0412-45a8-b51b-dff45435ed0d.jpg?v=1756926715&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
     <ean>6152800447432</ean>
     <title>MATTEO TRAY SQUARE - Beige / 41cm</title>
     <product_type>Decor &gt; Accessories</product_type>
@@ -1112,50 +1156,6 @@
     <description>Very low square coffee table at 100x100cm, 21cm height. In Charcoal Oak, Grey, or Taupe Lacquer. Designed in proportion with the MASSIMO Sofa system.</description>
   </item>
   <item>
-    <ean>6152802694698</ean>
-    <title>CALORE Recessed Wall Light - Small / Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>145.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>16</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678303561</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/colore-bronze-smal_be69a0c9-8cbd-430c-bf33-ffedcd58319b.jpg?v=1756926724&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
-    <ean>6152802694629</ean>
-    <title>CALORE Recessed Wall Light - Small / White</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>125.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>8</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678336329</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-wit-trap-spot_ee9ad18d-0d45-4d39-afd7-ffbdd1c6ddf5.jpg?v=1756926735&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
-    <ean>6152802696609</ean>
-    <title>CALORE Recessed Wall Light - Medium / Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>165.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52379057815881</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-bronze-medium.jpg?v=1748288275&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
-    <ean>6152802725781</ean>
-    <title>CALORE Recessed Wall Light - Medium / White</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>145.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678270793</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-white-medium_a79d21b3-0412-45a8-b51b-dff45435ed0d.jpg?v=1756926715&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
     <ean>6152810729740</ean>
     <title>PEPE Motion Sensor Trimless</title>
     <product_type>Lighting &gt; Ceiling Spots</product_type>
@@ -1376,6 +1376,17 @@
     <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow. For rooms that want the natural quality of genuine stone on the wall.</description>
   </item>
   <item>
+    <ean>6152844965930</ean>
+    <title>ROSEWOOD Bedside lamp bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>238.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
+    <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, at a similar price and with the same practical function.</description>
+  </item>
+  <item>
     <ean>6152835792729</ean>
     <title>FOUR SEASONS Bedside lamp bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1451,17 +1462,6 @@
     <url>https://www.thegrandcollection.eu/products/giuli-dining-table?variant=53608990114121</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/9708e07da71510065c89722a99220a31_-_The_Grand_Interior.jpg?v=1769634084&amp;width=2000</image>
     <description>Oak veneer dining table in Light Oak or Black Oiled Oak, 240 or 300cm. Clean geometry, no unnecessary detail. Lacquer-protected finish.</description>
-  </item>
-  <item>
-    <ean>6152844965930</ean>
-    <title>ROSEWOOD Bedside lamp bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>238.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
-    <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, at a similar price and with the same practical function.</description>
   </item>
   <item>
     <ean>6152802877824</ean>
@@ -1673,6 +1673,39 @@
     <description>Alabaster and bronze wall light with a softly translucent stone shade and a G9 socket. Quiet, atmospheric light for hallways and bedrooms.</description>
   </item>
   <item>
+    <ean>6151109793721</ean>
+    <title>SAINT Wall Light Square - Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-square?variant=52881877238089</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/saint-square_86dbce40-bc97-408f-8795-2e54c7a63500.jpg?v=1796140799&amp;width=2000</image>
+    <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
+  </item>
+  <item>
+    <ean>6151110516500</ean>
+    <title>SAINT Wall Light Square - Brushed Brass</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>58</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-square?variant=52378670924105</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/wlys174c-2sbr.jpg?v=1767594531&amp;width=2000</image>
+    <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
+  </item>
+  <item>
+    <ean>6151110656640</ean>
+    <title>SAINT Wall Light Square - Gun Metal</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>12</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-square?variant=52881877270857</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/the-grand-100-white_95c86e04-bf8d-4e93-b4b9-2b93223e0d36.jpg?v=1767594531&amp;width=2000</image>
+    <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
+  </item>
+  <item>
     <ean>6151118826823</ean>
     <title>ALDO Sideboard Cabinet - Charcoal Oak</title>
     <product_type>Furniture &gt; Cabinets</product_type>
@@ -1728,6 +1761,39 @@
     <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
   </item>
   <item>
+    <ean>6152807620661</ean>
+    <title>ROMEE Vanity Stool - Bronze</title>
+    <product_type>Furniture &gt; Bar Stools</product_type>
+    <rrp_incl_vat>590.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/romee-vanity-stool?variant=55175672725833</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lisa-vanity-swivel-chair-2.jpg?v=1762294034&amp;width=2000</image>
+    <description>Compact woven fabric vanity stool for dressing tables and bedroom vanity positions. Pairs with the MONROE Dressing Table for a complete vanity setting.</description>
+  </item>
+  <item>
+    <ean>6152804980942</ean>
+    <title>ROMEE Vanity Stool - White beige</title>
+    <product_type>Furniture &gt; Bar Stools</product_type>
+    <rrp_incl_vat>590.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>17</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/romee-vanity-stool?variant=55175672758601</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Romee_white_beige.jpg?v=1788100812&amp;width=2000</image>
+    <description>Compact woven fabric vanity stool for dressing tables and bedroom vanity positions. Pairs with the MONROE Dressing Table for a complete vanity setting.</description>
+  </item>
+  <item>
+    <ean>6156047556537</ean>
+    <title>ROMEE Vanity Stool - Melange chanel tweed</title>
+    <product_type>Furniture &gt; Bar Stools</product_type>
+    <rrp_incl_vat>640.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>19</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/romee-vanity-stool?variant=55175672791369</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/233CE151-9CBF-491E-97AD-2A3FB890EC75.jpg?v=1788100949&amp;width=2000</image>
+    <description>Compact woven fabric vanity stool for dressing tables and bedroom vanity positions. Pairs with the MONROE Dressing Table for a complete vanity setting.</description>
+  </item>
+  <item>
     <ean>6150612776764</ean>
     <title>VERONA Table Lamp - Fior di Bosco Marble</title>
     <product_type>Lighting &gt; Table Lamps</product_type>
@@ -1761,70 +1827,37 @@
     <description>Brushed steel and marble table lamp in Fior di Bosco or White Marble. Two very different moods from one design. For rooms that want a darker or lighter stone accent.</description>
   </item>
   <item>
-    <ean>6151109793721</ean>
-    <title>SAINT Wall Light Square - Bronze</title>
+    <ean>6151108831837</ean>
+    <title>SAINT Wall Light Hexagon - Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-square?variant=52881877238089</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/saint-square_86dbce40-bc97-408f-8795-2e54c7a63500.jpg?v=1796140799&amp;width=2000</image>
-    <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
+    <stock_quantity>11</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876615497</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6342.jpg?v=1767594506&amp;width=2000</image>
+    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
   </item>
   <item>
-    <ean>6151110516500</ean>
-    <title>SAINT Wall Light Square - Brushed Brass</title>
+    <ean>6151109418495</ean>
+    <title>SAINT Wall Light Hexagon - Brushed Brass</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>58</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-square?variant=52378670924105</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/wlys174c-2sbr.jpg?v=1767594531&amp;width=2000</image>
-    <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52378671284553</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6334_d73dbd0c-a221-4c3a-9ec9-8f40691b521b.jpg?v=1767594506&amp;width=2000</image>
+    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
   </item>
   <item>
-    <ean>6151110656640</ean>
-    <title>SAINT Wall Light Square - Gun Metal</title>
+    <ean>6151109675652</ean>
+    <title>SAINT Wall Light Hexagon - Gun Metal</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-square?variant=52881877270857</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/the-grand-100-white_95c86e04-bf8d-4e93-b4b9-2b93223e0d36.jpg?v=1767594531&amp;width=2000</image>
-    <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
-  </item>
-  <item>
-    <ean>6152807620661</ean>
-    <title>ROMEE Vanity Stool - Bronze</title>
-    <product_type>Furniture &gt; Bar Stools</product_type>
-    <rrp_incl_vat>590.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/romee-vanity-stool?variant=55175672725833</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lisa-vanity-swivel-chair-2.jpg?v=1762294034&amp;width=2000</image>
-    <description>Compact woven fabric vanity stool for dressing tables and bedroom vanity positions. Pairs with the MONROE Dressing Table for a complete vanity setting.</description>
-  </item>
-  <item>
-    <ean>6152804980942</ean>
-    <title>ROMEE Vanity Stool - White beige</title>
-    <product_type>Furniture &gt; Bar Stools</product_type>
-    <rrp_incl_vat>590.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>17</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/romee-vanity-stool?variant=55175672758601</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Romee_white_beige.jpg?v=1788100812&amp;width=2000</image>
-    <description>Compact woven fabric vanity stool for dressing tables and bedroom vanity positions. Pairs with the MONROE Dressing Table for a complete vanity setting.</description>
-  </item>
-  <item>
-    <ean>6156047556537</ean>
-    <title>ROMEE Vanity Stool - Melange chanel tweed</title>
-    <product_type>Furniture &gt; Bar Stools</product_type>
-    <rrp_incl_vat>640.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>19</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/romee-vanity-stool?variant=55175672791369</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/233CE151-9CBF-491E-97AD-2A3FB890EC75.jpg?v=1788100949&amp;width=2000</image>
-    <description>Compact woven fabric vanity stool for dressing tables and bedroom vanity positions. Pairs with the MONROE Dressing Table for a complete vanity setting.</description>
+    <stock_quantity>16</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876648265</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a63791_8e995087-2b92-4396-af7b-0b87b21ef302.jpg?v=1756928270&amp;width=2000</image>
+    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
   </item>
   <item>
     <ean>6152810721768</ean>
@@ -1891,39 +1924,6 @@
     <url>https://www.thegrandcollection.eu/products/vera-ottoman?variant=56111364309321</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Moderne_taupe_boucle_poef_met_leren_band_5a2c8103-8c5b-413b-a750-2a6309c2125f.png?v=1795687730&amp;width=2000</image>
     <description>Compact pouf, 37x37cm and 46cm high, in Light Taupe Hopsack, White Beige fabric or Mystic Green Velvet. Extra seating or a footrest that fits anywhere.</description>
-  </item>
-  <item>
-    <ean>6151108831837</ean>
-    <title>SAINT Wall Light Hexagon - Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876615497</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6342.jpg?v=1767594506&amp;width=2000</image>
-    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6151109418495</ean>
-    <title>SAINT Wall Light Hexagon - Brushed Brass</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52378671284553</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6334_d73dbd0c-a221-4c3a-9ec9-8f40691b521b.jpg?v=1767594506&amp;width=2000</image>
-    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6151109675652</ean>
-    <title>SAINT Wall Light Hexagon - Gun Metal</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>16</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876648265</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a63791_8e995087-2b92-4396-af7b-0b87b21ef302.jpg?v=1756928270&amp;width=2000</image>
-    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
   </item>
   <item>
     <ean>6152800837844</ean>
@@ -2001,6 +2001,17 @@
     <url>https://www.thegrandcollection.eu/products/madison-vanity?variant=52881806950729</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/d61a3da5d9a17047cbd48eb95ef2273c_76c604f7-453e-4c8a-9952-30c9b1665a5e.jpg?v=1756927704&amp;width=2000</image>
     <description>Dressing table in wood, stainless steel and ceramic, in Charcoal Oak or Walnut. 120x50cm, 76cm height. A composed vanity for bedrooms and dressing areas.</description>
+  </item>
+  <item>
+    <ean>6152833684613</ean>
+    <title>Viglia Floor Lamp</title>
+    <product_type>Lighting &gt; Floor Lamps</product_type>
+    <rrp_incl_vat>1140.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/viglia-floor-lamp?variant=54102200058185</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100387-TheGrandInterior.jpg?v=1775042593&amp;width=2000</image>
+    <description>A tall floor lamp with repeated luminous elements and a calm architectural profile for lounges and open living spaces.</description>
   </item>
   <item>
     <ean>6152818293205</ean>
@@ -2177,17 +2188,6 @@
     <url>https://www.thegrandcollection.eu/products/onice-wall-light-bronze-onyx?variant=56238466400585</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/10486.png?v=1796739232&amp;width=2000</image>
     <description>Round bronze wall light with a natural onyx inlay. Warm, unique stone light through natural veining. A jewellery-like statement for living rooms and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6152833684613</ean>
-    <title>Viglia Floor Lamp</title>
-    <product_type>Lighting &gt; Floor Lamps</product_type>
-    <rrp_incl_vat>1140.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/viglia-floor-lamp?variant=54102200058185</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100387-TheGrandInterior.jpg?v=1775042593&amp;width=2000</image>
-    <description>A tall floor lamp with repeated luminous elements and a calm architectural profile for lounges and open living spaces.</description>
   </item>
   <item>
     <ean>6152834168167</ean>
@@ -4203,6 +4203,17 @@
     <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece. Warm, natural stone light extended into the room.</description>
   </item>
   <item>
+    <ean>6152801269255</ean>
+    <title>MUSHROOM Table Lamp</title>
+    <product_type>Lighting &gt; Table Lamps</product_type>
+    <rrp_incl_vat>1980.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>8</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/mushroom-table-lamp?variant=52378976092489</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/mushroom.webp?v=1763808378&amp;width=2000</image>
+    <description>Large sculptural alabaster table lamp on a bronze base. The most dominant table lamp in the collection. Not a lamp that disappears into a room.</description>
+  </item>
+  <item>
     <ean>6152800738721</ean>
     <title>CATANIA Bed Frame - Taupe</title>
     <product_type>Furniture &gt; Beds</product_type>
@@ -5411,17 +5422,6 @@
     <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793909065</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0445-1_9fa1b4c8-6bd4-4a9e-accf-710af0a06d34.png?v=1771343909&amp;width=2000</image>
     <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
-  </item>
-  <item>
-    <ean>6152801269255</ean>
-    <title>MUSHROOM Table Lamp</title>
-    <product_type>Lighting &gt; Table Lamps</product_type>
-    <rrp_incl_vat>1980.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>10</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/mushroom-table-lamp?variant=52378976092489</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/mushroom.webp?v=1763808378&amp;width=2000</image>
-    <description>Large sculptural alabaster table lamp on a bronze base. The most dominant table lamp in the collection. Not a lamp that disappears into a room.</description>
   </item>
   <item>
     <ean>6152800197160</ean>
