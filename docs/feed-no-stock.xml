@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-13T18:21:28Z" count="938">
+<products generated="2026-12-14T19:57:52Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -381,26 +381,6 @@
     <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
   </item>
   <item>
-    <ean>6152800095084</ean>
-    <title>CELINE Nightstand - Taupe</title>
-    <product_type>Furniture &gt; Nightstands</product_type>
-    <rrp_incl_vat>790.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/celine-nightstand?variant=53597593502025</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/image.jpg?v=1753223237&amp;width=2000</image>
-    <description>Vegan leather-wrapped wood nightstand in Taupe or Beige. Soft and tactile at the bedside, in two warm neutrals that suit most bedroom palettes.</description>
-  </item>
-  <item>
-    <ean>6152805449400</ean>
-    <title>CELINE Nightstand - Beige</title>
-    <product_type>Furniture &gt; Nightstands</product_type>
-    <rrp_incl_vat>790.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/celine-nightstand?variant=53597593534793</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/rn-image_picker_lib_temp_82d4d58f-6ea7-4e54-9edf-f87b587605e6.jpg?v=1767548877&amp;width=2000</image>
-    <description>Vegan leather-wrapped wood nightstand in Taupe or Beige. Soft and tactile at the bedside, in two warm neutrals that suit most bedroom palettes.</description>
-  </item>
-  <item>
     <ean>6152802775731</ean>
     <title>TORINO Recessed Wall Light - Small / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -439,6 +419,26 @@
     <url>https://www.thegrandcollection.eu/products/torino-recessed-wall-light?variant=52881893130569</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/torino-wal-light-s-white_206e9144-2302-4894-b337-75630d54d7da.png?v=1756928405&amp;width=2000</image>
     <description>Slim recessed wall light with an elongated aperture in Small or Medium, Bronze or White. An architectural linear detail for contemporary interiors.</description>
+  </item>
+  <item>
+    <ean>6152800095084</ean>
+    <title>CELINE Nightstand - Taupe</title>
+    <product_type>Furniture &gt; Nightstands</product_type>
+    <rrp_incl_vat>790.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/celine-nightstand?variant=53597593502025</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/image.jpg?v=1753223237&amp;width=2000</image>
+    <description>Vegan leather-wrapped wood nightstand in Taupe or Beige. Soft and tactile at the bedside, in two warm neutrals that suit most bedroom palettes.</description>
+  </item>
+  <item>
+    <ean>6152805449400</ean>
+    <title>CELINE Nightstand - Beige</title>
+    <product_type>Furniture &gt; Nightstands</product_type>
+    <rrp_incl_vat>790.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/celine-nightstand?variant=53597593534793</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/rn-image_picker_lib_temp_82d4d58f-6ea7-4e54-9edf-f87b587605e6.jpg?v=1767548877&amp;width=2000</image>
+    <description>Vegan leather-wrapped wood nightstand in Taupe or Beige. Soft and tactile at the bedside, in two warm neutrals that suit most bedroom palettes.</description>
   </item>
   <item>
     <ean>6151109722769</ean>
@@ -701,6 +701,46 @@
     <description>Recessed LED ceiling spot in Bronze, Black or White. Adjustable IP20 for accent lighting or fixed IP64 for bathrooms. Dimmable 2700K, driver included.</description>
   </item>
   <item>
+    <ean>6152802694698</ean>
+    <title>CALORE Recessed Wall Light - Small / Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>145.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678303561</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/colore-bronze-smal_be69a0c9-8cbd-430c-bf33-ffedcd58319b.jpg?v=1756926724&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
+    <ean>6152802694629</ean>
+    <title>CALORE Recessed Wall Light - Small / White</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>125.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678336329</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-wit-trap-spot_ee9ad18d-0d45-4d39-afd7-ffbdd1c6ddf5.jpg?v=1756926735&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
+    <ean>6152802696609</ean>
+    <title>CALORE Recessed Wall Light - Medium / Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>165.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52379057815881</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-bronze-medium.jpg?v=1748288275&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
+    <ean>6152802725781</ean>
+    <title>CALORE Recessed Wall Light - Medium / White</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>145.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678270793</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-white-medium_a79d21b3-0412-45a8-b51b-dff45435ed0d.jpg?v=1756926715&amp;width=2000</image>
+    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
+  </item>
+  <item>
     <ean>6152803477405</ean>
     <title>GAIA Wall Light - Small</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -769,46 +809,6 @@
     <url>https://www.thegrandcollection.eu/products/sole-mini-tube-spot?variant=52379066630473</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-spot.png?v=1768994058&amp;width=2000</image>
     <description>Compact tube ceiling spot in Bronze or Black for display shelves and accent lighting. Small, directional, and affordable. Pairs well with the Ultra Mini version.</description>
-  </item>
-  <item>
-    <ean>6152802694698</ean>
-    <title>CALORE Recessed Wall Light - Small / Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>145.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678303561</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/colore-bronze-smal_be69a0c9-8cbd-430c-bf33-ffedcd58319b.jpg?v=1756926724&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
-    <ean>6152802694629</ean>
-    <title>CALORE Recessed Wall Light - Small / White</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>125.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678336329</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-wit-trap-spot_ee9ad18d-0d45-4d39-afd7-ffbdd1c6ddf5.jpg?v=1756926735&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
-    <ean>6152802696609</ean>
-    <title>CALORE Recessed Wall Light - Medium / Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>165.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52379057815881</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-bronze-medium.jpg?v=1748288275&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
-  </item>
-  <item>
-    <ean>6152802725781</ean>
-    <title>CALORE Recessed Wall Light - Medium / White</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>145.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678270793</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-white-medium_a79d21b3-0412-45a8-b51b-dff45435ed0d.jpg?v=1756926715&amp;width=2000</image>
-    <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
   </item>
   <item>
     <ean>6152800447432</ean>
@@ -991,36 +991,6 @@
     <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
   </item>
   <item>
-    <ean>6152803224238</ean>
-    <title>MOON Wall light - Small</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>650.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=53220119019849</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
-    <ean>6152818097063</ean>
-    <title>MOON Wall light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>850.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52881845911881</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
-    <ean>6152803215205</ean>
-    <title>MOON Wall light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1150.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52379019936073</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
     <ean>6151122323332</ean>
     <title>MASSIMO Coffee Table - Charcoal Oak</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
@@ -1049,6 +1019,36 @@
     <url>https://www.thegrandcollection.eu/products/massimo-coffee-table?variant=52881813438793</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/20_b75085c0-87ec-4aa1-8ed2-91b88d4ce39c.png?v=1756927734&amp;width=2000</image>
     <description>Very low square coffee table at 100x100cm, 21cm height. In Charcoal Oak, Grey, or Taupe Lacquer. Designed in proportion with the MASSIMO Sofa system.</description>
+  </item>
+  <item>
+    <ean>6152803224238</ean>
+    <title>MOON Wall light - Small</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>650.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=53220119019849</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152818097063</ean>
+    <title>MOON Wall light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>850.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52881845911881</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152803215205</ean>
+    <title>MOON Wall light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1150.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52379019936073</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
   </item>
   <item>
     <ean>6152810729740</ean>
@@ -1331,26 +1331,6 @@
     <description>Oak veneer dining table in Light Oak or Black Oiled Oak, 240 or 300cm. Clean geometry, no unnecessary detail. Lacquer-protected finish.</description>
   </item>
   <item>
-    <ean>6152802877824</ean>
-    <title>SOLE Ultra Mini Tube Spot - Black</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>95.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/sole-ultra-mini-tube-spot?variant=52379067515209</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0290-1.png?v=1768993840&amp;width=2000</image>
-    <description>The smallest tube spot in the collection. In Black or Bronze, for precise accent lighting of shelves and small objects where fitting size really matters.</description>
-  </item>
-  <item>
-    <ean>6152805452417</ean>
-    <title>SOLE Ultra Mini Tube Spot - Bronze</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>95.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/sole-ultra-mini-tube-spot?variant=53508810768713</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-ultra-tube-spot-primary.png?v=1768993840&amp;width=2000</image>
-    <description>The smallest tube spot in the collection. In Black or Bronze, for precise accent lighting of shelves and small objects where fitting size really matters.</description>
-  </item>
-  <item>
     <ean>6152849480421</ean>
     <title>ESSENZA Spot Light - Bronze</title>
     <product_type>Lighting &gt; Ceiling Spots</product_type>
@@ -1371,16 +1351,6 @@
     <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
   </item>
   <item>
-    <ean>6152808342371</ean>
-    <title>RUBY Side Table</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>350.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/ruby-side-table?variant=52379053261129</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ruby-end-table.jpg?v=1748288194&amp;width=2000</image>
-    <description>Compact square metal side table at 35x35cm, 45cm height. Small footprint, neutral finish, practical height. A reliable extra surface without fuss.</description>
-  </item>
-  <item>
     <ean>6152818578562</ean>
     <title>GARY Wall lamp Bulgary - Smal</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1399,6 +1369,36 @@
     <url>https://www.thegrandcollection.eu/products/gary-wall-lamp-bulgary?variant=54248882340169</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/GarywalllightM.jpg?v=1776861362&amp;width=2000</image>
     <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
+  </item>
+  <item>
+    <ean>6152802877824</ean>
+    <title>SOLE Ultra Mini Tube Spot - Black</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>95.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/sole-ultra-mini-tube-spot?variant=52379067515209</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0290-1.png?v=1768993840&amp;width=2000</image>
+    <description>The smallest tube spot in the collection. In Black or Bronze, for precise accent lighting of shelves and small objects where fitting size really matters.</description>
+  </item>
+  <item>
+    <ean>6152805452417</ean>
+    <title>SOLE Ultra Mini Tube Spot - Bronze</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>95.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/sole-ultra-mini-tube-spot?variant=53508810768713</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-ultra-tube-spot-primary.png?v=1768993840&amp;width=2000</image>
+    <description>The smallest tube spot in the collection. In Black or Bronze, for precise accent lighting of shelves and small objects where fitting size really matters.</description>
+  </item>
+  <item>
+    <ean>6152808342371</ean>
+    <title>RUBY Side Table</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>350.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/ruby-side-table?variant=52379053261129</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ruby-end-table.jpg?v=1748288194&amp;width=2000</image>
+    <description>Compact square metal side table at 35x35cm, 45cm height. Small footprint, neutral finish, practical height. A reliable extra surface without fuss.</description>
   </item>
   <item>
     <ean>6151135721705</ean>
@@ -1511,16 +1511,6 @@
     <description>Slim linear pendant for longer tables and kitchen islands. Even, atmospheric light from end to end without visually dividing the space below. Dimmable LED.</description>
   </item>
   <item>
-    <ean>6152818560567</ean>
-    <title>DOUGLAS Wall Light</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>250.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/douglas-wall-lamp-alabaster?variant=55486611063113</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/76371867-5440-4CFB-96A7-D6C5D7933FE42.png?v=1790853606&amp;width=2000</image>
-    <description>Alabaster and bronze wall light with a softly translucent stone shade and a G9 socket. Quiet, atmospheric light for hallways and bedrooms.</description>
-  </item>
-  <item>
     <ean>6151109793721</ean>
     <title>SAINT Wall Light Square - Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1551,24 +1541,14 @@
     <description>Compact square wall light in Bronze, Brushed Brass, or Gun Black. Soft, even light against the wall. A clean geometric accent for corridors, bedrooms, and living rooms.</description>
   </item>
   <item>
-    <ean>6151118826823</ean>
-    <title>ALDO Sideboard Cabinet - Charcoal Oak</title>
-    <product_type>Furniture &gt; Cabinets</product_type>
-    <rrp_incl_vat>3250.00</rrp_incl_vat>
+    <ean>6152818560567</ean>
+    <title>DOUGLAS Wall Light</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>250.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/aldo-sideboard-cabinet?variant=52678596755785</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/aldo-sideboard-wood-1-tif.jpg?v=1748282679&amp;width=2000</image>
-    <description>Wide marble-topped sideboard in Charcoal Oak or Walnut veneer. 220cm, generous storage and display surface for dining and living rooms. A significant piece.</description>
-  </item>
-  <item>
-    <ean>6156041663620</ean>
-    <title>ALDO Sideboard Cabinet - Walnut</title>
-    <product_type>Furniture &gt; Cabinets</product_type>
-    <rrp_incl_vat>3250.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/aldo-sideboard-cabinet?variant=52678596788553</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/aldo-cabinet-walnut.jpg?v=1748288136&amp;width=2000</image>
-    <description>Wide marble-topped sideboard in Charcoal Oak or Walnut veneer. 220cm, generous storage and display surface for dining and living rooms. A significant piece.</description>
+    <url>https://www.thegrandcollection.eu/products/douglas-wall-lamp-alabaster?variant=55486611063113</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/76371867-5440-4CFB-96A7-D6C5D7933FE42.png?v=1790853606&amp;width=2000</image>
+    <description>Alabaster and bronze wall light with a softly translucent stone shade and a G9 socket. Quiet, atmospheric light for hallways and bedrooms.</description>
   </item>
   <item>
     <ean>6152801017009</ean>
@@ -1599,6 +1579,26 @@
     <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641274697</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chablis-gun-metal.jpg?v=1764322949&amp;width=2000</image>
     <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6151118826823</ean>
+    <title>ALDO Sideboard Cabinet - Charcoal Oak</title>
+    <product_type>Furniture &gt; Cabinets</product_type>
+    <rrp_incl_vat>3250.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/aldo-sideboard-cabinet?variant=52678596755785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/aldo-sideboard-wood-1-tif.jpg?v=1748282679&amp;width=2000</image>
+    <description>Wide marble-topped sideboard in Charcoal Oak or Walnut veneer. 220cm, generous storage and display surface for dining and living rooms. A significant piece.</description>
+  </item>
+  <item>
+    <ean>6156041663620</ean>
+    <title>ALDO Sideboard Cabinet - Walnut</title>
+    <product_type>Furniture &gt; Cabinets</product_type>
+    <rrp_incl_vat>3250.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/aldo-sideboard-cabinet?variant=52678596788553</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/aldo-cabinet-walnut.jpg?v=1748288136&amp;width=2000</image>
+    <description>Wide marble-topped sideboard in Charcoal Oak or Walnut veneer. 220cm, generous storage and display surface for dining and living rooms. A significant piece.</description>
   </item>
   <item>
     <ean>6152807620661</ean>
@@ -2911,6 +2911,46 @@
     <description>Rounded alabaster pendant in 15, 20, or 25cm. Softer and more organic than the LUIGI. Warm, natural stone light for dining tables and bedrooms.</description>
   </item>
   <item>
+    <ean>9509179855615</ean>
+    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / light oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1890.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477931849</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanocoffeetablelightoakrectangular.jpg?v=1793469491&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
+    <ean>9507663722351</ean>
+    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / Black Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1890.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477964617</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/SilvanoCoffeeTable140cmblackoak.jpg?v=1793469491&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
+    <ean>9504376358228</ean>
+    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / light oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477997385</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Coffee_table_the_grand.jpg?v=1793469512&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
+    <ean>9508867159967</ean>
+    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / Black Oak</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804478030153</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanosquareblackoak.jpg?v=1793469491&amp;width=2000</image>
+    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
+  </item>
+  <item>
     <ean>6152802986939</ean>
     <title>SHADE Cylinder 35xH22 - Linnen Greige</title>
     <product_type>Lighting &gt; Table Lamps</product_type>
@@ -3011,6 +3051,16 @@
     <description>Bronze wall light with a backlit onyx panel, 55 or 65cm high. Warm ambient light through natural veining for living rooms, hallways and bedrooms.</description>
   </item>
   <item>
+    <ean>6156048529516</ean>
+    <title>PALM Cabinet</title>
+    <product_type>Furniture &gt; Cabinets</product_type>
+    <rrp_incl_vat>2950.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/palm-cabinet?variant=55133459546441</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Palmconsole.jpg?v=1787643861&amp;width=2000</image>
+    <description>Leather-wrapped cabinet with six drawers, stitched edges and matching leather handles. 150 cm wide, fully handcrafted in micro leather.</description>
+  </item>
+  <item>
     <ean>6156055952956</ean>
     <title>AMALFI Round Side Table - Black Oiled Oak</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -3029,6 +3079,16 @@
     <url>https://www.thegrandcollection.eu/products/amalfi-round-side-table-70?variant=54937461424457</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi_side.jpg?v=1785054735&amp;width=2000</image>
     <description>Round oak veneer side table at 70cm in Black Oiled Oak or Walnut. Shares its finish with the AMALFI Dining Table for connected living spaces.</description>
+  </item>
+  <item>
+    <ean>6152815720759</ean>
+    <title>JULIE Alabaster Wall Light</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>790.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/julie-wall-light-alabaster?variant=54590218928457</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/JULIEWalllight.jpg?v=1781342989&amp;width=2000</image>
+    <description>Slim, vertical alabaster wall light in a bronze frame. Natural stone light in a refined, upright form for living rooms, bedrooms, and entrance halls.</description>
   </item>
   <item>
     <ean>6156041257218</ean>
@@ -3331,46 +3391,6 @@
     <description>Minimal Smoke Wood matte veneer nightstand. Clean, warm, and unfussy at the bedside. Pairs naturally with the LUCA Cabinet in the same finish.</description>
   </item>
   <item>
-    <ean>9509179855615</ean>
-    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / light oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1890.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477931849</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanocoffeetablelightoakrectangular.jpg?v=1793469491&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
-    <ean>9507663722351</ean>
-    <title>SILVANO Coffee Table - W140 × D70 × H29 cm / Black Oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1890.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477964617</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/SilvanoCoffeeTable140cmblackoak.jpg?v=1793469491&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
-    <ean>9504376358228</ean>
-    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / light oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804477997385</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Coffee_table_the_grand.jpg?v=1793469512&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
-    <ean>9508867159967</ean>
-    <title>SILVANO Coffee Table - W110 × D110 × H29 cm / Black Oak</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/silvano-coffee-table?variant=55804478030153</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Silvanosquareblackoak.jpg?v=1793469491&amp;width=2000</image>
-    <description>Low oak coffee table, 29cm high, as a 110x110cm square or 140x70cm rectangle. In Light Oak or Black Oak for calm, contemporary living rooms.</description>
-  </item>
-  <item>
     <ean>6152803131178</ean>
     <title>SHADE Cylinder 40xH30 - Champagne</title>
     <product_type>Lighting &gt; Table Lamps</product_type>
@@ -3501,16 +3521,6 @@
     <description>150cm console in Craie micro leather with softly curved side supports. 40cm deep, 75cm high. A sculptural, tactile surface for hallways and living rooms.</description>
   </item>
   <item>
-    <ean>6156048529516</ean>
-    <title>PALM Cabinet</title>
-    <product_type>Furniture &gt; Cabinets</product_type>
-    <rrp_incl_vat>2950.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/palm-cabinet?variant=55133459546441</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Palmconsole.jpg?v=1787643861&amp;width=2000</image>
-    <description>Leather-wrapped cabinet with six drawers, stitched edges and matching leather handles. 150 cm wide, fully handcrafted in micro leather.</description>
-  </item>
-  <item>
     <ean>6156055579504</ean>
     <title>ROSEWOOD Bistro Table</title>
     <product_type>Furniture &gt; Dining Tables</product_type>
@@ -3519,16 +3529,6 @@
     <url>https://www.thegrandcollection.eu/products/rosewood-dining-table-pebble-shape?variant=54937417613641</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Rosewooddiningtable.jpg?v=1785053680&amp;width=2000</image>
     <description>Compact pebble-shaped dining table in black oak veneer with an antique bronze detail. 95 by 65cm for small apartments, restaurants, and hotel rooms.</description>
-  </item>
-  <item>
-    <ean>6152815720759</ean>
-    <title>JULIE Alabaster Wall Light</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>790.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/julie-wall-light-alabaster?variant=54590218928457</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/JULIEWalllight.jpg?v=1781342989&amp;width=2000</image>
-    <description>Slim, vertical alabaster wall light in a bronze frame. Natural stone light in a refined, upright form for living rooms, bedrooms, and entrance halls.</description>
   </item>
   <item>
     <ean>6156040999997</ean>
