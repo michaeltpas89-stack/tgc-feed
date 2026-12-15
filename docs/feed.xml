@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-14T19:57:52Z" count="938">
+<products generated="2026-12-15T23:45:01Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -17,7 +17,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>66</stock_quantity>
+    <stock_quantity>63</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52881898373449</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6512_692f4b3e-ed50-4e21-bd9f-9d088f751ef3.jpg?v=1769634191&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -50,7 +50,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>138.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>138</stock_quantity>
+    <stock_quantity>137</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52881898471753</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6512_692f4b3e-ed50-4e21-bd9f-9d088f751ef3.jpg?v=1769634191&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. One of the most versatile and affordable fittings in the collection. Works beautifully in a row.</description>
@@ -237,7 +237,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>108.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>257</stock_quantity>
+    <stock_quantity>237</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vico-recessed-spotlight?variant=52379072463177</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/vico-spot-bronze.jpg?v=1748288489&amp;width=2000</image>
     <description>Recessed adjustable spotlight in Bronze, Brushed Brass, or Gun Black. No visible fitting body, just a refined trim ring and directional light. Dimmable LED.</description>
@@ -281,7 +281,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>2690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-rectangular?variant=52696997527881</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-240-oak-wood_20ebf5e1-0cc5-4e6f-add0-b07c751f68c4.jpg?v=1758143609&amp;width=2000</image>
     <description>Oak veneer dining table in Black Oiled Oak or Walnut. Three sizes from 180 to 300cm. Built to anchor a room for years.</description>
@@ -336,7 +336,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>189.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>563</stock_quantity>
+    <stock_quantity>557</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/eleganza-tube-adjustable-led-spot?variant=52881732469065</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0396-1_9c272985-593f-41a1-9962-b7f80a379ce9.jpg?v=1768993773&amp;width=2000</image>
     <description>Cylindrical adjustable LED ceiling spot in Bronze, Black, or White. More architectural than a round spot. Directional accent lighting with a tube form.</description>
@@ -386,39 +386,6 @@
     <description>Multi-arm chandelier with a spiralling form in Brushed Brass or Bronze. A sculptural ceiling piece with real character for dining rooms and entrance halls.</description>
   </item>
   <item>
-    <ean>6151126273237</ean>
-    <title>TUBES Ceiling Spot - Brushed Brass</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>149.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/tubes-ceiling-spot?variant=52378886734153</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tubes-ceiling-brushed-brass.jpg?v=1748285633&amp;width=2000</image>
-    <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
-  </item>
-  <item>
-    <ean>6151126844833</ean>
-    <title>TUBES Ceiling Spot - Bronze</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>149.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/tubes-ceiling-spot?variant=52881896145225</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tubes_bronze.webp?v=1769692262&amp;width=2000</image>
-    <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
-  </item>
-  <item>
-    <ean>6151128620671</ean>
-    <title>TUBES Ceiling Spot - Gun Metal</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>149.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>52</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/tubes-ceiling-spot?variant=52881896112457</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tubes-ceiling-gun-black_ba6c3a00-b5b6-4a24-ab8a-f5d8a4f57bc1.jpg?v=1764708962&amp;width=2000</image>
-    <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
-  </item>
-  <item>
     <ean>6152802775731</ean>
     <title>TORINO Recessed Wall Light - Small / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -446,7 +413,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>175.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>73</stock_quantity>
+    <stock_quantity>71</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/torino-recessed-wall-light?variant=52379061027145</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/torino-wall-light-bronze-size-m-in-wall.png?v=1748288319&amp;width=2000</image>
     <description>Slim recessed wall light with an elongated aperture in Small or Medium, Bronze or White. An architectural linear detail for contemporary interiors.</description>
@@ -485,6 +452,39 @@
     <description>Vegan leather-wrapped wood nightstand in Taupe or Beige. Soft and tactile at the bedside, in two warm neutrals that suit most bedroom palettes.</description>
   </item>
   <item>
+    <ean>6151126273237</ean>
+    <title>TUBES Ceiling Spot - Brushed Brass</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>149.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/tubes-ceiling-spot?variant=52378886734153</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tubes-ceiling-brushed-brass.jpg?v=1748285633&amp;width=2000</image>
+    <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
+  </item>
+  <item>
+    <ean>6151126844833</ean>
+    <title>TUBES Ceiling Spot - Bronze</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>149.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/tubes-ceiling-spot?variant=52881896145225</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tubes_bronze.webp?v=1769692262&amp;width=2000</image>
+    <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
+  </item>
+  <item>
+    <ean>6151128620671</ean>
+    <title>TUBES Ceiling Spot - Gun Metal</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>149.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>52</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/tubes-ceiling-spot?variant=52881896112457</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tubes-ceiling-gun-black_ba6c3a00-b5b6-4a24-ab8a-f5d8a4f57bc1.jpg?v=1764708962&amp;width=2000</image>
+    <description>Ceiling spot with a fixed downward beam in Brushed Brass, Bronze, or Gun Metal. A premium-finish spot that works as a single fitting or in multiples.</description>
+  </item>
+  <item>
     <ean>6151109722769</ean>
     <title>CHURCHILL Chandelier - Bronze Milk Glass</title>
     <product_type>Lighting &gt; Chandeliers</product_type>
@@ -512,7 +512,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>395.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>55</stock_quantity>
+    <stock_quantity>53</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/riva-wall-light?variant=52378829979977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/schermafbeelding-2024-11-18-om-103446.png?v=1748284769&amp;width=2000</image>
     <description>Slim horizontal wall light in stainless steel with a warm bronze finish. Projects light up, down, or both. A clean, architectural accent for any interior.</description>
@@ -633,7 +633,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>228.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>70</stock_quantity>
+    <stock_quantity>68</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/alessia-reading-wall-light?variant=52696851284297</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/allesia-bronze-3.jpg?v=1768137437&amp;width=2000</image>
     <description>Slim articulated bedside reading light in Bronze or Black. Frees up the nightstand entirely and directs focused warm light exactly where it is needed.</description>
@@ -798,7 +798,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>165.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>10</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52379057815881</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-bronze-medium.jpg?v=1748288275&amp;width=2000</image>
     <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night. Requires in-wall installation.</description>
@@ -919,7 +919,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>218.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>26</stock_quantity>
+    <stock_quantity>25</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-square?variant=52881824448841</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-square-53-beige_ba66bbfe-4add-4a46-afb4-571ce2e79012.png?v=1769343880&amp;width=2000</image>
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
@@ -941,7 +941,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>188.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>6</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-square?variant=52881824416073</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-square-53-beige_ba66bbfe-4add-4a46-afb4-571ce2e79012.png?v=1769343880&amp;width=2000</image>
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
@@ -1354,6 +1354,17 @@
     <description>Natural stone bookstand in Onyx or Silver Travertine. Holds a book open or stands as a sculptural object. Both stones are visually unique on every piece.</description>
   </item>
   <item>
+    <ean>6152808342371</ean>
+    <title>RUBY Side Table</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>350.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>39</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/ruby-side-table?variant=52379053261129</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ruby-end-table.jpg?v=1748288194&amp;width=2000</image>
+    <description>Compact square metal side table at 35x35cm, 45cm height. Small footprint, neutral finish, practical height. A reliable extra surface without fuss.</description>
+  </item>
+  <item>
     <ean>6152800151131</ean>
     <title>OSAKA Wall Light - Medium</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1528,17 +1539,6 @@
     <url>https://www.thegrandcollection.eu/products/sole-ultra-mini-tube-spot?variant=53508810768713</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/sole-mini-ultra-tube-spot-primary.png?v=1768993840&amp;width=2000</image>
     <description>The smallest tube spot in the collection. In Black or Bronze, for precise accent lighting of shelves and small objects where fitting size really matters.</description>
-  </item>
-  <item>
-    <ean>6152808342371</ean>
-    <title>RUBY Side Table</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>350.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>42</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/ruby-side-table?variant=52379053261129</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ruby-end-table.jpg?v=1748288194&amp;width=2000</image>
-    <description>Compact square metal side table at 35x35cm, 45cm height. Small footprint, neutral finish, practical height. A reliable extra surface without fuss.</description>
   </item>
   <item>
     <ean>6151135721705</ean>
@@ -2113,12 +2113,23 @@
     <description>Round bronze electroplated wall mirror in 100 or 130cm. Warm, present metallic frame with genuine surface depth. Available in Brushed Bronze and Gold.</description>
   </item>
   <item>
+    <ean>6152817532596</ean>
+    <title>VALERIA Dining Chair</title>
+    <product_type>Furniture &gt; Dining Chairs</product_type>
+    <rrp_incl_vat>630.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>41</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/valeria-dining-chair?variant=52379078787401</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/valeria-dining-chair-primary.png?v=1768133848&amp;width=2000</image>
+    <description>Hand-stitched leather dining chair with a generous curved seat in Beige. Crafted leather quality at a mid-range per-chair price.</description>
+  </item>
+  <item>
     <ean>6152800133151</ean>
     <title>MARIO Chandelier</title>
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>3980.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>30</stock_quantity>
+    <stock_quantity>28</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/mario-chandelier?variant=52378896367945</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fd2322-1l.jpg?v=1748285805&amp;width=2000</image>
     <description>Linear pendant chandelier with natural alabaster shades along a steel body. Warm, atmospheric stone light along a horizontal axis for long dining tables and islands.</description>
@@ -2173,7 +2184,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>990.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>21</stock_quantity>
+    <stock_quantity>20</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/onice-wall-light-bronze-onyx?variant=56238466367817</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/DF0805C3-7A06-4D9E-8D42-EBB5DFB7F0282.png?v=1775631831&amp;width=2000</image>
     <description>Round bronze wall light with a natural onyx inlay. Warm, unique stone light through natural veining. A jewellery-like statement for living rooms and bedrooms.</description>
@@ -2272,7 +2283,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>590.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/raffles-pot-round?variant=52379085996361</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/raffles-pot-brons.jpg?v=1748288717&amp;width=2000</image>
     <description>Round antique bronze planter in 45 or 60cm diameter. Warm, aged finish for indoor use. Softer and more sculptural than the square version.</description>
@@ -2283,21 +2294,10 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>720.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/raffles-pot-round?variant=52881862099273</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/raffles-pot-brons-60-rond_58060867-3e04-43c2-89cc-ddc1db025b02.jpg?v=1773492052&amp;width=2000</image>
     <description>Round antique bronze planter in 45 or 60cm diameter. Warm, aged finish for indoor use. Softer and more sculptural than the square version.</description>
-  </item>
-  <item>
-    <ean>6152817532596</ean>
-    <title>VALERIA Dining Chair</title>
-    <product_type>Furniture &gt; Dining Chairs</product_type>
-    <rrp_incl_vat>630.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>42</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/valeria-dining-chair?variant=52379078787401</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/valeria-dining-chair-primary.png?v=1768133848&amp;width=2000</image>
-    <description>Hand-stitched leather dining chair with a generous curved seat in Beige. Crafted leather quality at a mid-range per-chair price.</description>
   </item>
   <item>
     <ean>6152803761702</ean>
@@ -2870,6 +2870,17 @@
     <url>https://www.thegrandcollection.eu/products/dante-desk-cabinet?variant=52379080098121</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bd24259-2.jpg?v=1748288620&amp;width=2000</image>
     <description>Bronze and wood veneer desk and cabinet in one. A considered home office piece for open or living spaces where the desk is expected to earn its place as design.</description>
+  </item>
+  <item>
+    <ean>6152803634655</ean>
+    <title>MONTU Side Table</title>
+    <product_type>Furniture &gt; Side Tables</product_type>
+    <rrp_incl_vat>450.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>12</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/montu-side-table?variant=52379040612681</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/montu-u-table-back.jpg?v=1759504838&amp;width=2000</image>
+    <description>U-shaped bronze side table at 35x40cm, 50cm height. Slides over the sofa arm to put a surface exactly where you need it without using floor space.</description>
   </item>
   <item>
     <ean>6156057769798</ean>
@@ -3587,17 +3598,6 @@
     <description>Hand-stitched Italian luxury fabric bar stool in low and high seat heights. Same craftsmanship as the VALERIA Dining Chair, raised to counter level.</description>
   </item>
   <item>
-    <ean>6152803634655</ean>
-    <title>MONTU Side Table</title>
-    <product_type>Furniture &gt; Side Tables</product_type>
-    <rrp_incl_vat>450.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>13</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/montu-side-table?variant=52379040612681</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/montu-u-table-back.jpg?v=1759504838&amp;width=2000</image>
-    <description>U-shaped bronze side table at 35x40cm, 50cm height. Slides over the sofa arm to put a surface exactly where you need it without using floor space.</description>
-  </item>
-  <item>
     <ean>6152803588569</ean>
     <title>RIVA Pendant</title>
     <product_type>Lighting &gt; Ceiling Lights</product_type>
@@ -3928,6 +3928,17 @@
     <description>Linear travertine and bronze pendant for dining tables and islands. Narrow, warm, and natural. One of the most accessible natural stone linear pendants in the collection.</description>
   </item>
   <item>
+    <ean>6152804134185</ean>
+    <title>DESTINO Travertin Pendant</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>12</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/destino-travertin-pendant?variant=54102199796041</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100427psd-TheGrandInterior.jpg?v=1775075057&amp;width=2000</image>
+    <description>Cylindrical travertine pendant with warm, porous stone light. One of the most accessible natural stone pendants in the collection. Suits dining rooms and bedrooms.</description>
+  </item>
+  <item>
     <ean>6152815051020</ean>
     <title>MORI Dining Chair</title>
     <product_type>Furniture &gt; Dining Chairs</product_type>
@@ -4201,6 +4212,72 @@
     <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52379018395977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-l-on.jpg?v=1768137269&amp;width=2000</image>
     <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece. Warm, natural stone light extended into the room.</description>
+  </item>
+  <item>
+    <ean>6151282849114</ean>
+    <title>LUCIA TUBE Adjustable LED Spot - 300 mm / Black</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>229.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52379014463817</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0424-1.png?v=1748287622&amp;width=2000</image>
+    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
+  </item>
+  <item>
+    <ean>6152849161146</ean>
+    <title>LUCIA TUBE Adjustable LED Spot - 300 mm / Bronze</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>239.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>8</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793843529</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0438-1_e2d434d4-6c3d-4f21-b06f-a6e06ac63f9c.png?v=1771343909&amp;width=2000</image>
+    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
+  </item>
+  <item>
+    <ean>6152847412455</ean>
+    <title>LUCIA TUBE Adjustable LED Spot - 300 mm / White</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>229.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793876297</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0430-1_fd581002-243a-4f70-aec6-8787b4de2975.png?v=1771343909&amp;width=2000</image>
+    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
+  </item>
+  <item>
+    <ean>6152852519583</ean>
+    <title>LUCIA TUBE Adjustable LED Spot - 500 mm / Black</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>249.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793941833</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0451-1_439f5c93-dffb-45b3-b914-6e205dc33d85.png?v=1771343909&amp;width=2000</image>
+    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
+  </item>
+  <item>
+    <ean>6152852122134</ean>
+    <title>LUCIA TUBE Adjustable LED Spot - 500 mm / Bronze</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>279.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793974601</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0457-1_0aeb77d3-a7f1-43d5-92f3-7607b2c4e4b7.png?v=1771343909&amp;width=2000</image>
+    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
+  </item>
+  <item>
+    <ean>6152852265220</ean>
+    <title>LUCIA TUBE Adjustable LED Spot - 500 mm / White</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>249.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793909065</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0445-1_9fa1b4c8-6bd4-4a9e-accf-710af0a06d34.png?v=1771343909&amp;width=2000</image>
+    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
   </item>
   <item>
     <ean>6152801269255</ean>
@@ -4879,7 +4956,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>1290.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>11</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/adore-wall-light-bronze-m?variant=54162061099337</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ADORE_Wall_light_L.jpg?v=1775654921&amp;width=2000</image>
     <description>Softly rounded bronze wall light in Medium and Large. Calm, sculptural form with warm ambient light for bedrooms, corridors, and entrance halls.</description>
@@ -4949,17 +5026,6 @@
     <url>https://www.thegrandcollection.eu/products/brivido-floor-lamp?variant=54102199828809</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100373-TheGrandInterior.jpg?v=1775072920&amp;width=2000</image>
     <description>Minimal floor lamp with a weighted base and slim upright profile. Warm ambient light for living rooms, lounge areas and home offices.</description>
-  </item>
-  <item>
-    <ean>6152804134185</ean>
-    <title>DESTINO Travertin Pendant</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>390.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/destino-travertin-pendant?variant=54102199796041</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100427psd-TheGrandInterior.jpg?v=1775075057&amp;width=2000</image>
-    <description>Cylindrical travertine pendant with warm, porous stone light. One of the most accessible natural stone pendants in the collection. Suits dining rooms and bedrooms.</description>
   </item>
   <item>
     <ean>6152812098011</ean>
@@ -5176,7 +5242,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>650.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/belle-b-pendant-lava-stone?variant=53262136017225</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/belle-b.jpg?v=1762293863&amp;width=2000</image>
     <description>Mid-scale lava stone pendant between the BELLE A and C. Dark volcanic surface, warm downward light. Can be combined with other BELLE sizes above one table.</description>
@@ -5356,72 +5422,6 @@
     <url>https://www.thegrandcollection.eu/products/ricardo-lounge-chair?variant=53262238187849</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0737.jpg?v=1769636148&amp;width=2000</image>
     <description>Premium woven fabric lounge chair in Taupe or White Beige. Deep, generous, and built for long sitting. Pairs naturally with the RICARDO sofa and dining family.</description>
-  </item>
-  <item>
-    <ean>6151282849114</ean>
-    <title>LUCIA TUBE Adjustable LED Spot - 300 mm / Black</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>229.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52379014463817</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0424-1.png?v=1748287622&amp;width=2000</image>
-    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
-  </item>
-  <item>
-    <ean>6152849161146</ean>
-    <title>LUCIA TUBE Adjustable LED Spot - 300 mm / Bronze</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>239.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>10</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793843529</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0438-1_e2d434d4-6c3d-4f21-b06f-a6e06ac63f9c.png?v=1771343909&amp;width=2000</image>
-    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
-  </item>
-  <item>
-    <ean>6152847412455</ean>
-    <title>LUCIA TUBE Adjustable LED Spot - 300 mm / White</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>229.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793876297</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0430-1_fd581002-243a-4f70-aec6-8787b4de2975.png?v=1771343909&amp;width=2000</image>
-    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
-  </item>
-  <item>
-    <ean>6152852519583</ean>
-    <title>LUCIA TUBE Adjustable LED Spot - 500 mm / Black</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>249.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793941833</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0451-1_439f5c93-dffb-45b3-b914-6e205dc33d85.png?v=1771343909&amp;width=2000</image>
-    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
-  </item>
-  <item>
-    <ean>6152852122134</ean>
-    <title>LUCIA TUBE Adjustable LED Spot - 500 mm / Bronze</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>279.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793974601</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0457-1_0aeb77d3-a7f1-43d5-92f3-7607b2c4e4b7.png?v=1771343909&amp;width=2000</image>
-    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
-  </item>
-  <item>
-    <ean>6152852265220</ean>
-    <title>LUCIA TUBE Adjustable LED Spot - 500 mm / White</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>249.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/lucia-tube-adjustable-downlight?variant=52881793909065</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0445-1_9fa1b4c8-6bd4-4a9e-accf-710af0a06d34.png?v=1771343909&amp;width=2000</image>
-    <description>Extended tube adjustable downlight in 300mm or 500mm, Black, Bronze, or White. More architectural than a standard spot, with a deeper shadow and defined beam.</description>
   </item>
   <item>
     <ean>6152800197160</ean>
@@ -9598,7 +9598,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>5990.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>9</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vittoria-chandelier?variant=52378876674377</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/44cc78f8ca2787fe84f5ae83ed57cdc5.jpg?v=1765894190&amp;width=2000</image>
     <description>Large sculptural alabaster chandelier with multiple shades in a composed cluster. Warm, organic, and unmistakably natural stone. A ceiling piece of genuine ambition.</description>
