@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-18T09:59:44Z" count="938">
+<products generated="2026-12-19T09:36:22Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -1181,6 +1181,16 @@
     <description>Bronze-framed alabaster wall light. Natural stone light quality for bedrooms and living rooms.</description>
   </item>
   <item>
+    <ean>6152835792729</ean>
+    <title>FOUR SEASONS Bedside lamp bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>199.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/four-seasons-bedside-lamp-bronze?variant=54155246862665</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0503.jpg?v=1778879320&amp;width=2000</image>
+    <description>Bronze bedside reading wall light for bedrooms that want hotel-standard lighting. Replaces the table lamp and frees up the nightstand surface.</description>
+  </item>
+  <item>
     <ean>6152808342371</ean>
     <title>RUBY Side Table</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -1221,14 +1231,14 @@
     <description>Japanese-inspired conical bronze wall light in Small, Medium, and Large. Focused soft beam, warm wall wash. Architectural calm in three considered sizes.</description>
   </item>
   <item>
-    <ean>6152835792729</ean>
-    <title>FOUR SEASONS Bedside lamp bronze</title>
+    <ean>6152844965930</ean>
+    <title>ROSEWOOD Bedside lamp bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>199.00</rrp_incl_vat>
+    <rrp_incl_vat>238.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/four-seasons-bedside-lamp-bronze?variant=54155246862665</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0503.jpg?v=1778879320&amp;width=2000</image>
-    <description>Bronze bedside reading wall light for bedrooms that want hotel-standard lighting. Replaces the table lamp and frees up the nightstand surface.</description>
+    <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
+    <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, with the same practical function.</description>
   </item>
   <item>
     <ean>6152805311370</ean>
@@ -1309,16 +1319,6 @@
     <url>https://www.thegrandcollection.eu/products/osaka-wall-light?variant=52378901840201</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/fb2302-1l.jpg?v=1748285861&amp;width=2000</image>
     <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow.</description>
-  </item>
-  <item>
-    <ean>6152844965930</ean>
-    <title>ROSEWOOD Bedside lamp bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>238.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/rosewood-bedside-lamp-bronze?variant=54155421843785</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_0454.jpg?v=1776402497&amp;width=2000</image>
-    <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, with the same practical function.</description>
   </item>
   <item>
     <ean>6152834067057</ean>
@@ -1711,6 +1711,26 @@
     <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
   </item>
   <item>
+    <ean>6152818293205</ean>
+    <title>GIO Pendant - Two Rings S - Bronze</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>680.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gio-pendant-two-rings?variant=54029066010953</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/detail-alabast.jpg?v=1763378013&amp;width=2000</image>
+    <description>Compact two-ring alabaster pendant in Bronze or Brushed Brass. Vertically oriented for dining tables where the GIO Chandelier scale is too large.</description>
+  </item>
+  <item>
+    <ean>6152818293206</ean>
+    <title>GIO Pendant - Two Rings S - Brushed Brass</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>680.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gio-pendant-two-rings?variant=54029066043721</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/DB434DA0-D6D6-4BF6-A082-DBDA438CDAF7.jpg?v=1787651902&amp;width=2000</image>
+    <description>Compact two-ring alabaster pendant in Bronze or Brushed Brass. Vertically oriented for dining tables where the GIO Chandelier scale is too large.</description>
+  </item>
+  <item>
     <ean>6151123217203</ean>
     <title>MATEU Side Table</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -1909,26 +1929,6 @@
     <url>https://www.thegrandcollection.eu/products/daro-side-table?variant=53656278696265</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/daro-side-table-primary.png?v=1768396152&amp;width=2000</image>
     <description>Compact side table with clear geometry and a light silhouette. Sits quietly beside a sofa or lounge chair without demanding attention from the room.</description>
-  </item>
-  <item>
-    <ean>6152818293205</ean>
-    <title>GIO Pendant - Two Rings S - Bronze</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>680.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gio-pendant-two-rings?variant=54029066010953</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/detail-alabast.jpg?v=1763378013&amp;width=2000</image>
-    <description>Compact two-ring alabaster pendant in Bronze or Brushed Brass. Vertically oriented for dining tables where the GIO Chandelier scale is too large.</description>
-  </item>
-  <item>
-    <ean>6152818293206</ean>
-    <title>GIO Pendant - Two Rings S - Brushed Brass</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>680.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gio-pendant-two-rings?variant=54029066043721</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/DB434DA0-D6D6-4BF6-A082-DBDA438CDAF7.jpg?v=1787651902&amp;width=2000</image>
-    <description>Compact two-ring alabaster pendant in Bronze or Brushed Brass. Vertically oriented for dining tables where the GIO Chandelier scale is too large.</description>
   </item>
   <item>
     <ean>6152817062017</ean>
@@ -2241,6 +2241,26 @@
     <description>Compact U-shaped side table in Light or Black Oiled Oak. Slides over a sofa arm or chair leg to put a surface exactly where you need it.</description>
   </item>
   <item>
+    <ean>6152818273207</ean>
+    <title>GIO Pendant - Three Rings M - Bronze</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>760.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068108105</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gio-pendant-m.jpg?v=1763378013&amp;width=2000</image>
+    <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
+  </item>
+  <item>
+    <ean>6152818273208</ean>
+    <title>GIO Pendant - Three Rings M - Brushed Brass</title>
+    <product_type>Lighting &gt; Ceiling Lights</product_type>
+    <rrp_incl_vat>760.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068140873</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-0429.jpg?v=1787652491&amp;width=2000</image>
+    <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
+  </item>
+  <item>
     <ean>6152816833809</ean>
     <title>BELLAGIO Coffee Table Round - 80cm</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
@@ -2359,6 +2379,46 @@
     <url>https://www.thegrandcollection.eu/products/lusso-due-adjustable-led-spot?variant=55221265432905</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lusso-due-adjustable-led-spot-primary.png?v=1768993946&amp;width=2000</image>
     <description>Dual-head adjustable LED ceiling spot with two independently directed beams from one ceiling mount.</description>
+  </item>
+  <item>
+    <ean>6156057769798</ean>
+    <title>LIO Wall Light - Bronze / Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52881784996169</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6156057995944</ean>
+    <title>LIO Wall Light - Bronze / Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52379018953033</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6152802849876</ean>
+    <title>LIO Wall Light - Brushed brass / Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674625353</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6152802892858</ean>
+    <title>LIO Wall Light - Brushed brass / Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674658121</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
   </item>
   <item>
     <ean>6152800840806</ean>
@@ -2551,26 +2611,6 @@
     <description>Wall lamp in rare Calacatta Viola Vagli marble with distinctive violet-purple veining. Each piece unique.</description>
   </item>
   <item>
-    <ean>6152818273207</ean>
-    <title>GIO Pendant - Three Rings M - Bronze</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>760.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068108105</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gio-pendant-m.jpg?v=1763378013&amp;width=2000</image>
-    <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
-  </item>
-  <item>
-    <ean>6152818273208</ean>
-    <title>GIO Pendant - Three Rings M - Brushed Brass</title>
-    <product_type>Lighting &gt; Ceiling Lights</product_type>
-    <rrp_incl_vat>760.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gio-pendant-three-rings?variant=54029068140873</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG-0429.jpg?v=1787652491&amp;width=2000</image>
-    <description>Taller three-ring alabaster pendant in Bronze or Brushed Brass. More presence and output than the two-ring version for higher-ceilinged dining rooms.</description>
-  </item>
-  <item>
     <ean>6152810680690</ean>
     <title>CHLOE Side Table</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -2679,46 +2719,6 @@
     <url>https://www.thegrandcollection.eu/products/riva-pendant?variant=52379038974281</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/riva-pendant.png?v=1748287985&amp;width=2000</image>
     <description>Sculptural brushed bronze pendant in stainless steel. No shade, no diffuser. Just architectural metal form and integrated LED light.</description>
-  </item>
-  <item>
-    <ean>6156057769798</ean>
-    <title>LIO Wall Light - Bronze / Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52881784996169</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6156057995944</ean>
-    <title>LIO Wall Light - Bronze / Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52379018953033</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6152802849876</ean>
-    <title>LIO Wall Light - Brushed brass / Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674625353</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6152802892858</ean>
-    <title>LIO Wall Light - Brushed brass / Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674658121</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
   </item>
   <item>
     <ean>6152802983945</ean>
@@ -4001,6 +4001,16 @@
     <description>Zebrano wood and vegan leather nightstand in Beige or Etoupe. Bold natural wood grain softened by a leather-wrapped body.</description>
   </item>
   <item>
+    <ean>6152800208255</ean>
+    <title>GIUSEPPE Chandelier Ring Lamp Set of 2</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>4990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/giuseppe-ring-lamp-set-of-2?variant=52378890633545</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/D1045CCF-9EA6-4666-A11F-A6F417D738CD.jpg?v=1787604460&amp;width=2000</image>
+    <description>Two circular alabaster ring pendants designed as a composed installation. Warm stone light for dining rooms and living areas.</description>
+  </item>
+  <item>
     <ean>6152805211212</ean>
     <title>BORELLI Arm Chair - Beige</title>
     <product_type>Furniture &gt; Lounge Chairs</product_type>
@@ -5089,16 +5099,6 @@
     <url>https://www.thegrandcollection.eu/products/chrystal-chandelier?variant=52378905117001</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chrystal-chandelier-11-lights.jpg?v=1748285913&amp;width=2000</image>
     <description>11-light natural crystal chandelier in an open, traditional multi-arm arrangement.</description>
-  </item>
-  <item>
-    <ean>6152800208255</ean>
-    <title>GIUSEPPE Chandelier Ring Lamp Set of 2</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>4990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/giuseppe-ring-lamp-set-of-2?variant=52378890633545</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/D1045CCF-9EA6-4666-A11F-A6F417D738CD.jpg?v=1787604460&amp;width=2000</image>
-    <description>Two circular alabaster ring pendants designed as a composed installation. Warm stone light for dining rooms and living areas.</description>
   </item>
   <item>
     <ean>6151107270248</ean>
