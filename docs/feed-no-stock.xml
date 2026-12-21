@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-20T09:42:47Z" count="939">
+<products generated="2026-12-21T11:08:07Z" count="939">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -1891,6 +1891,26 @@
     <description>Dressing table in wood, stainless steel and ceramic, in Charcoal Oak or Walnut. 120x50cm, 76cm height. A composed vanity for bedrooms and dressing areas.</description>
   </item>
   <item>
+    <ean>6152815029067</ean>
+    <title>CELESTI Bowl Travertin - Medium</title>
+    <product_type>Decor &gt; Accessories</product_type>
+    <rrp_incl_vat>660.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/celesti-bowl-travertin?variant=54162540790089</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Bowl_CELESTI.jpg?v=1775657772&amp;width=2000</image>
+    <description>Refined travertine bowl in Medium or Large. Warm, porous stone with natural linear veining. A centrepiece object for coffee tables and sideboards.</description>
+  </item>
+  <item>
+    <ean>6152815241292</ean>
+    <title>CELESTI Bowl Travertin - Large</title>
+    <product_type>Decor &gt; Accessories</product_type>
+    <rrp_incl_vat>990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/celesti-bowl-travertin?variant=54162540822857</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/CELESTIL.jpg?v=1775657669&amp;width=2000</image>
+    <description>Refined travertine bowl in Medium or Large. Warm, porous stone with natural linear veining. A centrepiece object for coffee tables and sideboards.</description>
+  </item>
+  <item>
     <ean>6152833684613</ean>
     <title>Viglia Floor Lamp</title>
     <product_type>Lighting &gt; Floor Lamps</product_type>
@@ -2029,26 +2049,6 @@
     <url>https://www.thegrandcollection.eu/products/osaka-wall-light-lavastone?variant=55135818809673</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/OSAKA_Large_lavastone_ba9540b9-a247-4df9-b2c0-32f5d2e7a3e4.jpg?v=1787664944&amp;width=2000</image>
     <description>Organic stone wall light with golden amber tones, in Medium and Large. A warm, dimmable glow that brings out the natural colour of the stone.</description>
-  </item>
-  <item>
-    <ean>6152815029067</ean>
-    <title>CELESTI Bowl Travertin - Medium</title>
-    <product_type>Decor &gt; Accessories</product_type>
-    <rrp_incl_vat>660.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/celesti-bowl-travertin?variant=54162540790089</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Bowl_CELESTI.jpg?v=1775657772&amp;width=2000</image>
-    <description>Refined travertine bowl in Medium or Large. Warm, porous stone with natural linear veining. A centrepiece object for coffee tables and sideboards.</description>
-  </item>
-  <item>
-    <ean>6152815241292</ean>
-    <title>CELESTI Bowl Travertin - Large</title>
-    <product_type>Decor &gt; Accessories</product_type>
-    <rrp_incl_vat>990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/celesti-bowl-travertin?variant=54162540822857</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/CELESTIL.jpg?v=1775657669&amp;width=2000</image>
-    <description>Refined travertine bowl in Medium or Large. Warm, porous stone with natural linear veining. A centrepiece object for coffee tables and sideboards.</description>
   </item>
   <item>
     <ean>6152834068016</ean>
@@ -7487,7 +7487,7 @@
     <rrp_incl_vat>940.00</rrp_incl_vat>
     <currency>EUR</currency>
     <url>https://www.thegrandcollection.eu/products/febe-bar-chair?variant=52379098775881</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/febe-bar-stool.jpg?v=1768135607&amp;width=2000</image>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/6_2712c80c-779a-476e-bf50-0e582e21e5e4.png?v=1768135607&amp;width=2000</image>
     <description>Leather and fabric bar stool in Beige, Taupe, and White Beige. Matches the FEBE Dining Chair for coordinated island and dining seating in one room.</description>
   </item>
   <item>
