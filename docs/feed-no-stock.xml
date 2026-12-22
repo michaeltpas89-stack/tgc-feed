@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-21T11:08:07Z" count="939">
+<products generated="2026-12-22T10:43:04Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -151,7 +151,7 @@
     <description>Micro leather round tray in Beige, Etoupe, or Chocolate. Three sizes from 25 to 67cm. A quality surface accent for coffee tables, sideboards, and consoles.</description>
   </item>
   <item>
-    <ean>6152818267244</ean>
+    <ean>6156050750793</ean>
     <title>MATTEO TRAY ROUND - Craie / 25cm</title>
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
@@ -701,36 +701,6 @@
     <description>Recessed LED ceiling spot in Bronze, Black or White. Adjustable IP20 for accent lighting or fixed IP64 for bathrooms. Dimmable 2700K, driver included.</description>
   </item>
   <item>
-    <ean>6152803477405</ean>
-    <title>GAIA Wall Light - Small</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>248.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=52378953875785</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
-    <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
-  </item>
-  <item>
-    <ean>6152842461403</ean>
-    <title>GAIA Wall Light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>268.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009204041</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
-    <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
-  </item>
-  <item>
-    <ean>6152803518573</ean>
-    <title>GAIA Wall Light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>298.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009236809</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
-    <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
-  </item>
-  <item>
     <ean>6152802694698</ean>
     <title>CALORE Recessed Wall Light - Small / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -769,6 +739,66 @@
     <url>https://www.thegrandcollection.eu/products/calore-recessed-wall-light?variant=52881678270793</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/calore-white-medium_a79d21b3-0412-45a8-b51b-dff45435ed0d.jpg?v=1756926715&amp;width=2000</image>
     <description>Flush recessed wall light in Small or Medium, Bronze or White. Integrated, invisible during the day, and softly atmospheric at night.</description>
+  </item>
+  <item>
+    <ean>6152803224238</ean>
+    <title>MOON Wall light - Small</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>650.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=53220119019849</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152818097063</ean>
+    <title>MOON Wall light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>850.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52881845911881</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152803215205</ean>
+    <title>MOON Wall light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1150.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52379019936073</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
+    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
+  </item>
+  <item>
+    <ean>6152803477405</ean>
+    <title>GAIA Wall Light - Small</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>248.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=52378953875785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
+    <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
+  </item>
+  <item>
+    <ean>6152842461403</ean>
+    <title>GAIA Wall Light - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>268.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009204041</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
+    <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
+  </item>
+  <item>
+    <ean>6152803518573</ean>
+    <title>GAIA Wall Light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>298.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009236809</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
+    <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
   </item>
   <item>
     <ean>6152800447432</ean>
@@ -831,7 +861,7 @@
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
   </item>
   <item>
-    <ean />
+    <ean>6156051414403</ean>
     <title>MATTEO TRAY SQUARE - Craie / 41cm</title>
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>158.00</rrp_incl_vat>
@@ -841,7 +871,7 @@
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
   </item>
   <item>
-    <ean />
+    <ean>6156051597595</ean>
     <title>MATTEO TRAY SQUARE - Craie / 47cm</title>
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>188.00</rrp_incl_vat>
@@ -851,7 +881,7 @@
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
   </item>
   <item>
-    <ean />
+    <ean>6156051241245</ean>
     <title>MATTEO TRAY SQUARE - Craie / 53cm</title>
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>218.00</rrp_incl_vat>
@@ -1039,36 +1069,6 @@
     <url>https://www.thegrandcollection.eu/products/massimo-coffee-table?variant=52881813438793</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/20_b75085c0-87ec-4aa1-8ed2-91b88d4ce39c.png?v=1756927734&amp;width=2000</image>
     <description>Very low square coffee table at 100x100cm, 21cm height. In Charcoal Oak, Grey, or Taupe Lacquer. Designed in proportion with the MASSIMO Sofa system.</description>
-  </item>
-  <item>
-    <ean>6152803224238</ean>
-    <title>MOON Wall light - Small</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>650.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=53220119019849</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
-    <ean>6152818097063</ean>
-    <title>MOON Wall light - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>850.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52881845911881</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
-  </item>
-  <item>
-    <ean>6152803215205</ean>
-    <title>MOON Wall light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1150.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/moon-wall-light?variant=52379019936073</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/moon-l-front-on.jpg?v=1760043382&amp;width=2000</image>
-    <description>Large round alabaster wall light on a bronze arm, in Small, Medium, or Large. From bedroom accent to entrance hall statement. Each shade glows uniquely.</description>
   </item>
   <item>
     <ean>6151108089061</ean>
@@ -1521,6 +1521,36 @@
     <description>Slim linear pendant for longer tables and kitchen islands. Even, atmospheric light from end to end without visually dividing the space below. Dimmable LED.</description>
   </item>
   <item>
+    <ean>6151108831837</ean>
+    <title>SAINT Wall Light Hexagon - Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876615497</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6342.jpg?v=1767594506&amp;width=2000</image>
+    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
+  </item>
+  <item>
+    <ean>6151109418495</ean>
+    <title>SAINT Wall Light Hexagon - Brushed Brass</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52378671284553</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6334_d73dbd0c-a221-4c3a-9ec9-8f40691b521b.jpg?v=1767594506&amp;width=2000</image>
+    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
+  </item>
+  <item>
+    <ean>6151109675652</ean>
+    <title>SAINT Wall Light Hexagon - Gun Metal</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>228.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876648265</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a63791_8e995087-2b92-4396-af7b-0b87b21ef302.jpg?v=1756928270&amp;width=2000</image>
+    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
+  </item>
+  <item>
     <ean>6151109793721</ean>
     <title>SAINT Wall Light Square - Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1679,36 +1709,6 @@
     <url>https://www.thegrandcollection.eu/products/verona-table-lamp?variant=54872872681801</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/4DF6C302-C6C8-4AAA-8A41-7A20579830EF.png?v=1784311666&amp;width=2000</image>
     <description>Brushed steel and marble table lamp in Fior di Bosco or White Marble. Two very different moods from one design.</description>
-  </item>
-  <item>
-    <ean>6151108831837</ean>
-    <title>SAINT Wall Light Hexagon - Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876615497</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6342.jpg?v=1767594506&amp;width=2000</image>
-    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6151109418495</ean>
-    <title>SAINT Wall Light Hexagon - Brushed Brass</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52378671284553</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6334_d73dbd0c-a221-4c3a-9ec9-8f40691b521b.jpg?v=1767594506&amp;width=2000</image>
-    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6151109675652</ean>
-    <title>SAINT Wall Light Hexagon - Gun Metal</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>228.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/saint-wall-light-hexagon?variant=52881876648265</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a63791_8e995087-2b92-4396-af7b-0b87b21ef302.jpg?v=1756928270&amp;width=2000</image>
-    <description>Hexagonal wall light in Bronze, Brushed Brass, or Gun Black. A subtle geometric accent with soft, diffused wall light for corridors and bedrooms.</description>
   </item>
   <item>
     <ean>6152818293205</ean>
@@ -2141,6 +2141,46 @@
     <description>Round side table at 45x44cm, 50cm height with electro-plated finish in Gun Metal or Bronze. A compact, high-quality metallic accent beside any seat.</description>
   </item>
   <item>
+    <ean>6156057769798</ean>
+    <title>LIO Wall Light - Bronze / Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52881784996169</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6156057995944</ean>
+    <title>LIO Wall Light - Bronze / Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52379018953033</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6152802849876</ean>
+    <title>LIO Wall Light - Brushed brass / Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674625353</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6152802892858</ean>
+    <title>LIO Wall Light - Brushed brass / Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674658121</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
+    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
+  </item>
+  <item>
     <ean>6151106693611</ean>
     <title>ANNA Dining Chair - Greige Cashmere</title>
     <product_type>Furniture &gt; Dining Chairs</product_type>
@@ -2311,6 +2351,26 @@
     <description>White alabaster candle holder in Small, Medium, or Large. Glows warmly and uniquely when lit. Natural stone that no synthetic material can replicate.</description>
   </item>
   <item>
+    <ean>6152807310319</ean>
+    <title>GUBI Bench - White beige check</title>
+    <product_type>Furniture &gt; Benches</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gubi-bench?variant=55175648313673</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gubi-bench-2380-15.jpg?v=1762293884&amp;width=2000</image>
+    <description>Upholstered 150cm bench in White Beige Check or White Melange Chanel Tweed woven fabric. For the dining table, the hallway or the end of the bed.</description>
+  </item>
+  <item>
+    <ean>6156047558555</ean>
+    <title>GUBI Bench - White melange chanel tweed</title>
+    <product_type>Furniture &gt; Benches</product_type>
+    <rrp_incl_vat>740.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/gubi-bench?variant=55175648346441</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/6D57095C-C171-4672-8767-E2928573E038.jpg?v=1788100293&amp;width=2000</image>
+    <description>Upholstered 150cm bench in White Beige Check or White Melange Chanel Tweed woven fabric. For the dining table, the hallway or the end of the bed.</description>
+  </item>
+  <item>
     <ean>6152810919974</ean>
     <title>CHURCHILL SMALL Chandelier</title>
     <product_type>Lighting &gt; Chandeliers</product_type>
@@ -2379,46 +2439,6 @@
     <url>https://www.thegrandcollection.eu/products/lusso-due-adjustable-led-spot?variant=55221265432905</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lusso-due-adjustable-led-spot-primary.png?v=1768993946&amp;width=2000</image>
     <description>Dual-head adjustable LED ceiling spot with two independently directed beams from one ceiling mount.</description>
-  </item>
-  <item>
-    <ean>6156057769798</ean>
-    <title>LIO Wall Light - Bronze / Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52881784996169</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6156057995944</ean>
-    <title>LIO Wall Light - Bronze / Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=52379018953033</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-on.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6152802849876</ean>
-    <title>LIO Wall Light - Brushed brass / Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674625353</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6152802892858</ean>
-    <title>LIO Wall Light - Brushed brass / Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/lio-wall-light?variant=54049674658121</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/lio-l-off.jpg?v=1748287700&amp;width=2000</image>
-    <description>Refined arm-mounted alabaster wall light in Bronze or Brushed Brass, Medium or Large. One of the most considered stone wall lights in the collection.</description>
   </item>
   <item>
     <ean>6152800840806</ean>
@@ -2669,26 +2689,6 @@
     <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128179529</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-series.jpg?v=1762293939&amp;width=2000</image>
     <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
-  </item>
-  <item>
-    <ean>6152807310319</ean>
-    <title>GUBI Bench - White beige check</title>
-    <product_type>Furniture &gt; Benches</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gubi-bench?variant=55175648313673</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gubi-bench-2380-15.jpg?v=1762293884&amp;width=2000</image>
-    <description>Upholstered 150cm bench in White Beige Check or White Melange Chanel Tweed woven fabric. For the dining table, the hallway or the end of the bed.</description>
-  </item>
-  <item>
-    <ean>6156047558555</ean>
-    <title>GUBI Bench - White melange chanel tweed</title>
-    <product_type>Furniture &gt; Benches</product_type>
-    <rrp_incl_vat>740.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/gubi-bench?variant=55175648346441</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/6D57095C-C171-4672-8767-E2928573E038.jpg?v=1788100293&amp;width=2000</image>
-    <description>Upholstered 150cm bench in White Beige Check or White Melange Chanel Tweed woven fabric. For the dining table, the hallway or the end of the bed.</description>
   </item>
   <item>
     <ean>6152817699671</ean>
@@ -5121,16 +5121,6 @@
     <description>Black powder-coated metal frame with premium fabric upholstery. The most architectural dining chair in the collection. Priced per chair.</description>
   </item>
   <item>
-    <ean>6151106771791</ean>
-    <title>ADRIAN Coffee Table</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/adrian-coffee-table?variant=52378877460809</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/adrian-coffee-table.jpg?v=1748285432&amp;width=2000</image>
-    <description>Sculptural coffee table in wood veneer with a metal-coated base. 130x70x42cm. A quiet, structured presence that lets the room around it stand out.</description>
-  </item>
-  <item>
     <ean>6150614316364</ean>
     <title>VITTORIA Chandelier</title>
     <product_type>Lighting &gt; Chandeliers</product_type>
@@ -6621,7 +6611,7 @@
     <description>Open bookshelf in dark walnut veneer, 204.5 cm wide and 188 cm tall. Architectural lines and rich grain for living rooms and studies.</description>
   </item>
   <item>
-    <ean>6152803993981</ean>
+    <ean>6152803986990</ean>
     <title>LUXOR Obelisk Onyx - M 35cm</title>
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>390.00</rrp_incl_vat>
