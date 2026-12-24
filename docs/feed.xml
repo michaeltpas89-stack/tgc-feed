@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-23T10:48:19Z" count="938">
+<products generated="2026-12-24T10:53:15Z" count="938">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -182,7 +182,7 @@
     <product_type>Decor &gt; Accessories</product_type>
     <rrp_incl_vat>178.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/matteo-tray-round?variant=53579500552521</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/matteo-tray-beige-65-detail_ccd22cd2-c5a2-4f87-980e-732ae74efcf6.png?v=1756927820&amp;width=2000</image>
     <description>Micro leather round tray in Beige, Etoupe, or Chocolate. Three sizes from 25 to 67cm. A quality surface accent for coffee tables, sideboards, and consoles.</description>
@@ -501,7 +501,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>27</stock_quantity>
+    <stock_quantity>26</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/churchill-chandelier?variant=52881709564233</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/clys-222-9-1-jpg_50af1bc6-d22e-4b88-9834-a2b867f0c705.jpg?v=1761778385&amp;width=2000</image>
     <description>Globe pendant chandelier with a round glass shade in Bronze with Milk Glass or Brass with Clear Glass.</description>
@@ -655,7 +655,7 @@
     <product_type>Lighting &gt; Ceiling Lights</product_type>
     <rrp_incl_vat>199.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-pendant-light?variant=52378883522889</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/tube-pendant-bronze.png?v=1748285566&amp;width=2000</image>
     <description>Compact directional tube pendant in Bronze, Brushed Brass, or Gun Metal. Affordable, versatile, and works beautifully in a row above a kitchen island.</description>
@@ -881,6 +881,72 @@
     <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
   </item>
   <item>
+    <ean>6152800958945</ean>
+    <title>AMALFI Dining Table Round - 130 cm / Black Oiled Oak</title>
+    <product_type>Furniture &gt; Dining Tables</product_type>
+    <rrp_incl_vat>1890.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027609417</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oeoo-20240731093231.jpg?v=1760565026&amp;width=2000</image>
+    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
+  </item>
+  <item>
+    <ean>6152800957948</ean>
+    <title>AMALFI Dining Table Round - 130 cm / Walnut</title>
+    <product_type>Furniture &gt; Dining Tables</product_type>
+    <rrp_incl_vat>1990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027642185</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/walnut-fineer-130cm.jpg?v=1769633547&amp;width=2000</image>
+    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
+  </item>
+  <item>
+    <ean>6152805323373</ean>
+    <title>AMALFI Dining Table Round - 130 cm / Light Oak</title>
+    <product_type>Furniture &gt; Dining Tables</product_type>
+    <rrp_incl_vat>1990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>4</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53594525401417</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Amalfi_Dining_table_130cm_natural_oak_2_-_The_Grand_Interior.jpg?v=1769633547&amp;width=2000</image>
+    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
+  </item>
+  <item>
+    <ean>6152800969972</ean>
+    <title>AMALFI Dining Table Round - 160 cm / Black Oiled Oak</title>
+    <product_type>Furniture &gt; Dining Tables</product_type>
+    <rrp_incl_vat>2390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027674953</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-oak-black-oiled.jpg?v=1769633547&amp;width=2000</image>
+    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
+  </item>
+  <item>
+    <ean>6152800990969</ean>
+    <title>AMALFI Dining Table Round - 160 cm / Walnut</title>
+    <product_type>Furniture &gt; Dining Tables</product_type>
+    <rrp_incl_vat>2490.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027707721</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/walnut-amalfi-dining-table-150.jpg?v=1769633547&amp;width=2000</image>
+    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
+  </item>
+  <item>
+    <ean>6152805312339</ean>
+    <title>AMALFI Dining Table Round - 160 cm / Light Oak</title>
+    <product_type>Furniture &gt; Dining Tables</product_type>
+    <rrp_incl_vat>2490.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>4</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53594525434185</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Amalfi_dining_table_160cm_natural_oak_-_The_Grand_Interior.jpg?v=1769633547&amp;width=2000</image>
+    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
+  </item>
+  <item>
     <ean>6152800447432</ean>
     <title>MATTEO TRAY SQUARE - Beige / 41cm</title>
     <product_type>Decor &gt; Accessories</product_type>
@@ -1011,72 +1077,6 @@
     <url>https://www.thegrandcollection.eu/products/matteo-tray-square?variant=55107587539273</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/WhatsApp_Image_2026-08-19_at_13.13.28_20.jpg?v=1787232045&amp;width=2000</image>
     <description>Micro leather square tray in Beige, Etoupe, or Craie at 41 or 47cm. Structured, warm, and easy to maintain. Pairs with the MATTEO Round Tray.</description>
-  </item>
-  <item>
-    <ean>6152800958945</ean>
-    <title>AMALFI Dining Table Round - 130 cm / Black Oiled Oak</title>
-    <product_type>Furniture &gt; Dining Tables</product_type>
-    <rrp_incl_vat>1890.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027609417</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oeoo-20240731093231.jpg?v=1760565026&amp;width=2000</image>
-    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
-  </item>
-  <item>
-    <ean>6152800957948</ean>
-    <title>AMALFI Dining Table Round - 130 cm / Walnut</title>
-    <product_type>Furniture &gt; Dining Tables</product_type>
-    <rrp_incl_vat>1990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>3</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027642185</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/walnut-fineer-130cm.jpg?v=1769633547&amp;width=2000</image>
-    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
-  </item>
-  <item>
-    <ean>6152805323373</ean>
-    <title>AMALFI Dining Table Round - 130 cm / Light Oak</title>
-    <product_type>Furniture &gt; Dining Tables</product_type>
-    <rrp_incl_vat>1990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53594525401417</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Amalfi_Dining_table_130cm_natural_oak_2_-_The_Grand_Interior.jpg?v=1769633547&amp;width=2000</image>
-    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
-  </item>
-  <item>
-    <ean>6152800969972</ean>
-    <title>AMALFI Dining Table Round - 160 cm / Black Oiled Oak</title>
-    <product_type>Furniture &gt; Dining Tables</product_type>
-    <rrp_incl_vat>2390.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027674953</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-oak-black-oiled.jpg?v=1769633547&amp;width=2000</image>
-    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
-  </item>
-  <item>
-    <ean>6152800990969</ean>
-    <title>AMALFI Dining Table Round - 160 cm / Walnut</title>
-    <product_type>Furniture &gt; Dining Tables</product_type>
-    <rrp_incl_vat>2490.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53420027707721</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/walnut-amalfi-dining-table-150.jpg?v=1769633547&amp;width=2000</image>
-    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
-  </item>
-  <item>
-    <ean>6152805312339</ean>
-    <title>AMALFI Dining Table Round - 160 cm / Light Oak</title>
-    <product_type>Furniture &gt; Dining Tables</product_type>
-    <rrp_incl_vat>2490.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-round?variant=53594525434185</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Amalfi_dining_table_160cm_natural_oak_-_The_Grand_Interior.jpg?v=1769633547&amp;width=2000</image>
-    <description>Round oak veneer dining table in three finishes. 130cm seats 4, 160cm seats 6. Without corners, conversation flows more easily.</description>
   </item>
   <item>
     <ean>6151157910989</ean>
@@ -1216,7 +1216,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>550.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>17</stock_quantity>
+    <stock_quantity>16</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52733830299977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12_3a54b789-5fd5-4b26-8337-f25d24a1fb38.jpg?v=1756927435&amp;width=2000</image>
     <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
@@ -1365,6 +1365,28 @@
     <description>Classically formed bronze bedside reading wall light. A more traditional aesthetic than the FOUR SEASONS, with the same practical function.</description>
   </item>
   <item>
+    <ean>6152834067057</ean>
+    <title>Loro Chandelier Alabaster - 120 cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>2390.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>1</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015353673</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100490-TheGrandInterior.jpg?v=1777497870&amp;width=2000</image>
+    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
+  </item>
+  <item>
+    <ean>6152834021066</ean>
+    <title>Loro Chandelier Alabaster - 180 cm</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>3290.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015386441</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100513-TheGrandInterior.jpg?v=1775068545&amp;width=2000</image>
+    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
+  </item>
+  <item>
     <ean>6152805311370</ean>
     <title>GIULI Dining Table - 240 cm / Light Oak</title>
     <product_type>Furniture &gt; Dining Tables</product_type>
@@ -1453,26 +1475,26 @@
     <description>Organic alabaster wall light in Medium and Large. Hand-formed character, warm uneven glow.</description>
   </item>
   <item>
-    <ean>6152834067057</ean>
-    <title>Loro Chandelier Alabaster - 120 cm</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>2390.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015353673</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100490-TheGrandInterior.jpg?v=1777497870&amp;width=2000</image>
-    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
-  </item>
-  <item>
-    <ean>6152834021066</ean>
-    <title>Loro Chandelier Alabaster - 180 cm</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>3290.00</rrp_incl_vat>
+    <ean>6152818578562</ean>
+    <title>GARY Wall lamp Bulgary - Smal</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>390.00</rrp_incl_vat>
     <currency>EUR</currency>
     <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/loro-chandelier-alabaster?variant=54105015386441</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100513-TheGrandInterior.jpg?v=1775068545&amp;width=2000</image>
-    <description>Linear alabaster pendant in 120cm or 180cm, bronze finish. Round alabaster diffusers glow warmly along the full length. For tables seating 4 to 8.</description>
+    <url>https://www.thegrandcollection.eu/products/gary-wall-lamp-bulgary?variant=54248882307401</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/GarywalllightM.jpg?v=1776861362&amp;width=2000</image>
+    <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
+  </item>
+  <item>
+    <ean>6152816238239</ean>
+    <title>GARY Wall lamp Bulgary - Medium</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>450.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>2</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/gary-wall-lamp-bulgary?variant=54248882340169</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/GarywalllightM.jpg?v=1776861362&amp;width=2000</image>
+    <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
   </item>
   <item>
     <ean>6152849480421</ean>
@@ -1495,28 +1517,6 @@
     <url>https://www.thegrandcollection.eu/products/essenza-spot-light?variant=52379064041801</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/essenza-spot.png?v=1768994000&amp;width=2000</image>
     <description>Compact fixed-direction ceiling spot in Bronze or Black. A well-finished ambient downlight for living rooms and bedrooms without an adjustable premium.</description>
-  </item>
-  <item>
-    <ean>6152818578562</ean>
-    <title>GARY Wall lamp Bulgary - Smal</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>390.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/gary-wall-lamp-bulgary?variant=54248882307401</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/GarywalllightM.jpg?v=1776861362&amp;width=2000</image>
-    <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
-  </item>
-  <item>
-    <ean>6152816238239</ean>
-    <title>GARY Wall lamp Bulgary - Medium</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>450.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/gary-wall-lamp-bulgary?variant=54248882340169</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/GarywalllightM.jpg?v=1776861362&amp;width=2000</image>
-    <description>Tube-form Calacatta Viola Vagli marble wall lamp in Small and Large. Architectural and linear. Rare stone with violet veining in a more structural form.</description>
   </item>
   <item>
     <ean>6152802877824</ean>
@@ -1673,6 +1673,39 @@
     <description>Slim linear pendant for longer tables and kitchen islands. Even, atmospheric light from end to end without visually dividing the space below. Dimmable LED.</description>
   </item>
   <item>
+    <ean>6152801017009</ean>
+    <title>CHABLIS Wall Light - Bronze</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>22</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641209161</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chabli.jpg?v=1764322949&amp;width=2000</image>
+    <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6152801038004</ean>
+    <title>CHABLIS Wall Light - Brushed Brass</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>17</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641241929</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chabli.jpg?v=1764322949&amp;width=2000</image>
+    <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
+  </item>
+  <item>
+    <ean>6152801046016</ean>
+    <title>CHABLIS Wall Light - Gun Metal</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>190.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>22</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641274697</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chablis-gun-metal.jpg?v=1764322949&amp;width=2000</image>
+    <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
+  </item>
+  <item>
     <ean>6151108831837</ean>
     <title>SAINT Wall Light Hexagon - Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -1759,39 +1792,6 @@
     <url>https://www.thegrandcollection.eu/products/aldo-sideboard-cabinet?variant=52678596788553</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/aldo-cabinet-walnut.jpg?v=1748288136&amp;width=2000</image>
     <description>Wide marble-topped sideboard in Charcoal Oak or Walnut veneer. 220cm, generous storage and display surface for dining and living rooms.</description>
-  </item>
-  <item>
-    <ean>6152801017009</ean>
-    <title>CHABLIS Wall Light - Bronze</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>22</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641209161</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chabli.jpg?v=1764322949&amp;width=2000</image>
-    <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6152801038004</ean>
-    <title>CHABLIS Wall Light - Brushed Brass</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>17</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641241929</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chabli.jpg?v=1764322949&amp;width=2000</image>
-    <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
-  </item>
-  <item>
-    <ean>6152801046016</ean>
-    <title>CHABLIS Wall Light - Gun Metal</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>190.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>22</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/chablis-wall-light?variant=53419641274697</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chablis-gun-metal.jpg?v=1764322949&amp;width=2000</image>
-    <description>Compact metal wall light in Bronze, Brushed Brass, or Gun Metal. One of the most affordable, well-finished wall lights in the collection.</description>
   </item>
   <item>
     <ean>6152807620661</ean>
@@ -2415,7 +2415,7 @@
     <product_type>Furniture &gt; Dining Chairs</product_type>
     <rrp_incl_vat>795.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
+    <stock_quantity>10</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=52881655923017</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/s1a0937_7d517df8-d89a-4f37-b2c9-55643b1be4a2.jpg?v=1768134028&amp;width=2000</image>
     <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
@@ -2586,6 +2586,50 @@
     <description>White alabaster candle holder in Small, Medium, or Large. Glows warmly and uniquely when lit. Natural stone that no synthetic material can replicate.</description>
   </item>
   <item>
+    <ean>6152807436408</ean>
+    <title>MORGAN Coffee Table - 60 cm / Taupe Glossy</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>940.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>4</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128081225</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-60.jpg?v=1769636334&amp;width=2000</image>
+    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
+  </item>
+  <item>
+    <ean>6152807596539</ean>
+    <title>MORGAN Coffee Table - 60 cm / Burgundy Glossy</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>940.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>13</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128113993</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-coffe-table-60-burgundy-kopie.jpg?v=1769636334&amp;width=2000</image>
+    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
+  </item>
+  <item>
+    <ean>6152815992941</ean>
+    <title>MORGAN Coffee Table - 60 cm / Amber Glossy</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>940.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>10</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128146761</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-coffee-table-60-orange.png?v=1769636334&amp;width=2000</image>
+    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
+  </item>
+  <item>
+    <ean>6152807415434</ean>
+    <title>MORGAN Coffee Table - 90 cm / Taupe Glossy</title>
+    <product_type>Furniture &gt; Coffee Tables</product_type>
+    <rrp_incl_vat>1350.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>7</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128179529</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-series.jpg?v=1762293939&amp;width=2000</image>
+    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
+  </item>
+  <item>
     <ean>6152807310319</ean>
     <title>GUBI Bench - White beige check</title>
     <product_type>Furniture &gt; Benches</product_type>
@@ -2694,6 +2738,17 @@
     <url>https://www.thegrandcollection.eu/products/lyon-wall-light-outdoor?variant=52379001061705</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/bekijk-recente-fotos.jpg?v=1748287435&amp;width=2000</image>
     <description>Outdoor-rated bronze stainless steel wall light for exterior walls, entrances, and covered terraces.</description>
+  </item>
+  <item>
+    <ean>6152801477414</ean>
+    <title>ROCK Wardrobe Mirror Swivel</title>
+    <product_type>Decor &gt; Mirrors</product_type>
+    <rrp_incl_vat>1990.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>4</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/rock-wardrobe-mirror-swivel?variant=52378895515977</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/rock-mirror-1.jpg?v=1771272783&amp;width=2000</image>
+    <description>Full-length free-standing mirror on a bronze swivel base. No wall fixings needed. Rotates to any angle for dressing rooms and bedrooms.</description>
   </item>
   <item>
     <ean>6151108270247</ean>
@@ -2916,50 +2971,6 @@
     <description>Metal and cloudy glass wall light for soft, even ambient wall lighting. No visible light source or hotspot. A composed, unfussy fitting for any room.</description>
   </item>
   <item>
-    <ean>6152807436408</ean>
-    <title>MORGAN Coffee Table - 60 cm / Taupe Glossy</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>940.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128081225</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-60.jpg?v=1769636334&amp;width=2000</image>
-    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
-  </item>
-  <item>
-    <ean>6152807596539</ean>
-    <title>MORGAN Coffee Table - 60 cm / Burgundy Glossy</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>940.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>13</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128113993</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-coffe-table-60-burgundy-kopie.jpg?v=1769636334&amp;width=2000</image>
-    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
-  </item>
-  <item>
-    <ean>6152815992941</ean>
-    <title>MORGAN Coffee Table - 60 cm / Amber Glossy</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>940.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>11</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128146761</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-coffee-table-60-orange.png?v=1769636334&amp;width=2000</image>
-    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
-  </item>
-  <item>
-    <ean>6152807415434</ean>
-    <title>MORGAN Coffee Table - 90 cm / Taupe Glossy</title>
-    <product_type>Furniture &gt; Coffee Tables</product_type>
-    <rrp_incl_vat>1350.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>7</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/morgan-coffee-table?variant=53418128179529</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/morgan-series.jpg?v=1762293939&amp;width=2000</image>
-    <description>Compact round lacquered coffee table in Taupe, Burgundy, or Amber gloss. A colourful, confident accent for seating areas that want a clear material moment.</description>
-  </item>
-  <item>
     <ean>6152817699671</ean>
     <title>DANTE Desk Cabinet</title>
     <product_type>Furniture &gt; Cabinets</product_type>
@@ -3046,17 +3057,6 @@
     <url>https://www.thegrandcollection.eu/products/crace-chandelier-set-of-19?variant=54602778313033</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/chandelier-alabaster.jpg?v=1748285889&amp;width=2000</image>
     <description>19 individual alabaster shades in a composed cluster. Each glows with warm natural stone light. For large dining rooms and living rooms with high ceilings.</description>
-  </item>
-  <item>
-    <ean>6152801477414</ean>
-    <title>ROCK Wardrobe Mirror Swivel</title>
-    <product_type>Decor &gt; Mirrors</product_type>
-    <rrp_incl_vat>1990.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/rock-wardrobe-mirror-swivel?variant=52378895515977</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/rock-mirror-1.jpg?v=1771272783&amp;width=2000</image>
-    <description>Full-length free-standing mirror on a bronze swivel base. No wall fixings needed. Rotates to any angle for dressing rooms and bedrooms.</description>
   </item>
   <item>
     <ean>6151157430456</ean>
@@ -3609,6 +3609,28 @@
     <description>Hand-stitched Italian luxury fabric bar stool in low and high seat heights. Same craftsmanship as the VALERIA Dining Chair, raised to counter level.</description>
   </item>
   <item>
+    <ean>6152802535571</ean>
+    <title>DO Wall Light - Small</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>690.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>22</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52881728143689</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-m-on_97ab3a72-53ff-4492-8302-1233c3dc1c5c.jpg?v=1768137269&amp;width=2000</image>
+    <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece.</description>
+  </item>
+  <item>
+    <ean>6152802842853</ean>
+    <title>DO Wall Light - Large</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>1450.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>22</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52379018395977</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-l-on.jpg?v=1768137269&amp;width=2000</image>
+    <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece.</description>
+  </item>
+  <item>
     <ean>6152800625649</ean>
     <title>ALBA Bench</title>
     <product_type>Furniture &gt; Benches</product_type>
@@ -3922,7 +3944,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>1390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/rosewood-dining-table-pebble-shape?variant=54937417613641</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Rosewooddiningtable.jpg?v=1785053680&amp;width=2000</image>
     <description>Compact pebble-shaped dining table in black oak veneer with an antique bronze detail. 95 by 65cm for small apartments, restaurants, and hotel rooms.</description>
@@ -4291,28 +4313,6 @@
     <description>Alabaster pendant in Antique Brass or Bronze with warm, diffused stone light. Clean and composed for dining rooms and living areas.</description>
   </item>
   <item>
-    <ean>6152802535571</ean>
-    <title>DO Wall Light - Small</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>690.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>22</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52881728143689</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-m-on_97ab3a72-53ff-4492-8302-1233c3dc1c5c.jpg?v=1768137269&amp;width=2000</image>
-    <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece.</description>
-  </item>
-  <item>
-    <ean>6152802842853</ean>
-    <title>DO Wall Light - Large</title>
-    <product_type>Lighting &gt; Wall Lights</product_type>
-    <rrp_incl_vat>1450.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>22</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/do-wall-light?variant=52379018395977</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/do-l-on.jpg?v=1768137269&amp;width=2000</image>
-    <description>Arm-mounted alabaster wall light in Small and Large on a bronze arm. From refined accent to statement piece.</description>
-  </item>
-  <item>
     <ean>6151282849114</ean>
     <title>LUCIA TUBE Adjustable LED Spot - 300 mm / Black</title>
     <product_type>Lighting &gt; Ceiling Spots</product_type>
@@ -4608,6 +4608,17 @@
     <url>https://www.thegrandcollection.eu/products/halo-ring-six-ceiling-light?variant=52378660929865</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/halo-ring-lamp-6-rings.jpg?v=1748283120&amp;width=2000</image>
     <description>Six concentric LED rings in stainless steel for large open-plan rooms and double-height spaces. The ceiling installation becomes the lighting design.</description>
+  </item>
+  <item>
+    <ean>9502143185749</ean>
+    <title>NILO Tube Spotlight</title>
+    <product_type>Lighting &gt; Ceiling Spots</product_type>
+    <rrp_incl_vat>138.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/nilo-tube-spotlight-bronze?variant=56102720635209</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/18111.png?v=1795605031&amp;width=2000</image>
+    <description>Cylindrical ceiling spotlight in hand-applied brushed bronze with integrated 2700K LED. 11.8cm long, for warm, focused light in refined interiors.</description>
   </item>
   <item>
     <ean>6152814932924</ean>
@@ -6491,17 +6502,6 @@
     <description>Dining chair in taupe Italian nubuck leather, 55x60cm and 79cm high. A soft, velvety texture that brings warmth and depth to the dining room.</description>
   </item>
   <item>
-    <ean>9502143185749</ean>
-    <title>NILO Tube Spotlight</title>
-    <product_type>Lighting &gt; Ceiling Spots</product_type>
-    <rrp_incl_vat>138.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/nilo-tube-spotlight-bronze?variant=56102720635209</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/18111.png?v=1795605031&amp;width=2000</image>
-    <description>Cylindrical ceiling spotlight in hand-applied brushed bronze with integrated 2700K LED. 11.8cm long, for warm, focused light in refined interiors.</description>
-  </item>
-  <item>
     <ean>9504135432367</ean>
     <title>CHRYSTAL Pendant Light</title>
     <product_type>Lighting &gt; Ceiling Lights</product_type>
@@ -8069,7 +8069,7 @@
     <product_type>Furniture &gt; Cabinets</product_type>
     <rrp_incl_vat>4950.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/new-york-bookshelfs-cabinet?variant=53262149648713</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-9110_ac4b3bf0-57a5-491d-8ec8-f180993d5f64.jpg?v=1762799315&amp;width=2000</image>
     <description>Large wood and aluminium open bookshelf for studies and living rooms. The most expansive storage piece in the collection. Structured, warm, and premium.</description>
@@ -8091,7 +8091,7 @@
     <product_type>Furniture &gt; Cabinets</product_type>
     <rrp_incl_vat>2040.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>2</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/alexis-cabinet?variant=53262143488329</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/alexis-cabinet-2.jpg?v=1762294040&amp;width=2000</image>
     <description>Black oak storage cabinet with a sculpted three-dimensional facade. Catches the light differently across the day.</description>
