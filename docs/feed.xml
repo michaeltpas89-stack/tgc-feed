@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-28T12:19:56Z" count="938">
+<products generated="2026-12-29T11:33:33Z" count="939">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -941,7 +941,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>298.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>11</stock_quantity>
+    <stock_quantity>10</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009236809</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
     <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
@@ -1249,7 +1249,7 @@
     <product_type>Lighting &gt; Chandeliers</product_type>
     <rrp_incl_vat>550.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>16</stock_quantity>
+    <stock_quantity>15</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52733830299977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12_3a54b789-5fd5-4b26-8337-f25d24a1fb38.jpg?v=1756927435&amp;width=2000</image>
     <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
@@ -1898,7 +1898,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>620.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/jules-wall-light?variant=54104995463497</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100179-TheGrandInterior.jpg?v=1774813946&amp;width=2000</image>
     <description>Softly sculpted, organic wall light in Small and Large. Warm, diffused light from a form that reads as hand-made rather than manufactured.</description>
@@ -6093,6 +6093,17 @@
     <url>https://www.thegrandcollection.eu/products/gianni-mirror?variant=52881759502665</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gunblack-mirror.jpg?v=1748282734&amp;width=2000</image>
     <description>Large circular smoke glass mirror in Gun Black, 120 or 160cm. Reflections are softened and tinted, adding atmospheric depth no clear mirror can replicate.</description>
+  </item>
+  <item>
+    <ean>6152804018089</ean>
+    <title>G9 Bulb dimmable</title>
+    <product_type />
+    <rrp_incl_vat>7.50</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>100</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/g9-bulb-dimmable?variant=56607351112009</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Scherm_afbeelding_2026-12-29_om_05.09.04.png?v=1798517353&amp;width=2000</image>
+    <description />
   </item>
   <item>
     <ean>9501298385813</ean>

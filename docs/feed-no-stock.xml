@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-28T12:19:56Z" count="938">
+<products generated="2026-12-29T11:33:33Z" count="939">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -5539,6 +5539,16 @@
     <url>https://www.thegrandcollection.eu/products/gianni-mirror?variant=52881759502665</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gunblack-mirror.jpg?v=1748282734&amp;width=2000</image>
     <description>Large circular smoke glass mirror in Gun Black, 120 or 160cm. Reflections are softened and tinted, adding atmospheric depth no clear mirror can replicate.</description>
+  </item>
+  <item>
+    <ean>6152804018089</ean>
+    <title>G9 Bulb dimmable</title>
+    <product_type />
+    <rrp_incl_vat>7.50</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/g9-bulb-dimmable?variant=56607351112009</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Scherm_afbeelding_2026-12-29_om_05.09.04.png?v=1798517353&amp;width=2000</image>
+    <description />
   </item>
   <item>
     <ean>9501298385813</ean>
