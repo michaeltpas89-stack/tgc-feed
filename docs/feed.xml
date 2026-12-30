@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-29T11:33:33Z" count="939">
+<products generated="2026-12-30T11:11:59Z" count="939">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>118.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>113</stock_quantity>
+    <stock_quantity>109</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52378867007817</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/2a4832eb-4a71-4bd2-9592-ee95e212a8dc_dc16a90d-3b29-487f-a111-a66a14c229f0.jpg?v=1769369629&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. A versatile fitting that works beautifully in a row.</description>
@@ -50,7 +50,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>138.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>137</stock_quantity>
+    <stock_quantity>135</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/tubes-wall-light?variant=52881898471753</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/0o1a6512_692f4b3e-ed50-4e21-bd9f-9d088f751ef3.jpg?v=1769634191&amp;width=2000</image>
     <description>Directional tube wall light in two lengths and three finishes. A versatile fitting that works beautifully in a row.</description>
@@ -237,7 +237,7 @@
     <product_type>Lighting &gt; Ceiling Spots</product_type>
     <rrp_incl_vat>108.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>205</stock_quantity>
+    <stock_quantity>197</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vico-recessed-spotlight?variant=52379072463177</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/vico-spot-bronze.jpg?v=1748288489&amp;width=2000</image>
     <description>Recessed adjustable spotlight in Bronze, Brushed Brass, or Gun Black. No visible fitting body, just a refined trim ring and directional light.</description>
@@ -281,7 +281,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>2690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>18</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-rectangular?variant=52696997527881</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-240-oak-wood_20ebf5e1-0cc5-4e6f-add0-b07c751f68c4.jpg?v=1758143609&amp;width=2000</image>
     <description>Oak veneer dining table in Black Oiled Oak or Walnut. Three sizes from 180 to 300cm. Built to anchor a room for years.</description>
@@ -292,7 +292,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>2790.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>12</stock_quantity>
+    <stock_quantity>11</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/amalfi-dining-table-rectangular?variant=52696997560649</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/amalfi-dining-table-240cm-walnut-1_8afa329c-62dd-4d56-9dba-c0df2e567e17.jpg?v=1768137171&amp;width=2000</image>
     <description>Oak veneer dining table in Black Oiled Oak or Walnut. Three sizes from 180 to 300cm. Built to anchor a room for years.</description>
@@ -512,7 +512,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>395.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>47</stock_quantity>
+    <stock_quantity>46</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/riva-wall-light?variant=52378829979977</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/schermafbeelding-2024-11-18-om-103446.png?v=1748284769&amp;width=2000</image>
     <description>Slim horizontal wall light in stainless steel with a warm bronze finish. Projects light up, down, or both. A clean, architectural accent for any interior.</description>
@@ -941,7 +941,7 @@
     <product_type>Lighting &gt; Wall Lights</product_type>
     <rrp_incl_vat>298.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>10</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/gaia-wall-light?variant=53352009236809</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/gaia-wall-light-primary.png?v=1783684702&amp;width=2000</image>
     <description>Adjustable bronze wall light in Small, Medium, and Large. Direct light precisely where you need it. Ideal for bedside reading, corridors, and living rooms.</description>
@@ -1095,7 +1095,7 @@
     <product_type>Furniture &gt; Nightstands</product_type>
     <rrp_incl_vat>1100.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>36</stock_quantity>
+    <stock_quantity>34</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/romeo-nightstand?variant=52379083637065</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/the-grand-interior-etc-9244-lr.jpg?v=1764362938&amp;width=2000</image>
     <description>Bronze-framed wood veneer nightstand in Bronze or Beige. Architectural at the bedside. Pairs naturally with the DANTE Desk Cabinet and Chest of Drawers.</description>
@@ -1178,6 +1178,28 @@
     <description>Very low square coffee table at 100x100cm, 21cm height. In Charcoal Oak, Grey, or Taupe Lacquer. Designed in proportion with the MASSIMO Sofa system.</description>
   </item>
   <item>
+    <ean>6151115251208</ean>
+    <title>HUNTINGTON Chandelier - Gold</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>550.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>17</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52378665255241</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12sbr.jpg?v=1748283181&amp;width=2000</image>
+    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
+  </item>
+  <item>
+    <ean>6151115310332</ean>
+    <title>HUNTINGTON Chandelier - Bronze</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>550.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>15</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52733830299977</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12_3a54b789-5fd5-4b26-8337-f25d24a1fb38.jpg?v=1756927435&amp;width=2000</image>
+    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
+  </item>
+  <item>
     <ean>6152800907905</ean>
     <title>AMALFI Coffee Table - Black Oiled Oak</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
@@ -1205,7 +1227,7 @@
     <product_type>Furniture &gt; Coffee Tables</product_type>
     <rrp_incl_vat>1490.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/amalfi-coffee-table?variant=54915567911241</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/oeoo-20240731093500.jpg?v=1748287249&amp;width=2000</image>
     <description>Round coffee table at 120cm diameter in Black Oiled Oak or Walnut. 34cm height. Pairs naturally with the AMALFI Dining Table in connected spaces.</description>
@@ -1231,28 +1253,6 @@
     <url>https://www.thegrandcollection.eu/products/castello-wall-light?variant=52378876215625</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/castello-l.jpg?v=1748285406&amp;width=2000</image>
     <description>Large alabaster wall light in Medium and Large. Substantial enough to dominate a wall with warm, generous stone light. A statement piece for serious rooms.</description>
-  </item>
-  <item>
-    <ean>6151115251208</ean>
-    <title>HUNTINGTON Chandelier - Gold</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>550.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>17</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52378665255241</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12sbr.jpg?v=1748283181&amp;width=2000</image>
-    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
-  </item>
-  <item>
-    <ean>6151115310332</ean>
-    <title>HUNTINGTON Chandelier - Bronze</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>550.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>15</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52733830299977</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12_3a54b789-5fd5-4b26-8337-f25d24a1fb38.jpg?v=1756927435&amp;width=2000</image>
-    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
   </item>
   <item>
     <ean>6152810729740</ean>
@@ -1348,7 +1348,7 @@
     <product_type>Furniture &gt; Side Tables</product_type>
     <rrp_incl_vat>350.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>38</stock_quantity>
+    <stock_quantity>37</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/ruby-side-table?variant=52379053261129</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ruby-end-table.jpg?v=1748288194&amp;width=2000</image>
     <description>Compact square metal side table at 35x35cm, 45cm height. Small footprint, neutral finish, practical height. A reliable extra surface without fuss.</description>
@@ -1403,7 +1403,7 @@
     <product_type>Furniture &gt; Dining Tables</product_type>
     <rrp_incl_vat>3190.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>9</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/giuli-dining-table?variant=53608990081353</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/rn-image_picker_lib_temp_a6d05027-eb82-4099-951b-bf9fe0e5c041.jpg?v=1769634084&amp;width=2000</image>
     <description>Oak veneer dining table in Light Oak or Black Oiled Oak, 240 or 300cm. Clean geometry, no unnecessary detail. Lacquer-protected finish.</description>
@@ -2289,6 +2289,17 @@
     <description>Organic stone wall light with golden amber tones, in Medium and Large. A warm, dimmable glow that brings out the natural colour of the stone.</description>
   </item>
   <item>
+    <ean>6156041382378</ean>
+    <title>CIRO Bench Taupe</title>
+    <product_type>Furniture &gt; Benches</product_type>
+    <rrp_incl_vat>1090.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <stock_quantity>0</stock_quantity>
+    <url>https://www.thegrandcollection.eu/products/ciro-bench-taupe?variant=54632500298057</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/1214.jpg?v=1781764005&amp;width=2000</image>
+    <description>Upholstered end-of-bed bench in taupe woven fabric and micro leather. 163cm long. Designed to pair with the CATANIA Bed Frame.</description>
+  </item>
+  <item>
     <ean>6152834068016</ean>
     <title>Cadey Wall Light</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -2452,17 +2463,6 @@
     <url>https://www.thegrandcollection.eu/products/amarone-wall-light?variant=55520592331081</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/09765D7D-141D-42C7-AB5B-10DFB265CC04.png?v=1791194178&amp;width=2000</image>
     <description>Opal milk glass wall light on a bronze base, with two or three globes and G4 sockets. Soft, diffused light for hallways and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6156041382378</ean>
-    <title>CIRO Bench Taupe</title>
-    <product_type>Furniture &gt; Benches</product_type>
-    <rrp_incl_vat>1090.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
-    <url>https://www.thegrandcollection.eu/products/ciro-bench-taupe?variant=54632500298057</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/1214.jpg?v=1781764005&amp;width=2000</image>
-    <description>Upholstered end-of-bed bench in taupe woven fabric and micro leather. 163cm long. Designed to pair with the CATANIA Bed Frame.</description>
   </item>
   <item>
     <ean>6152855410498</ean>
@@ -2965,7 +2965,7 @@
     <product_type>Furniture &gt; Side Tables</product_type>
     <rrp_incl_vat>690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>24</stock_quantity>
+    <stock_quantity>22</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/chloe-side-table?variant=53262147060041</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/img-0741.jpg?v=1762294132&amp;width=2000</image>
     <description>Compact round solid oak side table at 38cm diameter, 50cm height on a slim metal base. Clean, warm, and versatile for narrow spaces and single chairs.</description>
@@ -3603,7 +3603,7 @@
     <product_type>Furniture &gt; Bar Stools</product_type>
     <rrp_incl_vat>760.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>18</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/valeria-bar-chair?variant=54228233617737</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/valeria-bar-chair.png?v=1768135690&amp;width=2000</image>
     <description>Hand-stitched Italian luxury fabric bar stool in low and high seat heights. Same craftsmanship as the VALERIA Dining Chair, raised to counter level.</description>
@@ -6496,7 +6496,7 @@
     <product_type>Furniture &gt; Coffee Tables</product_type>
     <rrp_incl_vat>3990.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>8</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/maderno-coffee-table?variant=56106627989833</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_6680_d8b387df-ac75-4072-925a-acdc9e751e6c.jpg?v=1795625510&amp;width=2000</image>
     <description>Low coffee table with a white marble top and greige base, 120x100cm and 33cm high. Softly rounded corners and curved supports. Each top is unique.</description>
@@ -6507,7 +6507,7 @@
     <product_type>Furniture &gt; Lounge Chairs</product_type>
     <rrp_incl_vat>1730.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>20</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/caldaro-leisure-chair-ivory-siena?variant=56106537255241</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_6683.jpg?v=1798334676&amp;width=2000</image>
     <description />
@@ -6518,7 +6518,7 @@
     <product_type>Furniture &gt; Bar Stools</product_type>
     <rrp_incl_vat>1850.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/montone-bar-chair-warm-beige?variant=56106279502153</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/IMG_6655.jpg?v=1795619641&amp;width=2000</image>
     <description>Bar chair in warm beige Italian leather with a 73.5cm seat height. A soft, timeless seat for kitchen islands and bar counters. Pairs with MONTONE.</description>
@@ -6529,7 +6529,7 @@
     <product_type>Furniture &gt; Dining Chairs</product_type>
     <rrp_incl_vat>1390.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>40</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/montone-dining-chair?variant=56106186146121</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/MONTONE.jpg?v=1795618108&amp;width=2000</image>
     <description>Dining chair in taupe Italian leather with black ash wood, 53x57cm and 74cm high. A refined contrast of warm leather and dark wood for dining rooms.</description>
@@ -6540,7 +6540,7 @@
     <product_type>Furniture &gt; Lounge Chairs</product_type>
     <rrp_incl_vat>3450.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>8</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/brera-leisure-chair-ivory?variant=56106157146441</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/BRERALeisureChairIvory.jpg?v=1798334860&amp;width=2000</image>
     <description />
@@ -6551,7 +6551,7 @@
     <product_type>Furniture &gt; Dining Chairs</product_type>
     <rrp_incl_vat>1990.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>40</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/asolo-dining-chair?variant=56106126278985</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/ASOLO.jpg?v=1795617168&amp;width=2000</image>
     <description>Dining chair in grey Italian leather on ash wood legs, 58x63cm and 82cm high. A generous, elegant seat for long dinners and refined dining rooms.</description>
@@ -6562,7 +6562,7 @@
     <product_type>Furniture &gt; Dining Chairs</product_type>
     <rrp_incl_vat>1690.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>40</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/vigo-dining-chair?variant=56105383264585</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/VIGO_Chair.jpg?v=1795614615&amp;width=2000</image>
     <description>Dining chair in taupe Italian nubuck leather, 55x60cm and 79cm high. A soft, velvety texture that brings warmth and depth to the dining room.</description>
@@ -7882,7 +7882,7 @@
     <product_type>Furniture &gt; Side Tables</product_type>
     <rrp_incl_vat>920.00</rrp_incl_vat>
     <currency>EUR</currency>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <url>https://www.thegrandcollection.eu/products/chinque-side-table?variant=53592989040969</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Chinqueendtablecharcoaloak-TheGrandInterior.jpg?v=1767179952&amp;width=2000</image>
     <description>Tall side table at 38x42.5cm, 59cm height in Charcoal or Light Oak with a metal frame. Easy to reach from most seating without bending down.</description>

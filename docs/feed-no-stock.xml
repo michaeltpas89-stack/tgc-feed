@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2026-12-29T11:33:33Z" count="939">
+<products generated="2026-12-30T11:11:59Z" count="939">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -1071,6 +1071,26 @@
     <description>Very low square coffee table at 100x100cm, 21cm height. In Charcoal Oak, Grey, or Taupe Lacquer. Designed in proportion with the MASSIMO Sofa system.</description>
   </item>
   <item>
+    <ean>6151115251208</ean>
+    <title>HUNTINGTON Chandelier - Gold</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>550.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52378665255241</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12sbr.jpg?v=1748283181&amp;width=2000</image>
+    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
+  </item>
+  <item>
+    <ean>6151115310332</ean>
+    <title>HUNTINGTON Chandelier - Bronze</title>
+    <product_type>Lighting &gt; Chandeliers</product_type>
+    <rrp_incl_vat>550.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52733830299977</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12_3a54b789-5fd5-4b26-8337-f25d24a1fb38.jpg?v=1756927435&amp;width=2000</image>
+    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
+  </item>
+  <item>
     <ean>6152800907905</ean>
     <title>AMALFI Coffee Table - Black Oiled Oak</title>
     <product_type>Furniture &gt; Coffee Tables</product_type>
@@ -1119,26 +1139,6 @@
     <url>https://www.thegrandcollection.eu/products/castello-wall-light?variant=52378876215625</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/castello-l.jpg?v=1748285406&amp;width=2000</image>
     <description>Large alabaster wall light in Medium and Large. Substantial enough to dominate a wall with warm, generous stone light. A statement piece for serious rooms.</description>
-  </item>
-  <item>
-    <ean>6151115251208</ean>
-    <title>HUNTINGTON Chandelier - Gold</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>550.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52378665255241</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12sbr.jpg?v=1748283181&amp;width=2000</image>
-    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
-  </item>
-  <item>
-    <ean>6151115310332</ean>
-    <title>HUNTINGTON Chandelier - Bronze</title>
-    <product_type>Lighting &gt; Chandeliers</product_type>
-    <rrp_incl_vat>550.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/huntington-chandelier?variant=52733830299977</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/x28-12_3a54b789-5fd5-4b26-8337-f25d24a1fb38.jpg?v=1756927435&amp;width=2000</image>
-    <description>Classic multi-arm chandelier in brushed steel, in Gold and Bronze. Warm candle-style shades for dining rooms and entrance halls.</description>
   </item>
   <item>
     <ean>6152810729740</ean>
@@ -2081,6 +2081,16 @@
     <description>Organic stone wall light with golden amber tones, in Medium and Large. A warm, dimmable glow that brings out the natural colour of the stone.</description>
   </item>
   <item>
+    <ean>6156041382378</ean>
+    <title>CIRO Bench Taupe</title>
+    <product_type>Furniture &gt; Benches</product_type>
+    <rrp_incl_vat>1090.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/ciro-bench-taupe?variant=54632500298057</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/1214.jpg?v=1781764005&amp;width=2000</image>
+    <description>Upholstered end-of-bed bench in taupe woven fabric and micro leather. 163cm long. Designed to pair with the CATANIA Bed Frame.</description>
+  </item>
+  <item>
     <ean>6152834068016</ean>
     <title>Cadey Wall Light</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -2229,16 +2239,6 @@
     <url>https://www.thegrandcollection.eu/products/amarone-wall-light?variant=55520592331081</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/09765D7D-141D-42C7-AB5B-10DFB265CC04.png?v=1791194178&amp;width=2000</image>
     <description>Opal milk glass wall light on a bronze base, with two or three globes and G4 sockets. Soft, diffused light for hallways and bedrooms.</description>
-  </item>
-  <item>
-    <ean>6156041382378</ean>
-    <title>CIRO Bench Taupe</title>
-    <product_type>Furniture &gt; Benches</product_type>
-    <rrp_incl_vat>1090.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/ciro-bench-taupe?variant=54632500298057</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/1214.jpg?v=1781764005&amp;width=2000</image>
-    <description>Upholstered end-of-bed bench in taupe woven fabric and micro leather. 163cm long. Designed to pair with the CATANIA Bed Frame.</description>
   </item>
   <item>
     <ean>6152855410498</ean>
