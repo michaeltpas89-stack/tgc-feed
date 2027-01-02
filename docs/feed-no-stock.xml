@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<products generated="2027-01-01T11:45:47Z" count="938">
+<products generated="2027-01-02T10:45:39Z" count="940">
   <item>
     <ean>6151133859868</ean>
     <title>TUBES Wall Light - 20cm / Bronze</title>
@@ -1751,6 +1751,36 @@
     <description>Compact two-ring alabaster pendant in Bronze or Brushed Brass. Vertically oriented for dining tables where the GIO Chandelier scale is too large.</description>
   </item>
   <item>
+    <ean>6151106693611</ean>
+    <title>ANNA Dining Chair - Greige Cashmere</title>
+    <product_type>Furniture &gt; Dining Chairs</product_type>
+    <rrp_incl_vat>795.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=52378887520585</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-dining-chair-primary.png?v=1768134028&amp;width=2000</image>
+    <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
+  </item>
+  <item>
+    <ean>6152800554536</ean>
+    <title>ANNA Dining Chair - White Beige</title>
+    <product_type>Furniture &gt; Dining Chairs</product_type>
+    <rrp_incl_vat>795.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=52881655923017</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/s1a0937_7d517df8-d89a-4f37-b2c9-55643b1be4a2.jpg?v=1768134028&amp;width=2000</image>
+    <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
+  </item>
+  <item>
+    <ean />
+    <title>ANNA Dining Chair - Burgundy</title>
+    <product_type>Furniture &gt; Dining Chairs</product_type>
+    <rrp_incl_vat>850.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=55176569520457</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-dining-chair-terra.jpg?v=1788121574&amp;width=2000</image>
+    <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
+  </item>
+  <item>
     <ean>6151123217203</ean>
     <title>MATEU Side Table</title>
     <product_type>Furniture &gt; Side Tables</product_type>
@@ -2041,36 +2071,6 @@
     <description>Hand-stitched leather dining chair with a generous curved seat in Beige. Crafted leather quality at a mid-range per-chair price.</description>
   </item>
   <item>
-    <ean>6151106693611</ean>
-    <title>ANNA Dining Chair - Greige Cashmere</title>
-    <product_type>Furniture &gt; Dining Chairs</product_type>
-    <rrp_incl_vat>795.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=52378887520585</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-dining-chair-primary.png?v=1768134028&amp;width=2000</image>
-    <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
-  </item>
-  <item>
-    <ean>6152800554536</ean>
-    <title>ANNA Dining Chair - White Beige</title>
-    <product_type>Furniture &gt; Dining Chairs</product_type>
-    <rrp_incl_vat>795.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=52881655923017</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/s1a0937_7d517df8-d89a-4f37-b2c9-55643b1be4a2.jpg?v=1768134028&amp;width=2000</image>
-    <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
-  </item>
-  <item>
-    <ean />
-    <title>ANNA Dining Chair - Burgundy</title>
-    <product_type>Furniture &gt; Dining Chairs</product_type>
-    <rrp_incl_vat>850.00</rrp_incl_vat>
-    <currency>EUR</currency>
-    <url>https://www.thegrandcollection.eu/products/anna-dining-chair?variant=55176569520457</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/anna-dining-chair-terra.jpg?v=1788121574&amp;width=2000</image>
-    <description>Cashmere and woven fabric dining chair in Greige or White Beige. Softer and more tactile at the seat than any standard dining fabric. Priced per chair.</description>
-  </item>
-  <item>
     <ean>6156048199108</ean>
     <title>OSAKA Wall Light Lavastone - Medium</title>
     <product_type>Lighting &gt; Wall Lights</product_type>
@@ -2118,6 +2118,16 @@
     <currency>EUR</currency>
     <url>https://www.thegrandcollection.eu/products/elena-wall-light?variant=55299368124745</url>
     <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100360-TheGrandInterior.jpg?v=1775071703&amp;width=2000</image>
+    <description>Slim, organically formed wall light in an alabaster-toned finish. A soft, atmospheric wall glow for bedrooms, living rooms, and entrance halls.</description>
+  </item>
+  <item>
+    <ean>6152833529595</ean>
+    <title>Elena Wall Light - Large 65cm</title>
+    <product_type>Lighting &gt; Wall Lights</product_type>
+    <rrp_incl_vat>890.00</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/elena-wall-light?variant=56689578541385</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/100358-TheGrandInterior.jpg?v=1775071703&amp;width=2000</image>
     <description>Slim, organically formed wall light in an alabaster-toned finish. A soft, atmospheric wall glow for bedrooms, living rooms, and entrance halls.</description>
   </item>
   <item>
@@ -5621,13 +5631,23 @@
     <description>Large circular smoke glass mirror in Gun Black, 120 or 160cm. Reflections are softened and tinted, adding atmospheric depth no clear mirror can replicate.</description>
   </item>
   <item>
+    <ean />
+    <title>G4 Bulb dimmable</title>
+    <product_type />
+    <rrp_incl_vat>7.50</rrp_incl_vat>
+    <currency>EUR</currency>
+    <url>https://www.thegrandcollection.eu/products/g9-bulb-dimmable-kopie?variant=56609114259785</url>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/G4-LED-Bulb_dimmable-3.png?v=1798522129&amp;width=2000</image>
+    <description />
+  </item>
+  <item>
     <ean>6152804018089</ean>
     <title>G9 Bulb dimmable</title>
     <product_type />
     <rrp_incl_vat>7.50</rrp_incl_vat>
     <currency>EUR</currency>
     <url>https://www.thegrandcollection.eu/products/g9-bulb-dimmable?variant=56607351112009</url>
-    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Scherm_afbeelding_2026-12-29_om_05.09.04.png?v=1798517353&amp;width=2000</image>
+    <image>https://cdn.shopify.com/s/files/1/0945/7198/7273/files/Scherm_afbeelding_2026-12-29_om_05.09.04.png?v=1798861292&amp;width=2000</image>
     <description />
   </item>
   <item>
